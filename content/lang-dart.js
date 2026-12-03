@@ -2144,7 +2144,7 @@ const CONTENT_DART = [
               "menghapus duplikat"
             ],
             "a": 3,
-            "explain": "Set unik."
+            "explain": "Jawaban yang tepat adalah Set unik sesuai konsep Koleksi Lanjutan di Dart."
           },
           {
             "type": "mc",
@@ -2918,7 +2918,7 @@ const CONTENT_DART = [
               "+"
             ],
             "a": 1,
-            "explain": "Uji RTL."
+            "explain": "Jawaban yang tepat adalah Uji RTL sesuai konsep Aksesibilitas & UX di Dart."
           },
           {
             "type": "mc",
@@ -3136,7 +3136,7 @@ const CONTENT_DART = [
               "ya"
             ],
             "a": 3,
-            "explain": "Stabil."
+            "explain": "Jawaban yang tepat adalah Stabil sesuai konsep Testing Lanjutan di Dart."
           },
           {
             "type": "mc",
@@ -3807,7 +3807,7 @@ const CONTENT_DART = [
               "utility global"
             ],
             "a": 1,
-            "explain": "DRY."
+            "explain": "Jawaban yang tepat adalah DRY sesuai konsep Pattern & Clean Code di Dart."
           },
           {
             "type": "mc",

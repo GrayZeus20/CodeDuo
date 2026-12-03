@@ -3088,7 +3088,7 @@ const CONTENT_KOTLIN = [
               "fun main()"
             ],
             "a": 1,
-            "explain": "DRY."
+            "explain": "Jawaban yang tepat adalah DRY sesuai konsep Refactor & Clean Code di Kotlin."
           },
           {
             "type": "mc",
@@ -3112,7 +3112,7 @@ const CONTENT_KOTLIN = [
               "ya"
             ],
             "a": 3,
-            "explain": "Bertahap."
+            "explain": "Jawaban yang tepat adalah Bertahap sesuai konsep Refactor & Clean Code di Kotlin."
           },
           {
             "type": "mc",

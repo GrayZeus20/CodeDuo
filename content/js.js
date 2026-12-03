@@ -1042,7 +1042,7 @@ const CONTENT_JS = [
                 "expected": 17
               }
             ],
-            "explain": "obj.usia."
+            "explain": "Jawaban yang tepat adalah obj.usia sesuai konsep Objek Literal & Properti di JavaScript."
           }
         ]
       },
@@ -1137,7 +1137,7 @@ const CONTENT_JS = [
             "accept": [
               "continue"
             ],
-            "explain": "continue."
+            "explain": "Jawaban yang tepat adalah continue sesuai konsep Perulangan For & While di JavaScript."
           },
           {
             "type": "mc",
@@ -1169,123 +1169,111 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Review #1: JavaScript dieksekusi di lingkungan runtime:",
+            "q": "Pada JavaScript (Review Fondasi JS Dasar), konsep atau sintaks yang berfungsi untuk memilih deklarasi variabel imutabel vs yang boleh di-reassign adalah",
             "options": [
-              "Browser dan Node.js / Deno / Bun",
-              "Hanya di browser Chrome",
-              "Hanya di server Linux",
-              "Hanya lewat compiler C++"
+              "new Promise((resolve, reject))",
+              "event.preventDefault()",
+              "const vs let",
+              "Getter & Setter (get/set)"
             ],
-            "a": 0,
-            "explain": "JavaScript adalah bahasa multi-runtime: browser dan server-side runtime."
+            "a": 2,
+            "explain": "const vs let digunakan untuk memilih deklarasi variabel imutabel vs yang boleh di-reassign."
           },
           {
             "type": "mc",
-            "q": "Review #2: JavaScript dieksekusi di lingkungan runtime:",
+            "q": "Pada JavaScript (Review Fondasi JS Dasar), konsep atau sintaks yang berfungsi untuk membandingkan nilai sekaligus tipe data tanpa konversi implisit adalah",
             "options": [
-              "Browser dan Node.js / Deno / Bun",
-              "Hanya di browser Chrome",
-              "Hanya di server Linux",
-              "Hanya lewat compiler C++"
+              "static Method",
+              "fetch() + res.ok",
+              "IndexedDB",
+              "=== (Strict Equality)"
             ],
-            "a": 0,
-            "explain": "JavaScript adalah bahasa multi-runtime: browser dan server-side runtime."
+            "a": 3,
+            "explain": "=== (Strict Equality) digunakan untuk membandingkan nilai sekaligus tipe data tanpa konversi implisit."
           },
           {
             "type": "mc",
-            "q": "Review #3: JavaScript dieksekusi di lingkungan runtime:",
+            "q": "Pada JavaScript (Review Fondasi JS Dasar), konsep atau sintaks yang berfungsi untuk menyisipkan ekspresi variabel ke dalam string secara ringkas adalah",
             "options": [
-              "Browser dan Node.js / Deno / Bun",
-              "Hanya di browser Chrome",
-              "Hanya di server Linux",
-              "Hanya lewat compiler C++"
+              "Template Literal (`${x}`)",
+              "sessionStorage",
+              "Barrel File (index.js)",
+              "new Proxy(target, handler)"
             ],
             "a": 0,
-            "explain": "JavaScript adalah bahasa multi-runtime: browser dan server-side runtime."
+            "explain": "Template Literal (`${x}`) digunakan untuk menyisipkan ekspresi variabel ke dalam string secara ringkas."
           },
           {
             "type": "mc",
-            "q": "Review #4: JavaScript dieksekusi di lingkungan runtime:",
+            "q": "Pada JavaScript (Review Fondasi JS Dasar), konsep atau sintaks yang berfungsi untuk memberi nilai cadangan hanya jika sisi kiri null atau undefined adalah",
             "options": [
-              "Browser dan Node.js / Deno / Bun",
-              "Hanya di browser Chrome",
-              "Hanya di server Linux",
-              "Hanya lewat compiler C++"
+              "yield*",
+              "Short-Circuit (??)",
+              "postMessage() & onmessage",
+              "new Promise((resolve, reject))"
             ],
-            "a": 0,
-            "explain": "JavaScript adalah bahasa multi-runtime: browser dan server-side runtime."
+            "a": 1,
+            "explain": "Short-Circuit (??) digunakan untuk memberi nilai cadangan hanya jika sisi kiri null atau undefined."
           },
           {
             "type": "mc",
-            "q": "Review #5: JavaScript dieksekusi di lingkungan runtime:",
+            "q": "Pada JavaScript (Review Fondasi JS Dasar), konsep atau sintaks yang berfungsi untuk mengakses properti objek bersarang secara aman tanpa TypeError adalah",
             "options": [
-              "Browser dan Node.js / Deno / Bun",
-              "Hanya di browser Chrome",
-              "Hanya di server Linux",
-              "Hanya lewat compiler C++"
+              "Template Literal (`${x}`)",
+              "Rest Parameter (...args)",
+              "Optional Chaining (?.)",
+              "addEventListener()"
             ],
-            "a": 0,
-            "explain": "JavaScript adalah bahasa multi-runtime: browser dan server-side runtime."
+            "a": 2,
+            "explain": "Optional Chaining (?.) digunakan untuk mengakses properti objek bersarang secara aman tanpa TypeError."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat memilih deklarasi variabel imutabel vs yang boleh di-reassign:",
+            "code": "___ PI = 3.14159;",
+            "accept": [
+              "const"
+            ],
+            "explain": "Gunakan const untuk memilih deklarasi variabel imutabel vs yang boleh di-reassign."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat membandingkan nilai sekaligus tipe data tanpa konversi implisit:",
+            "code": "if (a ___ b) { return true; }",
+            "accept": [
+              "==="
+            ],
+            "explain": "Gunakan === untuk membandingkan nilai sekaligus tipe data tanpa konversi implisit."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat menyisipkan ekspresi variabel ke dalam string secara ringkas:",
+            "code": "const msg = `Halo ${___}`;",
+            "accept": [
+              "nama"
+            ],
+            "explain": "Gunakan nama untuk menyisipkan ekspresi variabel ke dalam string secara ringkas."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat memberi nilai cadangan hanya jika sisi kiri null atau undefined:",
+            "code": "const nama = input ___ \"Tamu\";",
+            "accept": [
+              "??"
+            ],
+            "explain": "Gunakan ?? untuk memberi nilai cadangan hanya jika sisi kiri null atau undefined."
           },
           {
             "type": "mc",
-            "q": "Review #6: JavaScript dieksekusi di lingkungan runtime:",
+            "q": "Apa fungsi utama dari `Optional Chaining (?.)` dalam topik Review Fondasi JS Dasar (JavaScript)?",
             "options": [
-              "Browser dan Node.js / Deno / Bun",
-              "Hanya di browser Chrome",
-              "Hanya di server Linux",
-              "Hanya lewat compiler C++"
+              "menyelaraskan pembaruan animasi visual tepat sebelum browser menggambar frame berikutnya",
+              "penyimpanan key-value sementara yang otomatis terhapus saat tab browser ditutup",
+              "mengakses properti objek bersarang secara aman tanpa TypeError",
+              "menggabungkan ekspor dari beberapa modul dalam satu folder ke satu titik masuk"
             ],
-            "a": 0,
-            "explain": "JavaScript adalah bahasa multi-runtime: browser dan server-side runtime."
-          },
-          {
-            "type": "mc",
-            "q": "Review #7: JavaScript dieksekusi di lingkungan runtime:",
-            "options": [
-              "Browser dan Node.js / Deno / Bun",
-              "Hanya di browser Chrome",
-              "Hanya di server Linux",
-              "Hanya lewat compiler C++"
-            ],
-            "a": 0,
-            "explain": "JavaScript adalah bahasa multi-runtime: browser dan server-side runtime."
-          },
-          {
-            "type": "mc",
-            "q": "Review #8: JavaScript dieksekusi di lingkungan runtime:",
-            "options": [
-              "Browser dan Node.js / Deno / Bun",
-              "Hanya di browser Chrome",
-              "Hanya di server Linux",
-              "Hanya lewat compiler C++"
-            ],
-            "a": 0,
-            "explain": "JavaScript adalah bahasa multi-runtime: browser dan server-side runtime."
-          },
-          {
-            "type": "mc",
-            "q": "Review #9: JavaScript dieksekusi di lingkungan runtime:",
-            "options": [
-              "Browser dan Node.js / Deno / Bun",
-              "Hanya di browser Chrome",
-              "Hanya di server Linux",
-              "Hanya lewat compiler C++"
-            ],
-            "a": 0,
-            "explain": "JavaScript adalah bahasa multi-runtime: browser dan server-side runtime."
-          },
-          {
-            "type": "mc",
-            "q": "Review #10: JavaScript dieksekusi di lingkungan runtime:",
-            "options": [
-              "Browser dan Node.js / Deno / Bun",
-              "Hanya di browser Chrome",
-              "Hanya di server Linux",
-              "Hanya lewat compiler C++"
-            ],
-            "a": 0,
-            "explain": "JavaScript adalah bahasa multi-runtime: browser dan server-side runtime."
+            "a": 2,
+            "explain": "Optional Chaining (?.) berperan untuk mengakses properti objek bersarang secara aman tanpa TypeError."
           }
         ]
       },
@@ -1574,7 +1562,7 @@ const CONTENT_JS = [
               "  return acc + val;",
               "}, 0);"
             ],
-            "explain": "reduce."
+            "explain": "Jawaban yang tepat adalah reduce sesuai konsep Kondisi & Loop di JavaScript."
           },
           {
             "type": "mc",
@@ -1860,123 +1848,111 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Karakteristik penting Arrow Function (() => {}) di JS #1:",
+            "q": "Pada JavaScript (Arrow Functions), konsep atau sintaks yang berfungsi untuk mengembalikan nilai langsung pada arrow function satu baris tanpa kata kunci return adalah",
             "options": [
-              "Tidak memiliki binding `this` sendiri (mengambil lexical this)",
-              "Wajib memakai kata function",
-              "Tidak bisa mengembalikan nilai",
-              "Hanya bisa menerima satu argumen"
+              "function* & yield",
+              "Implicit Return",
+              "get / set Trap",
+              "Isolasi DOM Worker"
             ],
-            "a": 0,
-            "explain": "Arrow function mewarisi this dari scope tempatnya didefinisikan."
+            "a": 1,
+            "explain": "Implicit Return digunakan untuk mengembalikan nilai langsung pada arrow function satu baris tanpa kata kunci return."
           },
           {
             "type": "mc",
-            "q": "Karakteristik penting Arrow Function (() => {}) di JS #2:",
+            "q": "Pada JavaScript (Arrow Functions), konsep atau sintaks yang berfungsi untuk mewarisi konteks this dari lingkup luar di mana arrow function didefinisikan adalah",
             "options": [
-              "Tidak memiliki binding `this` sendiri (mengambil lexical this)",
-              "Wajib memakai kata function",
-              "Tidak bisa mengembalikan nilai",
-              "Hanya bisa menerima satu argumen"
+              "worker.terminate()",
+              "Implicit Return",
+              "Lexical this",
+              "Promise.all()"
             ],
-            "a": 0,
-            "explain": "Arrow function mewarisi this dari scope tempatnya didefinisikan."
+            "a": 2,
+            "explain": "Lexical this digunakan untuk mewarisi konteks this dari lingkup luar di mana arrow function didefinisikan."
           },
           {
             "type": "mc",
-            "q": "Karakteristik penting Arrow Function (() => {}) di JS #3:",
+            "q": "Pada JavaScript (Arrow Functions), konsep atau sintaks yang berfungsi untuk membungkus objek dengan tanda kurung agar tidak dianggap blok fungsi adalah",
             "options": [
-              "Tidak memiliki binding `this` sendiri (mengambil lexical this)",
-              "Wajib memakai kata function",
-              "Tidak bisa mengembalikan nilai",
-              "Hanya bisa menerima satu argumen"
+              "async / await",
+              "Event Delegation",
+              "Call Stack",
+              "Objek Literal Return ({})"
             ],
-            "a": 0,
-            "explain": "Arrow function mewarisi this dari scope tempatnya didefinisikan."
+            "a": 3,
+            "explain": "Objek Literal Return ({}) digunakan untuk membungkus objek dengan tanda kurung agar tidak dianggap blok fungsi."
           },
           {
             "type": "mc",
-            "q": "Karakteristik penting Arrow Function (() => {}) di JS #4:",
+            "q": "Pada JavaScript (Arrow Functions), konsep atau sintaks yang berfungsi untuk menetapkan nilai bawaan parameter fungsi saat argumen tidak dikirim adalah",
             "options": [
-              "Tidak memiliki binding `this` sendiri (mengambil lexical this)",
-              "Wajib memakai kata function",
-              "Tidak bisa mengembalikan nilai",
-              "Hanya bisa menerima satu argumen"
+              "Default Parameter",
+              "Getter & Setter (get/set)",
+              "AbortController",
+              "Cache Storage API"
             ],
             "a": 0,
-            "explain": "Arrow function mewarisi this dari scope tempatnya didefinisikan."
+            "explain": "Default Parameter digunakan untuk menetapkan nilai bawaan parameter fungsi saat argumen tidak dikirim."
           },
           {
             "type": "mc",
-            "q": "Karakteristik penting Arrow Function (() => {}) di JS #5:",
+            "q": "Pada JavaScript (Arrow Functions), konsep atau sintaks yang berfungsi untuk mengumpulkan jumlah argumen tak terbatas menjadi sebuah array adalah",
             "options": [
-              "Tidak memiliki binding `this` sendiri (mengambil lexical this)",
-              "Wajib memakai kata function",
-              "Tidak bisa mengembalikan nilai",
-              "Hanya bisa menerima satu argumen"
+              "IndexedDB",
+              "Rest Parameter (...args)",
+              "import.meta.url",
+              "Reflect API"
             ],
-            "a": 0,
-            "explain": "Arrow function mewarisi this dari scope tempatnya didefinisikan."
+            "a": 1,
+            "explain": "Rest Parameter (...args) digunakan untuk mengumpulkan jumlah argumen tak terbatas menjadi sebuah array."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat mengembalikan nilai langsung pada arrow function satu baris tanpa kata kunci return:",
+            "code": "const kali = (a, b) ___ a * b;",
+            "accept": [
+              "=>"
+            ],
+            "explain": "Gunakan => untuk mengembalikan nilai langsung pada arrow function satu baris tanpa kata kunci return."
           },
           {
             "type": "mc",
-            "q": "Karakteristik penting Arrow Function (() => {}) di JS #6:",
+            "q": "Apa fungsi utama dari `Lexical this` dalam topik Arrow Functions (JavaScript)?",
             "options": [
-              "Tidak memiliki binding `this` sendiri (mengambil lexical this)",
-              "Wajib memakai kata function",
-              "Tidak bisa mengembalikan nilai",
-              "Hanya bisa menerima satu argumen"
+              "struktur LIFO tempat frame fungsi JavaScript sinkron dieksekusi satu per satu",
+              "membaca respons HTTP besar secara bertahap per potongan byte (ReadableStream)",
+              "mewarisi konteks this dari lingkup luar di mana arrow function didefinisikan",
+              "meminta browser melindungi data lokal dari penghapusan otomatis saat memori penuh"
             ],
-            "a": 0,
-            "explain": "Arrow function mewarisi this dari scope tempatnya didefinisikan."
+            "a": 2,
+            "explain": "Lexical this berperan untuk mewarisi konteks this dari lingkup luar di mana arrow function didefinisikan."
           },
           {
-            "type": "mc",
-            "q": "Karakteristik penting Arrow Function (() => {}) di JS #7:",
-            "options": [
-              "Tidak memiliki binding `this` sendiri (mengambil lexical this)",
-              "Wajib memakai kata function",
-              "Tidak bisa mengembalikan nilai",
-              "Hanya bisa menerima satu argumen"
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat membungkus objek dengan tanda kurung agar tidak dianggap blok fungsi:",
+            "code": "const buat = (id) => ___({ id });",
+            "accept": [
+              ""
             ],
-            "a": 0,
-            "explain": "Arrow function mewarisi this dari scope tempatnya didefinisikan."
+            "explain": "Gunakan  untuk membungkus objek dengan tanda kurung agar tidak dianggap blok fungsi."
           },
           {
-            "type": "mc",
-            "q": "Karakteristik penting Arrow Function (() => {}) di JS #8:",
-            "options": [
-              "Tidak memiliki binding `this` sendiri (mengambil lexical this)",
-              "Wajib memakai kata function",
-              "Tidak bisa mengembalikan nilai",
-              "Hanya bisa menerima satu argumen"
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat menetapkan nilai bawaan parameter fungsi saat argumen tidak dikirim:",
+            "code": "const sapa = (nama ___ \"Teman\") => nama;",
+            "accept": [
+              "="
             ],
-            "a": 0,
-            "explain": "Arrow function mewarisi this dari scope tempatnya didefinisikan."
+            "explain": "Gunakan = untuk menetapkan nilai bawaan parameter fungsi saat argumen tidak dikirim."
           },
           {
-            "type": "mc",
-            "q": "Karakteristik penting Arrow Function (() => {}) di JS #9:",
-            "options": [
-              "Tidak memiliki binding `this` sendiri (mengambil lexical this)",
-              "Wajib memakai kata function",
-              "Tidak bisa mengembalikan nilai",
-              "Hanya bisa menerima satu argumen"
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat mengumpulkan jumlah argumen tak terbatas menjadi sebuah array:",
+            "code": "const jumlah = (___nums) => nums.length;",
+            "accept": [
+              "..."
             ],
-            "a": 0,
-            "explain": "Arrow function mewarisi this dari scope tempatnya didefinisikan."
-          },
-          {
-            "type": "mc",
-            "q": "Karakteristik penting Arrow Function (() => {}) di JS #10:",
-            "options": [
-              "Tidak memiliki binding `this` sendiri (mengambil lexical this)",
-              "Wajib memakai kata function",
-              "Tidak bisa mengembalikan nilai",
-              "Hanya bisa menerima satu argumen"
-            ],
-            "a": 0,
-            "explain": "Arrow function mewarisi this dari scope tempatnya didefinisikan."
+            "explain": "Gunakan ... untuk mengumpulkan jumlah argumen tak terbatas menjadi sebuah array."
           }
         ]
       },
@@ -2241,123 +2217,117 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Tiga status (state) yang dimiliki sebuah Promise JS #1:",
+            "q": "Pada JavaScript (Promise & Asynchronous), konsep atau sintaks yang berfungsi untuk membungkus operasi asinkron agar menghasilkan nilai sukses atau galat di masa depan adalah",
             "options": [
-              "Pending, Fulfilled, Rejected",
-              "Start, Running, End",
-              "Open, Closed, Error",
-              "Init, Process, Done"
+              "Event Delegation",
+              "Call Stack",
+              "new Promise((resolve, reject))",
+              "res.body.getReader()"
             ],
-            "a": 0,
-            "explain": "Promise memiliki state: pending, fulfilled, atau rejected."
+            "a": 2,
+            "explain": "new Promise((resolve, reject)) digunakan untuk membungkus operasi asinkron agar menghasilkan nilai sukses atau galat di masa depan."
           },
           {
             "type": "mc",
-            "q": "Tiga status (state) yang dimiliki sebuah Promise JS #2:",
+            "q": "Pada JavaScript (Promise & Asynchronous), konsep atau sintaks yang berfungsi untuk menulis kode asinkron berbasis Promise dengan alur baca linear seperti sinkron adalah",
             "options": [
-              "Pending, Fulfilled, Rejected",
-              "Start, Running, End",
-              "Open, Closed, Error",
-              "Init, Process, Done"
+              "AbortController",
+              "Cache Storage API",
+              "function* & yield",
+              "async / await"
             ],
-            "a": 0,
-            "explain": "Promise memiliki state: pending, fulfilled, atau rejected."
+            "a": 3,
+            "explain": "async / await digunakan untuk menulis kode asinkron berbasis Promise dengan alur baca linear seperti sinkron."
           },
           {
             "type": "mc",
-            "q": "Tiga status (state) yang dimiliki sebuah Promise JS #3:",
+            "q": "Pada JavaScript (Promise & Asynchronous), konsep atau sintaks yang berfungsi untuk menjalankan beberapa Promise secara paralel dan gagal cepat bila satu saja ditolak adalah",
             "options": [
-              "Pending, Fulfilled, Rejected",
-              "Start, Running, End",
-              "Open, Closed, Error",
-              "Init, Process, Done"
+              "Promise.all()",
+              "import.meta.url",
+              "Reflect API",
+              "worker.terminate()"
             ],
             "a": 0,
-            "explain": "Promise memiliki state: pending, fulfilled, atau rejected."
+            "explain": "Promise.all() digunakan untuk menjalankan beberapa Promise secara paralel dan gagal cepat bila satu saja ditolak."
           },
           {
             "type": "mc",
-            "q": "Tiga status (state) yang dimiliki sebuah Promise JS #4:",
+            "q": "Pada JavaScript (Promise & Asynchronous), konsep atau sintaks yang berfungsi untuk menunggu seluruh Promise selesai dan melaporkan status fulfilled maupun rejected tiap item adalah",
             "options": [
-              "Pending, Fulfilled, Rejected",
-              "Start, Running, End",
-              "Open, Closed, Error",
-              "Init, Process, Done"
+              "Transferable Objects",
+              "Promise.allSettled()",
+              "Optional Chaining (?.)",
+              "async / await"
             ],
-            "a": 0,
-            "explain": "Promise memiliki state: pending, fulfilled, atau rejected."
+            "a": 1,
+            "explain": "Promise.allSettled() digunakan untuk menunggu seluruh Promise selesai dan melaporkan status fulfilled maupun rejected tiap item."
           },
           {
             "type": "mc",
-            "q": "Tiga status (state) yang dimiliki sebuah Promise JS #5:",
+            "q": "Pada JavaScript (Promise & Asynchronous), konsep atau sintaks yang berfungsi untuk menjalankan logika pembersihan (seperti matikan spinner) baik Promise sukses maupun gagal adalah",
             "options": [
-              "Pending, Fulfilled, Rejected",
-              "Start, Running, End",
-              "Open, Closed, Error",
-              "Init, Process, Done"
+              "new Promise((resolve, reject))",
+              "event.preventDefault()",
+              ".finally()",
+              "Getter & Setter (get/set)"
             ],
-            "a": 0,
-            "explain": "Promise memiliki state: pending, fulfilled, atau rejected."
+            "a": 2,
+            "explain": ".finally() digunakan untuk menjalankan logika pembersihan (seperti matikan spinner) baik Promise sukses maupun gagal."
           },
           {
             "type": "mc",
-            "q": "Tiga status (state) yang dimiliki sebuah Promise JS #6:",
+            "q": "Apa fungsi utama dari `new Promise((resolve, reject))` dalam topik Promise & Asynchronous (JavaScript)?",
             "options": [
-              "Pending, Fulfilled, Rejected",
-              "Start, Running, End",
-              "Open, Closed, Error",
-              "Init, Process, Done"
+              "mendefinisikan fungsi generator yang bisa dijeda dan dilanjutkan sembari menghasilkan nilai bertahap",
+              "menerapkan validasi otomatis atau sistem reaktivitas (seperti Vue 3) saat properti diubah",
+              "membungkus operasi asinkron agar menghasilkan nilai sukses atau galat di masa depan",
+              "keterbatasan Web Worker yang tidak memiliki akses langsung ke document atau window"
             ],
-            "a": 0,
-            "explain": "Promise memiliki state: pending, fulfilled, atau rejected."
+            "a": 2,
+            "explain": "new Promise((resolve, reject)) berperan untuk membungkus operasi asinkron agar menghasilkan nilai sukses atau galat di masa depan."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat menulis kode asinkron berbasis Promise dengan alur baca linear seperti sinkron:",
+            "code": "___ function ambil() { return await fetch(\"/api\"); }",
+            "accept": [
+              "async"
+            ],
+            "explain": "Gunakan async untuk menulis kode asinkron berbasis Promise dengan alur baca linear seperti sinkron."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat menjalankan beberapa Promise secara paralel dan gagal cepat bila satu saja ditolak:",
+            "code": "const hasil = await Promise.___([p1, p2]);",
+            "accept": [
+              "all"
+            ],
+            "explain": "Gunakan all untuk menjalankan beberapa Promise secara paralel dan gagal cepat bila satu saja ditolak."
           },
           {
             "type": "mc",
-            "q": "Tiga status (state) yang dimiliki sebuah Promise JS #7:",
+            "q": "Apa fungsi utama dari `Promise.allSettled()` dalam topik Promise & Asynchronous (JavaScript)?",
             "options": [
-              "Pending, Fulfilled, Rejected",
-              "Start, Running, End",
-              "Open, Closed, Error",
-              "Init, Process, Done"
+              "mengontrol pembacaan dan validasi penulisan properti objek secara transparan",
+              "menunggu seluruh Promise selesai dan melaporkan status fulfilled maupun rejected tiap item",
+              "membatalkan permintaan fetch yang sedang berjalan saat user berpindah halaman atau timeout",
+              "menyimpan pasangan Request dan Response HTTP untuk mendukung aplikasi PWA offline"
             ],
-            "a": 0,
-            "explain": "Promise memiliki state: pending, fulfilled, atau rejected."
+            "a": 1,
+            "explain": "Promise.allSettled() berperan untuk menunggu seluruh Promise selesai dan melaporkan status fulfilled maupun rejected tiap item."
           },
           {
             "type": "mc",
-            "q": "Tiga status (state) yang dimiliki sebuah Promise JS #8:",
+            "q": "Apa fungsi utama dari `.finally()` dalam topik Promise & Asynchronous (JavaScript)?",
             "options": [
-              "Pending, Fulfilled, Rejected",
-              "Start, Running, End",
-              "Open, Closed, Error",
-              "Init, Process, Done"
+              "basis data objek asinkron berkapasitas besar di browser untuk menyimpan Blob, audio, dan data offline",
+              "menyediakan URL lokasi berkas modul ES aktif untuk menyelesaikan jalur aset relatif",
+              "menjalankan logika pembersihan (seperti matikan spinner) baik Promise sukses maupun gagal",
+              "menyediakan metode standar untuk meneruskan perilaku default operasi di dalam trap Proxy"
             ],
-            "a": 0,
-            "explain": "Promise memiliki state: pending, fulfilled, atau rejected."
-          },
-          {
-            "type": "mc",
-            "q": "Tiga status (state) yang dimiliki sebuah Promise JS #9:",
-            "options": [
-              "Pending, Fulfilled, Rejected",
-              "Start, Running, End",
-              "Open, Closed, Error",
-              "Init, Process, Done"
-            ],
-            "a": 0,
-            "explain": "Promise memiliki state: pending, fulfilled, atau rejected."
-          },
-          {
-            "type": "mc",
-            "q": "Tiga status (state) yang dimiliki sebuah Promise JS #10:",
-            "options": [
-              "Pending, Fulfilled, Rejected",
-              "Start, Running, End",
-              "Open, Closed, Error",
-              "Init, Process, Done"
-            ],
-            "a": 0,
-            "explain": "Promise memiliki state: pending, fulfilled, atau rejected."
+            "a": 2,
+            "explain": ".finally() berperan untuk menjalankan logika pembersihan (seperti matikan spinner) baik Promise sukses maupun gagal."
           }
         ]
       },
@@ -2495,123 +2465,114 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Metode untuk menambahkan event listener pada elemen DOM #1:",
+            "q": "Pada JavaScript (DOM & Event Handling), konsep atau sintaks yang berfungsi untuk memilih elemen DOM pertama yang cocok dengan CSS selector tertentu adalah",
             "options": [
-              "element.addEventListener(\"click\", handler)",
-              "element.attach(\"click\")",
-              "element.listen(\"click\")",
-              "element.bindEvent(\"click\")"
+              "document.querySelector()",
+              "constructor()",
+              "Macrotask Queue",
+              "CORS Preflight (OPTIONS)"
             ],
             "a": 0,
-            "explain": "addEventListener mendaftarkan fungsi penangan aksi/event."
+            "explain": "document.querySelector() digunakan untuk memilih elemen DOM pertama yang cocok dengan CSS selector tertentu."
           },
           {
             "type": "mc",
-            "q": "Metode untuk menambahkan event listener pada elemen DOM #2:",
+            "q": "Pada JavaScript (DOM & Event Handling), konsep atau sintaks yang berfungsi untuk mendaftarkan fungsi penangan event seperti click atau submit pada elemen DOM adalah",
             "options": [
-              "element.addEventListener(\"click\", handler)",
-              "element.attach(\"click\")",
-              "element.listen(\"click\")",
-              "element.bindEvent(\"click\")"
+              "JSON.stringify() Header",
+              "addEventListener()",
+              "Named Export & Import",
+              "Lazy Evaluation"
             ],
-            "a": 0,
-            "explain": "addEventListener mendaftarkan fungsi penangan aksi/event."
+            "a": 1,
+            "explain": "addEventListener() digunakan untuk mendaftarkan fungsi penangan event seperti click atau submit pada elemen DOM."
           },
           {
             "type": "mc",
-            "q": "Metode untuk menambahkan event listener pada elemen DOM #3:",
+            "q": "Pada JavaScript (DOM & Event Handling), konsep atau sintaks yang berfungsi untuk mencegah aksi bawaan browser seperti reload halaman saat submit form adalah",
             "options": [
-              "element.addEventListener(\"click\", handler)",
-              "element.attach(\"click\")",
-              "element.listen(\"click\")",
-              "element.bindEvent(\"click\")"
+              "Symbol.iterator",
+              "Object.freeze()",
+              "event.preventDefault()",
+              "const vs let"
             ],
-            "a": 0,
-            "explain": "addEventListener mendaftarkan fungsi penangan aksi/event."
+            "a": 2,
+            "explain": "event.preventDefault() digunakan untuk mencegah aksi bawaan browser seperti reload halaman saat submit form."
           },
           {
             "type": "mc",
-            "q": "Metode untuk menambahkan event listener pada elemen DOM #4:",
+            "q": "Pada JavaScript (DOM & Event Handling), konsep atau sintaks yang berfungsi untuk memasang satu listener di elemen induk untuk menangani klik pada banyak elemen anak dinamis adalah",
             "options": [
-              "element.addEventListener(\"click\", handler)",
-              "element.attach(\"click\")",
-              "element.listen(\"click\")",
-              "element.bindEvent(\"click\")"
+              "Isolasi DOM Worker",
+              "Lexical this",
+              "Promise.allSettled()",
+              "Event Delegation"
             ],
-            "a": 0,
-            "explain": "addEventListener mendaftarkan fungsi penangan aksi/event."
+            "a": 3,
+            "explain": "Event Delegation digunakan untuk memasang satu listener di elemen induk untuk menangani klik pada banyak elemen anak dinamis."
           },
           {
             "type": "mc",
-            "q": "Metode untuk menambahkan event listener pada elemen DOM #5:",
+            "q": "Pada JavaScript (DOM & Event Handling), konsep atau sintaks yang berfungsi untuk menulis teks aman anti-XSS memakai textContent alih-alih menyuntikkan HTML mentah adalah",
             "options": [
-              "element.addEventListener(\"click\", handler)",
-              "element.attach(\"click\")",
-              "element.listen(\"click\")",
-              "element.bindEvent(\"click\")"
+              "textContent vs innerHTML",
+              "Promise.all()",
+              "Microtask Queue",
+              "JSON.stringify() Header"
             ],
             "a": 0,
-            "explain": "addEventListener mendaftarkan fungsi penangan aksi/event."
+            "explain": "textContent vs innerHTML digunakan untuk menulis teks aman anti-XSS memakai textContent alih-alih menyuntikkan HTML mentah."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat memilih elemen DOM pertama yang cocok dengan CSS selector tertentu:",
+            "code": "const btn = document.___(\"#simpan\");",
+            "accept": [
+              "querySelector"
+            ],
+            "explain": "Gunakan querySelector untuk memilih elemen DOM pertama yang cocok dengan CSS selector tertentu."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat mendaftarkan fungsi penangan event seperti click atau submit pada elemen DOM:",
+            "code": "btn.___(\"click\", onSave);",
+            "accept": [
+              "addEventListener"
+            ],
+            "explain": "Gunakan addEventListener untuk mendaftarkan fungsi penangan event seperti click atau submit pada elemen DOM."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat mencegah aksi bawaan browser seperti reload halaman saat submit form:",
+            "code": "form.onsubmit = (e) => { e.___(); };",
+            "accept": [
+              "preventDefault"
+            ],
+            "explain": "Gunakan preventDefault untuk mencegah aksi bawaan browser seperti reload halaman saat submit form."
           },
           {
             "type": "mc",
-            "q": "Metode untuk menambahkan event listener pada elemen DOM #6:",
+            "q": "Apa fungsi utama dari `Event Delegation` dalam topik DOM & Event Handling (JavaScript)?",
             "options": [
-              "element.addEventListener(\"click\", handler)",
-              "element.attach(\"click\")",
-              "element.listen(\"click\")",
-              "element.bindEvent(\"click\")"
+              "antrean prioritas tinggi (Promise.then, queueMicrotask) yang dikuras sebelum macrotask berikutnya",
+              "mengirim payload JSON dengan header Content-Type: application/json",
+              "mengekspor dan mengimpor simbol spesifik agar bundler dapat melakukan tree-shaking",
+              "memasang satu listener di elemen induk untuk menangani klik pada banyak elemen anak dinamis"
             ],
-            "a": 0,
-            "explain": "addEventListener mendaftarkan fungsi penangan aksi/event."
+            "a": 3,
+            "explain": "Event Delegation berperan untuk memasang satu listener di elemen induk untuk menangani klik pada banyak elemen anak dinamis."
           },
           {
             "type": "mc",
-            "q": "Metode untuk menambahkan event listener pada elemen DOM #7:",
+            "q": "Apa fungsi utama dari `textContent vs innerHTML` dalam topik DOM & Event Handling (JavaScript)?",
             "options": [
-              "element.addEventListener(\"click\", handler)",
-              "element.attach(\"click\")",
-              "element.listen(\"click\")",
-              "element.bindEvent(\"click\")"
+              "menulis teks aman anti-XSS memakai textContent alih-alih menyuntikkan HTML mentah",
+              "meminta browser melindungi data lokal dari penghapusan otomatis saat memori penuh",
+              "protokol standar yang membuat objek kustom dapat diulang menggunakan loop for...of",
+              "mengunci objek agar propertinya tidak dapat ditambah, dihapus, atau diubah nilainya"
             ],
             "a": 0,
-            "explain": "addEventListener mendaftarkan fungsi penangan aksi/event."
-          },
-          {
-            "type": "mc",
-            "q": "Metode untuk menambahkan event listener pada elemen DOM #8:",
-            "options": [
-              "element.addEventListener(\"click\", handler)",
-              "element.attach(\"click\")",
-              "element.listen(\"click\")",
-              "element.bindEvent(\"click\")"
-            ],
-            "a": 0,
-            "explain": "addEventListener mendaftarkan fungsi penangan aksi/event."
-          },
-          {
-            "type": "mc",
-            "q": "Metode untuk menambahkan event listener pada elemen DOM #9:",
-            "options": [
-              "element.addEventListener(\"click\", handler)",
-              "element.attach(\"click\")",
-              "element.listen(\"click\")",
-              "element.bindEvent(\"click\")"
-            ],
-            "a": 0,
-            "explain": "addEventListener mendaftarkan fungsi penangan aksi/event."
-          },
-          {
-            "type": "mc",
-            "q": "Metode untuk menambahkan event listener pada elemen DOM #10:",
-            "options": [
-              "element.addEventListener(\"click\", handler)",
-              "element.attach(\"click\")",
-              "element.listen(\"click\")",
-              "element.bindEvent(\"click\")"
-            ],
-            "a": 0,
-            "explain": "addEventListener mendaftarkan fungsi penangan aksi/event."
+            "explain": "textContent vs innerHTML berperan untuk menulis teks aman anti-XSS memakai textContent alih-alih menyuntikkan HTML mentah."
           }
         ]
       },
@@ -2724,7 +2685,7 @@ const CONTENT_JS = [
             "accept": [
               "super"
             ],
-            "explain": "super()."
+            "explain": "Jawaban yang tepat adalah super() sesuai konsep Array Lanjutan di JavaScript."
           }
         ]
       },
@@ -2848,123 +2809,117 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Topik Advance [Class & OOP] #1:",
+            "q": "Pada JavaScript (Class & OOP Modern), konsep atau sintaks yang berfungsi untuk metode khusus yang otomatis dipanggil untuk menginisialisasi properti saat new Class() dibuat adalah",
             "options": [
-              "Pewarisan prototipe dan encapsulasi class modern",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Object.freeze()",
+              "constructor()",
+              "const vs let",
+              "Objek Literal Return ({})"
             ],
-            "a": 0,
-            "explain": "Pewarisan prototipe dan encapsulasi class modern."
+            "a": 1,
+            "explain": "constructor() digunakan untuk metode khusus yang otomatis dipanggil untuk menginisialisasi properti saat new Class() dibuat."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Class & OOP] #2:",
+            "q": "Pada JavaScript (Class & OOP Modern), konsep atau sintaks yang berfungsi untuk mewarisi metode dari kelas induk dan memanggil konstruktor kelas induk adalah",
             "options": [
-              "Pewarisan prototipe dan encapsulasi class modern",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Lexical this",
+              "Promise.allSettled()",
+              "extends & super()",
+              "constructor()"
             ],
-            "a": 0,
-            "explain": "Pewarisan prototipe dan encapsulasi class modern."
+            "a": 2,
+            "explain": "extends & super() digunakan untuk mewarisi metode dari kelas induk dan memanggil konstruktor kelas induk."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Class & OOP] #3:",
+            "q": "Pada JavaScript (Class & OOP Modern), konsep atau sintaks yang berfungsi untuk menyembunyikan properti internal kelas agar tidak bisa diakses langsung dari luar adalah",
             "options": [
-              "Pewarisan prototipe dan encapsulasi class modern",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "textContent vs innerHTML",
+              "Microtask Queue",
+              "JSON.stringify() Header",
+              "Private Field (#saldo)"
             ],
-            "a": 0,
-            "explain": "Pewarisan prototipe dan encapsulasi class modern."
+            "a": 3,
+            "explain": "Private Field (#saldo) digunakan untuk menyembunyikan properti internal kelas agar tidak bisa diakses langsung dari luar."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Class & OOP] #4:",
+            "q": "Pada JavaScript (Class & OOP Modern), konsep atau sintaks yang berfungsi untuk metode utilitas yang dipanggil langsung pada nama kelas tanpa membuat instance objek adalah",
             "options": [
-              "Pewarisan prototipe dan encapsulasi class modern",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "static Method",
+              "res.body.getReader()",
+              "navigator.storage.persist()",
+              "Symbol.iterator"
             ],
             "a": 0,
-            "explain": "Pewarisan prototipe dan encapsulasi class modern."
+            "explain": "static Method digunakan untuk metode utilitas yang dipanggil langsung pada nama kelas tanpa membuat instance objek."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Class & OOP] #5:",
+            "q": "Pada JavaScript (Class & OOP Modern), konsep atau sintaks yang berfungsi untuk mengontrol pembacaan dan validasi penulisan properti objek secara transparan adalah",
             "options": [
-              "Pewarisan prototipe dan encapsulasi class modern",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "function* & yield",
+              "Getter & Setter (get/set)",
+              "get / set Trap",
+              "Isolasi DOM Worker"
             ],
-            "a": 0,
-            "explain": "Pewarisan prototipe dan encapsulasi class modern."
+            "a": 1,
+            "explain": "Getter & Setter (get/set) digunakan untuk mengontrol pembacaan dan validasi penulisan properti objek secara transparan."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat metode khusus yang otomatis dipanggil untuk menginisialisasi properti saat new Class() dibuat:",
+            "code": "class User {\n  ___(nama) { this.nama = nama; }\n}",
+            "accept": [
+              "constructor"
+            ],
+            "explain": "Gunakan constructor untuk metode khusus yang otomatis dipanggil untuk menginisialisasi properti saat new Class() dibuat."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat mewarisi metode dari kelas induk dan memanggil konstruktor kelas induk:",
+            "code": "class Admin ___ User {}",
+            "accept": [
+              "extends"
+            ],
+            "explain": "Gunakan extends untuk mewarisi metode dari kelas induk dan memanggil konstruktor kelas induk."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Class & OOP] #6:",
+            "q": "Apa fungsi utama dari `Private Field (#saldo)` dalam topik Class & OOP Modern (JavaScript)?",
             "options": [
-              "Pewarisan prototipe dan encapsulasi class modern",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "protokol standar yang membuat objek kustom dapat diulang menggunakan loop for...of",
+              "mengunci objek agar propertinya tidak dapat ditambah, dihapus, atau diubah nilainya",
+              "memilih deklarasi variabel imutabel vs yang boleh di-reassign",
+              "menyembunyikan properti internal kelas agar tidak bisa diakses langsung dari luar"
             ],
-            "a": 0,
-            "explain": "Pewarisan prototipe dan encapsulasi class modern."
+            "a": 3,
+            "explain": "Private Field (#saldo) berperan untuk menyembunyikan properti internal kelas agar tidak bisa diakses langsung dari luar."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Class & OOP] #7:",
+            "q": "Apa fungsi utama dari `static Method` dalam topik Class & OOP Modern (JavaScript)?",
             "options": [
-              "Pewarisan prototipe dan encapsulasi class modern",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "metode utilitas yang dipanggil langsung pada nama kelas tanpa membuat instance objek",
+              "keterbatasan Web Worker yang tidak memiliki akses langsung ke document atau window",
+              "mewarisi konteks this dari lingkup luar di mana arrow function didefinisikan",
+              "menunggu seluruh Promise selesai dan melaporkan status fulfilled maupun rejected tiap item"
             ],
             "a": 0,
-            "explain": "Pewarisan prototipe dan encapsulasi class modern."
+            "explain": "static Method berperan untuk metode utilitas yang dipanggil langsung pada nama kelas tanpa membuat instance objek."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Class & OOP] #8:",
+            "q": "Apa fungsi utama dari `Getter & Setter (get/set)` dalam topik Class & OOP Modern (JavaScript)?",
             "options": [
-              "Pewarisan prototipe dan encapsulasi class modern",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "menjalankan beberapa Promise secara paralel dan gagal cepat bila satu saja ditolak",
+              "mengontrol pembacaan dan validasi penulisan properti objek secara transparan",
+              "menulis teks aman anti-XSS memakai textContent alih-alih menyuntikkan HTML mentah",
+              "antrean prioritas tinggi (Promise.then, queueMicrotask) yang dikuras sebelum macrotask berikutnya"
             ],
-            "a": 0,
-            "explain": "Pewarisan prototipe dan encapsulasi class modern."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [Class & OOP] #9:",
-            "options": [
-              "Pewarisan prototipe dan encapsulasi class modern",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "Pewarisan prototipe dan encapsulasi class modern."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [Class & OOP] #10:",
-            "options": [
-              "Pewarisan prototipe dan encapsulasi class modern",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "Pewarisan prototipe dan encapsulasi class modern."
+            "a": 1,
+            "explain": "Getter & Setter (get/set) berperan untuk mengontrol pembacaan dan validasi penulisan properti objek secara transparan."
           }
         ]
       },
@@ -2975,123 +2930,120 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Topik Advance [Event Loop] #1:",
+            "q": "Pada JavaScript (Event Loop & Task Queue), konsep atau sintaks yang berfungsi untuk struktur LIFO tempat frame fungsi JavaScript sinkron dieksekusi satu per satu adalah",
             "options": [
-              "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Call Stack",
+              "Getter & Setter (get/set)",
+              "AbortController",
+              "Cache Storage API"
             ],
             "a": 0,
-            "explain": "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks."
+            "explain": "Call Stack digunakan untuk struktur LIFO tempat frame fungsi JavaScript sinkron dieksekusi satu per satu."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Event Loop] #2:",
+            "q": "Pada JavaScript (Event Loop & Task Queue), konsep atau sintaks yang berfungsi untuk antrean prioritas tinggi (Promise.then, queueMicrotask) yang dikuras sebelum macrotask berikutnya adalah",
             "options": [
-              "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "IndexedDB",
+              "Microtask Queue",
+              "import.meta.url",
+              "Reflect API"
             ],
-            "a": 0,
-            "explain": "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks."
+            "a": 1,
+            "explain": "Microtask Queue digunakan untuk antrean prioritas tinggi (Promise.then, queueMicrotask) yang dikuras sebelum macrotask berikutnya."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Event Loop] #3:",
+            "q": "Pada JavaScript (Event Loop & Task Queue), konsep atau sintaks yang berfungsi untuk antrean tugas seperti setTimeout, setInterval, dan event I/O browser adalah",
             "options": [
-              "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "new Proxy(target, handler)",
+              "Transferable Objects",
+              "Macrotask Queue",
+              "Optional Chaining (?.)"
             ],
-            "a": 0,
-            "explain": "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks."
+            "a": 2,
+            "explain": "Macrotask Queue digunakan untuk antrean tugas seperti setTimeout, setInterval, dan event I/O browser."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Event Loop] #4:",
+            "q": "Pada JavaScript (Event Loop & Task Queue), konsep atau sintaks yang berfungsi untuk menjadwalkan fungsi berjalan tepat setelah stack sinkron kosong sebelum render browser adalah",
             "options": [
-              "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Short-Circuit (??)",
+              "new Promise((resolve, reject))",
+              "event.preventDefault()",
+              "queueMicrotask()"
             ],
-            "a": 0,
-            "explain": "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks."
+            "a": 3,
+            "explain": "queueMicrotask() digunakan untuk menjadwalkan fungsi berjalan tepat setelah stack sinkron kosong sebelum render browser."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Event Loop] #5:",
+            "q": "Pada JavaScript (Event Loop & Task Queue), konsep atau sintaks yang berfungsi untuk menyelaraskan pembaruan animasi visual tepat sebelum browser menggambar frame berikutnya adalah",
             "options": [
-              "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "requestAnimationFrame()",
+              "addEventListener()",
+              "static Method",
+              "fetch() + res.ok"
             ],
             "a": 0,
-            "explain": "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks."
+            "explain": "requestAnimationFrame() digunakan untuk menyelaraskan pembaruan animasi visual tepat sebelum browser menggambar frame berikutnya."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Event Loop] #6:",
+            "q": "Apa fungsi utama dari `Call Stack` dalam topik Event Loop & Task Queue (JavaScript)?",
             "options": [
-              "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "struktur LIFO tempat frame fungsi JavaScript sinkron dieksekusi satu per satu",
+              "menyediakan metode standar untuk meneruskan perilaku default operasi di dalam trap Proxy",
+              "menghentikan eksekusi Worker seketika bila komputasi melebihi batas timeout",
+              "mengembalikan nilai langsung pada arrow function satu baris tanpa kata kunci return"
             ],
             "a": 0,
-            "explain": "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks."
+            "explain": "Call Stack berperan untuk struktur LIFO tempat frame fungsi JavaScript sinkron dieksekusi satu per satu."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Event Loop] #7:",
+            "q": "Apa fungsi utama dari `Microtask Queue` dalam topik Event Loop & Task Queue (JavaScript)?",
             "options": [
-              "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "mengakses properti objek bersarang secara aman tanpa TypeError",
+              "antrean prioritas tinggi (Promise.then, queueMicrotask) yang dikuras sebelum macrotask berikutnya",
+              "menulis kode asinkron berbasis Promise dengan alur baca linear seperti sinkron",
+              "memasang satu listener di elemen induk untuk menangani klik pada banyak elemen anak dinamis"
             ],
-            "a": 0,
-            "explain": "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks."
+            "a": 1,
+            "explain": "Microtask Queue berperan untuk antrean prioritas tinggi (Promise.then, queueMicrotask) yang dikuras sebelum macrotask berikutnya."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Event Loop] #8:",
+            "q": "Apa fungsi utama dari `Macrotask Queue` dalam topik Event Loop & Task Queue (JavaScript)?",
             "options": [
-              "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "mencegah aksi bawaan browser seperti reload halaman saat submit form",
+              "mengontrol pembacaan dan validasi penulisan properti objek secara transparan",
+              "antrean tugas seperti setTimeout, setInterval, dan event I/O browser",
+              "membatalkan permintaan fetch yang sedang berjalan saat user berpindah halaman atau timeout"
             ],
-            "a": 0,
-            "explain": "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks."
+            "a": 2,
+            "explain": "Macrotask Queue berperan untuk antrean tugas seperti setTimeout, setInterval, dan event I/O browser."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat menjadwalkan fungsi berjalan tepat setelah stack sinkron kosong sebelum render browser:",
+            "code": "___(() => updateState());",
+            "accept": [
+              "queueMicrotask"
+            ],
+            "explain": "Gunakan queueMicrotask untuk menjadwalkan fungsi berjalan tepat setelah stack sinkron kosong sebelum render browser."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Event Loop] #9:",
+            "q": "Apa fungsi utama dari `requestAnimationFrame()` dalam topik Event Loop & Task Queue (JavaScript)?",
             "options": [
-              "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "menyelaraskan pembaruan animasi visual tepat sebelum browser menggambar frame berikutnya",
+              "menggabungkan ekspor dari beberapa modul dalam satu folder ke satu titik masuk",
+              "mencegat dan menyesuaikan operasi dasar objek seperti baca, tulis, dan hapus properti",
+              "memindahkan kepemilikan ArrayBuffer ke Worker tanpa menyalin memori (zero-copy)"
             ],
             "a": 0,
-            "explain": "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [Event Loop] #10:",
-            "options": [
-              "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "Mekanisme loop eksekusi call stack, microtasks, dan macrotasks."
+            "explain": "requestAnimationFrame() berperan untuk menyelaraskan pembaruan animasi visual tepat sebelum browser menggambar frame berikutnya."
           }
         ]
       },
@@ -3102,123 +3054,117 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Topik Advance [Fetch & Streaming] #1:",
+            "q": "Pada JavaScript (Fetch & Streaming API), konsep atau sintaks yang berfungsi untuk memeriksa status HTTP 200–299 karena fetch hanya reject saat kegagalan jaringan adalah",
             "options": [
-              "ReadableStream dan transmisi data berukuran besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "new Worker()",
+              "Template Literal (`${x}`)",
+              "Rest Parameter (...args)",
+              "fetch() + res.ok"
             ],
-            "a": 0,
-            "explain": "ReadableStream dan transmisi data berukuran besar."
+            "a": 3,
+            "explain": "fetch() + res.ok digunakan untuk memeriksa status HTTP 200–299 karena fetch hanya reject saat kegagalan jaringan."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Fetch & Streaming] #2:",
+            "q": "Pada JavaScript (Fetch & Streaming API), konsep atau sintaks yang berfungsi untuk membatalkan permintaan fetch yang sedang berjalan saat user berpindah halaman atau timeout adalah",
             "options": [
-              "ReadableStream dan transmisi data berukuran besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "AbortController",
+              "Default Parameter",
+              "document.querySelector()",
+              "Private Field (#saldo)"
             ],
             "a": 0,
-            "explain": "ReadableStream dan transmisi data berukuran besar."
+            "explain": "AbortController digunakan untuk membatalkan permintaan fetch yang sedang berjalan saat user berpindah halaman atau timeout."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Fetch & Streaming] #3:",
+            "q": "Pada JavaScript (Fetch & Streaming API), konsep atau sintaks yang berfungsi untuk membaca respons HTTP besar secara bertahap per potongan byte (ReadableStream) adalah",
             "options": [
-              "ReadableStream dan transmisi data berukuran besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "extends & super()",
+              "res.body.getReader()",
+              "queueMicrotask()",
+              "localStorage"
             ],
-            "a": 0,
-            "explain": "ReadableStream dan transmisi data berukuran besar."
+            "a": 1,
+            "explain": "res.body.getReader() digunakan untuk membaca respons HTTP besar secara bertahap per potongan byte (ReadableStream)."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Fetch & Streaming] #4:",
+            "q": "Pada JavaScript (Fetch & Streaming API), konsep atau sintaks yang berfungsi untuk mengirim payload JSON dengan header Content-Type: application/json adalah",
             "options": [
-              "ReadableStream dan transmisi data berukuran besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "CORS Preflight (OPTIONS)",
+              "Dynamic import()",
+              "JSON.stringify() Header",
+              "Async Generator (async function*)"
             ],
-            "a": 0,
-            "explain": "ReadableStream dan transmisi data berukuran besar."
+            "a": 2,
+            "explain": "JSON.stringify() Header digunakan untuk mengirim payload JSON dengan header Content-Type: application/json."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Fetch & Streaming] #5:",
+            "q": "Pada JavaScript (Fetch & Streaming API), konsep atau sintaks yang berfungsi untuk permintaan pemeriksaan otomatis browser sebelum mengirim request lintas origin dengan header kustom adalah",
             "options": [
-              "ReadableStream dan transmisi data berukuran besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Lazy Evaluation",
+              "Symbol()",
+              "=== (Strict Equality)",
+              "CORS Preflight (OPTIONS)"
             ],
-            "a": 0,
-            "explain": "ReadableStream dan transmisi data berukuran besar."
+            "a": 3,
+            "explain": "CORS Preflight (OPTIONS) digunakan untuk permintaan pemeriksaan otomatis browser sebelum mengirim request lintas origin dengan header kustom."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat memeriksa status HTTP 200–299 karena fetch hanya reject saat kegagalan jaringan:",
+            "code": "if (!res.___) throw new Error(res.status);",
+            "accept": [
+              "ok"
+            ],
+            "explain": "Gunakan ok untuk memeriksa status HTTP 200–299 karena fetch hanya reject saat kegagalan jaringan."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat membatalkan permintaan fetch yang sedang berjalan saat user berpindah halaman atau timeout:",
+            "code": "const ctrl = new ___();",
+            "accept": [
+              "AbortController"
+            ],
+            "explain": "Gunakan AbortController untuk membatalkan permintaan fetch yang sedang berjalan saat user berpindah halaman atau timeout."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Fetch & Streaming] #6:",
+            "q": "Apa fungsi utama dari `res.body.getReader()` dalam topik Fetch & Streaming API (JavaScript)?",
             "options": [
-              "ReadableStream dan transmisi data berukuran besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "menghasilkan aliran data asinkron yang dikonsumsi memakai for await...of",
+              "membaca respons HTTP besar secara bertahap per potongan byte (ReadableStream)",
+              "menjalankan skrip JavaScript berat di thread latar belakang agar UI tetap 60fps",
+              "menyisipkan ekspresi variabel ke dalam string secara ringkas"
             ],
-            "a": 0,
-            "explain": "ReadableStream dan transmisi data berukuran besar."
+            "a": 1,
+            "explain": "res.body.getReader() berperan untuk membaca respons HTTP besar secara bertahap per potongan byte (ReadableStream)."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Fetch & Streaming] #7:",
+            "q": "Apa fungsi utama dari `JSON.stringify() Header` dalam topik Fetch & Streaming API (JavaScript)?",
             "options": [
-              "ReadableStream dan transmisi data berukuran besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "membandingkan nilai sekaligus tipe data tanpa konversi implisit",
+              "menetapkan nilai bawaan parameter fungsi saat argumen tidak dikirim",
+              "mengirim payload JSON dengan header Content-Type: application/json",
+              "memilih elemen DOM pertama yang cocok dengan CSS selector tertentu"
             ],
-            "a": 0,
-            "explain": "ReadableStream dan transmisi data berukuran besar."
+            "a": 2,
+            "explain": "JSON.stringify() Header berperan untuk mengirim payload JSON dengan header Content-Type: application/json."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Fetch & Streaming] #8:",
+            "q": "Apa fungsi utama dari `CORS Preflight (OPTIONS)` dalam topik Fetch & Streaming API (JavaScript)?",
             "options": [
-              "ReadableStream dan transmisi data berukuran besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "menjalankan logika pembersihan (seperti matikan spinner) baik Promise sukses maupun gagal",
+              "mewarisi metode dari kelas induk dan memanggil konstruktor kelas induk",
+              "menjadwalkan fungsi berjalan tepat setelah stack sinkron kosong sebelum render browser",
+              "permintaan pemeriksaan otomatis browser sebelum mengirim request lintas origin dengan header kustom"
             ],
-            "a": 0,
-            "explain": "ReadableStream dan transmisi data berukuran besar."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [Fetch & Streaming] #9:",
-            "options": [
-              "ReadableStream dan transmisi data berukuran besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "ReadableStream dan transmisi data berukuran besar."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [Fetch & Streaming] #10:",
-            "options": [
-              "ReadableStream dan transmisi data berukuran besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "ReadableStream dan transmisi data berukuran besar."
+            "a": 3,
+            "explain": "CORS Preflight (OPTIONS) berperan untuk permintaan pemeriksaan otomatis browser sebelum mengirim request lintas origin dengan header kustom."
           }
         ]
       },
@@ -3229,123 +3175,120 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Topik Advance [Storage Modern] #1:",
+            "q": "Pada JavaScript (Storage Modern & IndexedDB), konsep atau sintaks yang berfungsi untuk penyimpanan key-value string sinkron per origin yang bertahan meski browser ditutup adalah",
             "options": [
-              "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Microtask Queue",
+              "JSON.stringify() Header",
+              "localStorage",
+              "Named Export & Import"
             ],
-            "a": 0,
-            "explain": "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar."
+            "a": 2,
+            "explain": "localStorage digunakan untuk penyimpanan key-value string sinkron per origin yang bertahan meski browser ditutup."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Storage Modern] #2:",
+            "q": "Pada JavaScript (Storage Modern & IndexedDB), konsep atau sintaks yang berfungsi untuk penyimpanan key-value sementara yang otomatis terhapus saat tab browser ditutup adalah",
             "options": [
-              "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "navigator.storage.persist()",
+              "Symbol.iterator",
+              "Object.freeze()",
+              "sessionStorage"
             ],
-            "a": 0,
-            "explain": "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar."
+            "a": 3,
+            "explain": "sessionStorage digunakan untuk penyimpanan key-value sementara yang otomatis terhapus saat tab browser ditutup."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Storage Modern] #3:",
+            "q": "Pada JavaScript (Storage Modern & IndexedDB), konsep atau sintaks yang berfungsi untuk basis data objek asinkron berkapasitas besar di browser untuk menyimpan Blob, audio, dan data offline adalah",
             "options": [
-              "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "IndexedDB",
+              "get / set Trap",
+              "Isolasi DOM Worker",
+              "Lexical this"
             ],
             "a": 0,
-            "explain": "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar."
+            "explain": "IndexedDB digunakan untuk basis data objek asinkron berkapasitas besar di browser untuk menyimpan Blob, audio, dan data offline."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Storage Modern] #4:",
+            "q": "Pada JavaScript (Storage Modern & IndexedDB), konsep atau sintaks yang berfungsi untuk menyimpan pasangan Request dan Response HTTP untuk mendukung aplikasi PWA offline adalah",
             "options": [
-              "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Implicit Return",
+              "Cache Storage API",
+              "Promise.all()",
+              "textContent vs innerHTML"
             ],
-            "a": 0,
-            "explain": "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar."
+            "a": 1,
+            "explain": "Cache Storage API digunakan untuk menyimpan pasangan Request dan Response HTTP untuk mendukung aplikasi PWA offline."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Storage Modern] #5:",
+            "q": "Pada JavaScript (Storage Modern & IndexedDB), konsep atau sintaks yang berfungsi untuk meminta browser melindungi data lokal dari penghapusan otomatis saat memori penuh adalah",
             "options": [
-              "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Event Delegation",
+              "Call Stack",
+              "navigator.storage.persist()",
+              "res.body.getReader()"
             ],
-            "a": 0,
-            "explain": "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar."
+            "a": 2,
+            "explain": "navigator.storage.persist() digunakan untuk meminta browser melindungi data lokal dari penghapusan otomatis saat memori penuh."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat penyimpanan key-value string sinkron per origin yang bertahan meski browser ditutup:",
+            "code": "localStorage.___(\"tema\", \"dark\");",
+            "accept": [
+              "setItem"
+            ],
+            "explain": "Gunakan setItem untuk penyimpanan key-value string sinkron per origin yang bertahan meski browser ditutup."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Storage Modern] #6:",
+            "q": "Apa fungsi utama dari `sessionStorage` dalam topik Storage Modern & IndexedDB (JavaScript)?",
             "options": [
-              "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "mewarisi konteks this dari lingkup luar di mana arrow function didefinisikan",
+              "menunggu seluruh Promise selesai dan melaporkan status fulfilled maupun rejected tiap item",
+              "metode khusus yang otomatis dipanggil untuk menginisialisasi properti saat new Class() dibuat",
+              "penyimpanan key-value sementara yang otomatis terhapus saat tab browser ditutup"
             ],
-            "a": 0,
-            "explain": "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar."
+            "a": 3,
+            "explain": "sessionStorage berperan untuk penyimpanan key-value sementara yang otomatis terhapus saat tab browser ditutup."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Storage Modern] #7:",
+            "q": "Apa fungsi utama dari `IndexedDB` dalam topik Storage Modern & IndexedDB (JavaScript)?",
             "options": [
-              "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "basis data objek asinkron berkapasitas besar di browser untuk menyimpan Blob, audio, dan data offline",
+              "menulis teks aman anti-XSS memakai textContent alih-alih menyuntikkan HTML mentah",
+              "antrean prioritas tinggi (Promise.then, queueMicrotask) yang dikuras sebelum macrotask berikutnya",
+              "mengirim payload JSON dengan header Content-Type: application/json"
             ],
             "a": 0,
-            "explain": "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar."
+            "explain": "IndexedDB berperan untuk basis data objek asinkron berkapasitas besar di browser untuk menyimpan Blob, audio, dan data offline."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Storage Modern] #8:",
+            "q": "Apa fungsi utama dari `Cache Storage API` dalam topik Storage Modern & IndexedDB (JavaScript)?",
             "options": [
-              "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "membaca respons HTTP besar secara bertahap per potongan byte (ReadableStream)",
+              "menyimpan pasangan Request dan Response HTTP untuk mendukung aplikasi PWA offline",
+              "meminta browser melindungi data lokal dari penghapusan otomatis saat memori penuh",
+              "protokol standar yang membuat objek kustom dapat diulang menggunakan loop for...of"
             ],
-            "a": 0,
-            "explain": "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar."
+            "a": 1,
+            "explain": "Cache Storage API berperan untuk menyimpan pasangan Request dan Response HTTP untuk mendukung aplikasi PWA offline."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Storage Modern] #9:",
+            "q": "Apa fungsi utama dari `navigator.storage.persist()` dalam topik Storage Modern & IndexedDB (JavaScript)?",
             "options": [
-              "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "mendefinisikan fungsi generator yang bisa dijeda dan dilanjutkan sembari menghasilkan nilai bertahap",
+              "menerapkan validasi otomatis atau sistem reaktivitas (seperti Vue 3) saat properti diubah",
+              "meminta browser melindungi data lokal dari penghapusan otomatis saat memori penuh",
+              "keterbatasan Web Worker yang tidak memiliki akses langsung ke document atau window"
             ],
-            "a": 0,
-            "explain": "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [Storage Modern] #10:",
-            "options": [
-              "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "IndexedDB untuk penyimpanan data offline terstruktur kapasitas besar."
+            "a": 2,
+            "explain": "navigator.storage.persist() berperan untuk meminta browser melindungi data lokal dari penghapusan otomatis saat memori penuh."
           }
         ]
       },
@@ -3356,123 +3299,117 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Topik Advance [ES Modules] #1:",
+            "q": "Pada JavaScript (ES Modules & Tooling), konsep atau sintaks yang berfungsi untuk mengekspor dan mengimpor simbol spesifik agar bundler dapat melakukan tree-shaking adalah",
             "options": [
-              "Tree shaking, static import, dan dynamic import()",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Transferable Objects",
+              "Named Export & Import",
+              "Optional Chaining (?.)",
+              "async / await"
             ],
-            "a": 0,
-            "explain": "Tree shaking, static import, dan dynamic import()."
+            "a": 1,
+            "explain": "Named Export & Import digunakan untuk mengekspor dan mengimpor simbol spesifik agar bundler dapat melakukan tree-shaking."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [ES Modules] #2:",
+            "q": "Pada JavaScript (ES Modules & Tooling), konsep atau sintaks yang berfungsi untuk memuat modul secara malas (lazy load) saat dibutuhkan untuk memperkecil bundle awal adalah",
             "options": [
-              "Tree shaking, static import, dan dynamic import()",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "new Promise((resolve, reject))",
+              "event.preventDefault()",
+              "Dynamic import()",
+              "Getter & Setter (get/set)"
             ],
-            "a": 0,
-            "explain": "Tree shaking, static import, dan dynamic import()."
+            "a": 2,
+            "explain": "Dynamic import() digunakan untuk memuat modul secara malas (lazy load) saat dibutuhkan untuk memperkecil bundle awal."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [ES Modules] #3:",
+            "q": "Pada JavaScript (ES Modules & Tooling), konsep atau sintaks yang berfungsi untuk menghapus fungsi ekspor yang tidak pernah dipakai dari berkas bundle produksi adalah",
             "options": [
-              "Tree shaking, static import, dan dynamic import()",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "static Method",
+              "fetch() + res.ok",
+              "IndexedDB",
+              "Tree Shaking"
             ],
-            "a": 0,
-            "explain": "Tree shaking, static import, dan dynamic import()."
+            "a": 3,
+            "explain": "Tree Shaking digunakan untuk menghapus fungsi ekspor yang tidak pernah dipakai dari berkas bundle produksi."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [ES Modules] #4:",
+            "q": "Pada JavaScript (ES Modules & Tooling), konsep atau sintaks yang berfungsi untuk menggabungkan ekspor dari beberapa modul dalam satu folder ke satu titik masuk adalah",
             "options": [
-              "Tree shaking, static import, dan dynamic import()",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Barrel File (index.js)",
+              "sessionStorage",
+              "new Proxy(target, handler)",
+              "Transferable Objects"
             ],
             "a": 0,
-            "explain": "Tree shaking, static import, dan dynamic import()."
+            "explain": "Barrel File (index.js) digunakan untuk menggabungkan ekspor dari beberapa modul dalam satu folder ke satu titik masuk."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [ES Modules] #5:",
+            "q": "Pada JavaScript (ES Modules & Tooling), konsep atau sintaks yang berfungsi untuk menyediakan URL lokasi berkas modul ES aktif untuk menyelesaikan jalur aset relatif adalah",
             "options": [
-              "Tree shaking, static import, dan dynamic import()",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "yield*",
+              "import.meta.url",
+              "postMessage() & onmessage",
+              "Short-Circuit (??)"
             ],
-            "a": 0,
-            "explain": "Tree shaking, static import, dan dynamic import()."
+            "a": 1,
+            "explain": "import.meta.url digunakan untuk menyediakan URL lokasi berkas modul ES aktif untuk menyelesaikan jalur aset relatif."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat mengekspor dan mengimpor simbol spesifik agar bundler dapat melakukan tree-shaking:",
+            "code": "___ { hitung } from \"./math.js\";",
+            "accept": [
+              "import"
+            ],
+            "explain": "Gunakan import untuk mengekspor dan mengimpor simbol spesifik agar bundler dapat melakukan tree-shaking."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat memuat modul secara malas (lazy load) saat dibutuhkan untuk memperkecil bundle awal:",
+            "code": "const mod = await ___(\"./chart.js\");",
+            "accept": [
+              "import"
+            ],
+            "explain": "Gunakan import untuk memuat modul secara malas (lazy load) saat dibutuhkan untuk memperkecil bundle awal."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [ES Modules] #6:",
+            "q": "Apa fungsi utama dari `Tree Shaking` dalam topik ES Modules & Tooling (JavaScript)?",
             "options": [
-              "Tree shaking, static import, dan dynamic import()",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "mencegat dan menyesuaikan operasi dasar objek seperti baca, tulis, dan hapus properti",
+              "memindahkan kepemilikan ArrayBuffer ke Worker tanpa menyalin memori (zero-copy)",
+              "mengakses properti objek bersarang secara aman tanpa TypeError",
+              "menghapus fungsi ekspor yang tidak pernah dipakai dari berkas bundle produksi"
             ],
-            "a": 0,
-            "explain": "Tree shaking, static import, dan dynamic import()."
+            "a": 3,
+            "explain": "Tree Shaking berperan untuk menghapus fungsi ekspor yang tidak pernah dipakai dari berkas bundle produksi."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [ES Modules] #7:",
+            "q": "Apa fungsi utama dari `Barrel File (index.js)` dalam topik ES Modules & Tooling (JavaScript)?",
             "options": [
-              "Tree shaking, static import, dan dynamic import()",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "menggabungkan ekspor dari beberapa modul dalam satu folder ke satu titik masuk",
+              "memberi nilai cadangan hanya jika sisi kiri null atau undefined",
+              "membungkus operasi asinkron agar menghasilkan nilai sukses atau galat di masa depan",
+              "mencegah aksi bawaan browser seperti reload halaman saat submit form"
             ],
             "a": 0,
-            "explain": "Tree shaking, static import, dan dynamic import()."
+            "explain": "Barrel File (index.js) berperan untuk menggabungkan ekspor dari beberapa modul dalam satu folder ke satu titik masuk."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [ES Modules] #8:",
+            "q": "Apa fungsi utama dari `import.meta.url` dalam topik ES Modules & Tooling (JavaScript)?",
             "options": [
-              "Tree shaking, static import, dan dynamic import()",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "mendaftarkan fungsi penangan event seperti click atau submit pada elemen DOM",
+              "menyediakan URL lokasi berkas modul ES aktif untuk menyelesaikan jalur aset relatif",
+              "metode utilitas yang dipanggil langsung pada nama kelas tanpa membuat instance objek",
+              "memeriksa status HTTP 200–299 karena fetch hanya reject saat kegagalan jaringan"
             ],
-            "a": 0,
-            "explain": "Tree shaking, static import, dan dynamic import()."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [ES Modules] #9:",
-            "options": [
-              "Tree shaking, static import, dan dynamic import()",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "Tree shaking, static import, dan dynamic import()."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [ES Modules] #10:",
-            "options": [
-              "Tree shaking, static import, dan dynamic import()",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "Tree shaking, static import, dan dynamic import()."
+            "a": 1,
+            "explain": "import.meta.url berperan untuk menyediakan URL lokasi berkas modul ES aktif untuk menyelesaikan jalur aset relatif."
           }
         ]
       },
@@ -3483,123 +3420,120 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Topik Advance [Generators] #1:",
+            "q": "Pada JavaScript (Generators & Iterators), konsep atau sintaks yang berfungsi untuk mendefinisikan fungsi generator yang bisa dijeda dan dilanjutkan sembari menghasilkan nilai bertahap adalah",
             "options": [
-              "function* dan yield untuk komputasi lazy sequence on-demand",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "function* & yield",
+              "queueMicrotask()",
+              "localStorage",
+              "Tree Shaking"
             ],
             "a": 0,
-            "explain": "function* dan yield untuk komputasi lazy sequence on-demand."
+            "explain": "function* & yield digunakan untuk mendefinisikan fungsi generator yang bisa dijeda dan dilanjutkan sembari menghasilkan nilai bertahap."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Generators] #2:",
+            "q": "Pada JavaScript (Generators & Iterators), konsep atau sintaks yang berfungsi untuk protokol standar yang membuat objek kustom dapat diulang menggunakan loop for...of adalah",
             "options": [
-              "function* dan yield untuk komputasi lazy sequence on-demand",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Dynamic import()",
+              "Symbol.iterator",
+              "Async Generator (async function*)",
+              "new Worker()"
             ],
-            "a": 0,
-            "explain": "function* dan yield untuk komputasi lazy sequence on-demand."
+            "a": 1,
+            "explain": "Symbol.iterator digunakan untuk protokol standar yang membuat objek kustom dapat diulang menggunakan loop for...of."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Generators] #3:",
+            "q": "Pada JavaScript (Generators & Iterators), konsep atau sintaks yang berfungsi untuk menghitung elemen deret hanya saat diminta sehingga hemat memori pada data sangat besar adalah",
             "options": [
-              "function* dan yield untuk komputasi lazy sequence on-demand",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Symbol()",
+              "=== (Strict Equality)",
+              "Lazy Evaluation",
+              "Default Parameter"
             ],
-            "a": 0,
-            "explain": "function* dan yield untuk komputasi lazy sequence on-demand."
+            "a": 2,
+            "explain": "Lazy Evaluation digunakan untuk menghitung elemen deret hanya saat diminta sehingga hemat memori pada data sangat besar."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Generators] #4:",
+            "q": "Pada JavaScript (Generators & Iterators), konsep atau sintaks yang berfungsi untuk menghasilkan aliran data asinkron yang dikonsumsi memakai for await...of adalah",
             "options": [
-              "function* dan yield untuk komputasi lazy sequence on-demand",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Objek Literal Return ({})",
+              ".finally()",
+              "extends & super()",
+              "Async Generator (async function*)"
             ],
-            "a": 0,
-            "explain": "function* dan yield untuk komputasi lazy sequence on-demand."
+            "a": 3,
+            "explain": "Async Generator (async function*) digunakan untuk menghasilkan aliran data asinkron yang dikonsumsi memakai for await...of."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Generators] #5:",
+            "q": "Pada JavaScript (Generators & Iterators), konsep atau sintaks yang berfungsi untuk mendelegasikan iterasi generator ke iterable atau generator lain secara ringkas adalah",
             "options": [
-              "function* dan yield untuk komputasi lazy sequence on-demand",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "yield*",
+              "constructor()",
+              "Macrotask Queue",
+              "CORS Preflight (OPTIONS)"
             ],
             "a": 0,
-            "explain": "function* dan yield untuk komputasi lazy sequence on-demand."
+            "explain": "yield* digunakan untuk mendelegasikan iterasi generator ke iterable atau generator lain secara ringkas."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat mendefinisikan fungsi generator yang bisa dijeda dan dilanjutkan sembari menghasilkan nilai bertahap:",
+            "code": "function* hitung() { ___ 1; }",
+            "accept": [
+              "yield"
+            ],
+            "explain": "Gunakan yield untuk mendefinisikan fungsi generator yang bisa dijeda dan dilanjutkan sembari menghasilkan nilai bertahap."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Generators] #6:",
+            "q": "Apa fungsi utama dari `Symbol.iterator` dalam topik Generators & Iterators (JavaScript)?",
             "options": [
-              "function* dan yield untuk komputasi lazy sequence on-demand",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "menetapkan nilai bawaan parameter fungsi saat argumen tidak dikirim",
+              "protokol standar yang membuat objek kustom dapat diulang menggunakan loop for...of",
+              "memilih elemen DOM pertama yang cocok dengan CSS selector tertentu",
+              "menyembunyikan properti internal kelas agar tidak bisa diakses langsung dari luar"
             ],
-            "a": 0,
-            "explain": "function* dan yield untuk komputasi lazy sequence on-demand."
+            "a": 1,
+            "explain": "Symbol.iterator berperan untuk protokol standar yang membuat objek kustom dapat diulang menggunakan loop for...of."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Generators] #7:",
+            "q": "Apa fungsi utama dari `Lazy Evaluation` dalam topik Generators & Iterators (JavaScript)?",
             "options": [
-              "function* dan yield untuk komputasi lazy sequence on-demand",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "mewarisi metode dari kelas induk dan memanggil konstruktor kelas induk",
+              "menjadwalkan fungsi berjalan tepat setelah stack sinkron kosong sebelum render browser",
+              "menghitung elemen deret hanya saat diminta sehingga hemat memori pada data sangat besar",
+              "penyimpanan key-value string sinkron per origin yang bertahan meski browser ditutup"
             ],
-            "a": 0,
-            "explain": "function* dan yield untuk komputasi lazy sequence on-demand."
+            "a": 2,
+            "explain": "Lazy Evaluation berperan untuk menghitung elemen deret hanya saat diminta sehingga hemat memori pada data sangat besar."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Generators] #8:",
+            "q": "Apa fungsi utama dari `Async Generator (async function*)` dalam topik Generators & Iterators (JavaScript)?",
             "options": [
-              "function* dan yield untuk komputasi lazy sequence on-demand",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "permintaan pemeriksaan otomatis browser sebelum mengirim request lintas origin dengan header kustom",
+              "memuat modul secara malas (lazy load) saat dibutuhkan untuk memperkecil bundle awal",
+              "menjalankan skrip JavaScript berat di thread latar belakang agar UI tetap 60fps",
+              "menghasilkan aliran data asinkron yang dikonsumsi memakai for await...of"
             ],
-            "a": 0,
-            "explain": "function* dan yield untuk komputasi lazy sequence on-demand."
+            "a": 3,
+            "explain": "Async Generator (async function*) berperan untuk menghasilkan aliran data asinkron yang dikonsumsi memakai for await...of."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Generators] #9:",
+            "q": "Apa fungsi utama dari `yield*` dalam topik Generators & Iterators (JavaScript)?",
             "options": [
-              "function* dan yield untuk komputasi lazy sequence on-demand",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "mendelegasikan iterasi generator ke iterable atau generator lain secara ringkas",
+              "menghitung elemen deret hanya saat diminta sehingga hemat memori pada data sangat besar",
+              "membuat kunci properti unik yang tidak bentrok dengan nama properti string lain",
+              "membandingkan nilai sekaligus tipe data tanpa konversi implisit"
             ],
             "a": 0,
-            "explain": "function* dan yield untuk komputasi lazy sequence on-demand."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [Generators] #10:",
-            "options": [
-              "function* dan yield untuk komputasi lazy sequence on-demand",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "function* dan yield untuk komputasi lazy sequence on-demand."
+            "explain": "yield* berperan untuk mendelegasikan iterasi generator ke iterable atau generator lain secara ringkas."
           }
         ]
       },
@@ -3610,123 +3544,120 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Topik Advance [Proxy & Reflect] #1:",
+            "q": "Pada JavaScript (Proxy & Metaprogramming), konsep atau sintaks yang berfungsi untuk mencegat dan menyesuaikan operasi dasar objek seperti baca, tulis, dan hapus properti adalah",
             "options": [
-              "Metaprogramming untuk intercept get, set, dan operasi objek",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Isolasi DOM Worker",
+              "Lexical this",
+              "Promise.allSettled()",
+              "new Proxy(target, handler)"
             ],
-            "a": 0,
-            "explain": "Metaprogramming untuk intercept get, set, dan operasi objek."
+            "a": 3,
+            "explain": "new Proxy(target, handler) digunakan untuk mencegat dan menyesuaikan operasi dasar objek seperti baca, tulis, dan hapus properti."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Proxy & Reflect] #2:",
+            "q": "Pada JavaScript (Proxy & Metaprogramming), konsep atau sintaks yang berfungsi untuk menyediakan metode standar untuk meneruskan perilaku default operasi di dalam trap Proxy adalah",
             "options": [
-              "Metaprogramming untuk intercept get, set, dan operasi objek",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Reflect API",
+              "Promise.all()",
+              "textContent vs innerHTML",
+              "Microtask Queue"
             ],
             "a": 0,
-            "explain": "Metaprogramming untuk intercept get, set, dan operasi objek."
+            "explain": "Reflect API digunakan untuk menyediakan metode standar untuk meneruskan perilaku default operasi di dalam trap Proxy."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Proxy & Reflect] #3:",
+            "q": "Pada JavaScript (Proxy & Metaprogramming), konsep atau sintaks yang berfungsi untuk menerapkan validasi otomatis atau sistem reaktivitas (seperti Vue 3) saat properti diubah adalah",
             "options": [
-              "Metaprogramming untuk intercept get, set, dan operasi objek",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Call Stack",
+              "get / set Trap",
+              "res.body.getReader()",
+              "navigator.storage.persist()"
             ],
-            "a": 0,
-            "explain": "Metaprogramming untuk intercept get, set, dan operasi objek."
+            "a": 1,
+            "explain": "get / set Trap digunakan untuk menerapkan validasi otomatis atau sistem reaktivitas (seperti Vue 3) saat properti diubah."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Proxy & Reflect] #4:",
+            "q": "Pada JavaScript (Proxy & Metaprogramming), konsep atau sintaks yang berfungsi untuk mengunci objek agar propertinya tidak dapat ditambah, dihapus, atau diubah nilainya adalah",
             "options": [
-              "Metaprogramming untuk intercept get, set, dan operasi objek",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Cache Storage API",
+              "function* & yield",
+              "Object.freeze()",
+              "get / set Trap"
             ],
-            "a": 0,
-            "explain": "Metaprogramming untuk intercept get, set, dan operasi objek."
+            "a": 2,
+            "explain": "Object.freeze() digunakan untuk mengunci objek agar propertinya tidak dapat ditambah, dihapus, atau diubah nilainya."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Proxy & Reflect] #5:",
+            "q": "Pada JavaScript (Proxy & Metaprogramming), konsep atau sintaks yang berfungsi untuk membuat kunci properti unik yang tidak bentrok dengan nama properti string lain adalah",
             "options": [
-              "Metaprogramming untuk intercept get, set, dan operasi objek",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Reflect API",
+              "worker.terminate()",
+              "Implicit Return",
+              "Symbol()"
             ],
-            "a": 0,
-            "explain": "Metaprogramming untuk intercept get, set, dan operasi objek."
+            "a": 3,
+            "explain": "Symbol() digunakan untuk membuat kunci properti unik yang tidak bentrok dengan nama properti string lain."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat mencegat dan menyesuaikan operasi dasar objek seperti baca, tulis, dan hapus properti:",
+            "code": "const p = new ___(obj, handler);",
+            "accept": [
+              "Proxy"
+            ],
+            "explain": "Gunakan Proxy untuk mencegat dan menyesuaikan operasi dasar objek seperti baca, tulis, dan hapus properti."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Proxy & Reflect] #6:",
+            "q": "Apa fungsi utama dari `Reflect API` dalam topik Proxy & Metaprogramming (JavaScript)?",
             "options": [
-              "Metaprogramming untuk intercept get, set, dan operasi objek",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "menyediakan metode standar untuk meneruskan perilaku default operasi di dalam trap Proxy",
+              "meminta browser melindungi data lokal dari penghapusan otomatis saat memori penuh",
+              "protokol standar yang membuat objek kustom dapat diulang menggunakan loop for...of",
+              "mengunci objek agar propertinya tidak dapat ditambah, dihapus, atau diubah nilainya"
             ],
             "a": 0,
-            "explain": "Metaprogramming untuk intercept get, set, dan operasi objek."
+            "explain": "Reflect API berperan untuk menyediakan metode standar untuk meneruskan perilaku default operasi di dalam trap Proxy."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Proxy & Reflect] #7:",
+            "q": "Apa fungsi utama dari `get / set Trap` dalam topik Proxy & Metaprogramming (JavaScript)?",
             "options": [
-              "Metaprogramming untuk intercept get, set, dan operasi objek",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "keterbatasan Web Worker yang tidak memiliki akses langsung ke document atau window",
+              "menerapkan validasi otomatis atau sistem reaktivitas (seperti Vue 3) saat properti diubah",
+              "mewarisi konteks this dari lingkup luar di mana arrow function didefinisikan",
+              "menunggu seluruh Promise selesai dan melaporkan status fulfilled maupun rejected tiap item"
             ],
-            "a": 0,
-            "explain": "Metaprogramming untuk intercept get, set, dan operasi objek."
+            "a": 1,
+            "explain": "get / set Trap berperan untuk menerapkan validasi otomatis atau sistem reaktivitas (seperti Vue 3) saat properti diubah."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Proxy & Reflect] #8:",
+            "q": "Apa fungsi utama dari `Object.freeze()` dalam topik Proxy & Metaprogramming (JavaScript)?",
             "options": [
-              "Metaprogramming untuk intercept get, set, dan operasi objek",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "mengembalikan nilai langsung pada arrow function satu baris tanpa kata kunci return",
+              "menjalankan beberapa Promise secara paralel dan gagal cepat bila satu saja ditolak",
+              "mengunci objek agar propertinya tidak dapat ditambah, dihapus, atau diubah nilainya",
+              "menulis teks aman anti-XSS memakai textContent alih-alih menyuntikkan HTML mentah"
             ],
-            "a": 0,
-            "explain": "Metaprogramming untuk intercept get, set, dan operasi objek."
+            "a": 2,
+            "explain": "Object.freeze() berperan untuk mengunci objek agar propertinya tidak dapat ditambah, dihapus, atau diubah nilainya."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Proxy & Reflect] #9:",
+            "q": "Apa fungsi utama dari `Symbol()` dalam topik Proxy & Metaprogramming (JavaScript)?",
             "options": [
-              "Metaprogramming untuk intercept get, set, dan operasi objek",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "memasang satu listener di elemen induk untuk menangani klik pada banyak elemen anak dinamis",
+              "struktur LIFO tempat frame fungsi JavaScript sinkron dieksekusi satu per satu",
+              "membaca respons HTTP besar secara bertahap per potongan byte (ReadableStream)",
+              "membuat kunci properti unik yang tidak bentrok dengan nama properti string lain"
             ],
-            "a": 0,
-            "explain": "Metaprogramming untuk intercept get, set, dan operasi objek."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [Proxy & Reflect] #10:",
-            "options": [
-              "Metaprogramming untuk intercept get, set, dan operasi objek",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "Metaprogramming untuk intercept get, set, dan operasi objek."
+            "a": 3,
+            "explain": "Symbol() berperan untuk membuat kunci properti unik yang tidak bentrok dengan nama properti string lain."
           }
         ]
       },
@@ -3737,123 +3668,117 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Topik Advance [Web Workers] #1:",
+            "q": "Pada JavaScript (Web Workers & Threads), konsep atau sintaks yang berfungsi untuk menjalankan skrip JavaScript berat di thread latar belakang agar UI tetap 60fps adalah",
             "options": [
-              "Multithreading di background thread terpisah tanpa blocking UI",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "fetch() + res.ok",
+              "IndexedDB",
+              "new Worker()",
+              "import.meta.url"
             ],
-            "a": 0,
-            "explain": "Multithreading di background thread terpisah tanpa blocking UI."
+            "a": 2,
+            "explain": "new Worker() digunakan untuk menjalankan skrip JavaScript berat di thread latar belakang agar UI tetap 60fps."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Web Workers] #2:",
+            "q": "Pada JavaScript (Web Workers & Threads), konsep atau sintaks yang berfungsi untuk kanal pertukaran pesan terstruktur antara thread utama dan Web Worker adalah",
             "options": [
-              "Multithreading di background thread terpisah tanpa blocking UI",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Barrel File (index.js)",
+              "new Proxy(target, handler)",
+              "Transferable Objects",
+              "postMessage() & onmessage"
             ],
-            "a": 0,
-            "explain": "Multithreading di background thread terpisah tanpa blocking UI."
+            "a": 3,
+            "explain": "postMessage() & onmessage digunakan untuk kanal pertukaran pesan terstruktur antara thread utama dan Web Worker."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Web Workers] #3:",
+            "q": "Pada JavaScript (Web Workers & Threads), konsep atau sintaks yang berfungsi untuk memindahkan kepemilikan ArrayBuffer ke Worker tanpa menyalin memori (zero-copy) adalah",
             "options": [
-              "Multithreading di background thread terpisah tanpa blocking UI",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Transferable Objects",
+              "postMessage() & onmessage",
+              "Short-Circuit (??)",
+              "new Promise((resolve, reject))"
             ],
             "a": 0,
-            "explain": "Multithreading di background thread terpisah tanpa blocking UI."
+            "explain": "Transferable Objects digunakan untuk memindahkan kepemilikan ArrayBuffer ke Worker tanpa menyalin memori (zero-copy)."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Web Workers] #4:",
+            "q": "Pada JavaScript (Web Workers & Threads), konsep atau sintaks yang berfungsi untuk menghentikan eksekusi Worker seketika bila komputasi melebihi batas timeout adalah",
             "options": [
-              "Multithreading di background thread terpisah tanpa blocking UI",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Rest Parameter (...args)",
+              "worker.terminate()",
+              "addEventListener()",
+              "static Method"
             ],
-            "a": 0,
-            "explain": "Multithreading di background thread terpisah tanpa blocking UI."
+            "a": 1,
+            "explain": "worker.terminate() digunakan untuk menghentikan eksekusi Worker seketika bila komputasi melebihi batas timeout."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Web Workers] #5:",
+            "q": "Pada JavaScript (Web Workers & Threads), konsep atau sintaks yang berfungsi untuk keterbatasan Web Worker yang tidak memiliki akses langsung ke document atau window adalah",
             "options": [
-              "Multithreading di background thread terpisah tanpa blocking UI",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "Private Field (#saldo)",
+              "requestAnimationFrame()",
+              "Isolasi DOM Worker",
+              "sessionStorage"
             ],
-            "a": 0,
-            "explain": "Multithreading di background thread terpisah tanpa blocking UI."
+            "a": 2,
+            "explain": "Isolasi DOM Worker digunakan untuk keterbatasan Web Worker yang tidak memiliki akses langsung ke document atau window."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat menjalankan skrip JavaScript berat di thread latar belakang agar UI tetap 60fps:",
+            "code": "const w = new ___(\"./worker.js\");",
+            "accept": [
+              "Worker"
+            ],
+            "explain": "Gunakan Worker untuk menjalankan skrip JavaScript berat di thread latar belakang agar UI tetap 60fps."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode JavaScript berikut agar dapat kanal pertukaran pesan terstruktur antara thread utama dan Web Worker:",
+            "code": "w.___({ task: \"sort\", data });",
+            "accept": [
+              "postMessage"
+            ],
+            "explain": "Gunakan postMessage untuk kanal pertukaran pesan terstruktur antara thread utama dan Web Worker."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Web Workers] #6:",
+            "q": "Apa fungsi utama dari `Transferable Objects` dalam topik Web Workers & Threads (JavaScript)?",
             "options": [
-              "Multithreading di background thread terpisah tanpa blocking UI",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "memindahkan kepemilikan ArrayBuffer ke Worker tanpa menyalin memori (zero-copy)",
+              "metode utilitas yang dipanggil langsung pada nama kelas tanpa membuat instance objek",
+              "memeriksa status HTTP 200–299 karena fetch hanya reject saat kegagalan jaringan",
+              "basis data objek asinkron berkapasitas besar di browser untuk menyimpan Blob, audio, dan data offline"
             ],
             "a": 0,
-            "explain": "Multithreading di background thread terpisah tanpa blocking UI."
+            "explain": "Transferable Objects berperan untuk memindahkan kepemilikan ArrayBuffer ke Worker tanpa menyalin memori (zero-copy)."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Web Workers] #7:",
+            "q": "Apa fungsi utama dari `worker.terminate()` dalam topik Web Workers & Threads (JavaScript)?",
             "options": [
-              "Multithreading di background thread terpisah tanpa blocking UI",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "penyimpanan key-value sementara yang otomatis terhapus saat tab browser ditutup",
+              "menghentikan eksekusi Worker seketika bila komputasi melebihi batas timeout",
+              "menggabungkan ekspor dari beberapa modul dalam satu folder ke satu titik masuk",
+              "mencegat dan menyesuaikan operasi dasar objek seperti baca, tulis, dan hapus properti"
             ],
-            "a": 0,
-            "explain": "Multithreading di background thread terpisah tanpa blocking UI."
+            "a": 1,
+            "explain": "worker.terminate() berperan untuk menghentikan eksekusi Worker seketika bila komputasi melebihi batas timeout."
           },
           {
             "type": "mc",
-            "q": "Topik Advance [Web Workers] #8:",
+            "q": "Apa fungsi utama dari `Isolasi DOM Worker` dalam topik Web Workers & Threads (JavaScript)?",
             "options": [
-              "Multithreading di background thread terpisah tanpa blocking UI",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
+              "mendelegasikan iterasi generator ke iterable atau generator lain secara ringkas",
+              "kanal pertukaran pesan terstruktur antara thread utama dan Web Worker",
+              "keterbatasan Web Worker yang tidak memiliki akses langsung ke document atau window",
+              "memberi nilai cadangan hanya jika sisi kiri null atau undefined"
             ],
-            "a": 0,
-            "explain": "Multithreading di background thread terpisah tanpa blocking UI."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [Web Workers] #9:",
-            "options": [
-              "Multithreading di background thread terpisah tanpa blocking UI",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "Multithreading di background thread terpisah tanpa blocking UI."
-          },
-          {
-            "type": "mc",
-            "q": "Topik Advance [Web Workers] #10:",
-            "options": [
-              "Multithreading di background thread terpisah tanpa blocking UI",
-              "Membuka tab baru browser",
-              "Mengubah CSS halaman",
-              "Menghapus memori RAM"
-            ],
-            "a": 0,
-            "explain": "Multithreading di background thread terpisah tanpa blocking UI."
+            "a": 2,
+            "explain": "Isolasi DOM Worker berperan untuk keterbatasan Web Worker yang tidak memiliki akses langsung ke document atau window."
           }
         ]
       },
@@ -4204,123 +4129,120 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #1: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Operasi Array & Mutasi), konsep atau sintaks yang berfungsi untuk menambah dan menghapus elemen di akhir array dalam waktu konstan O(1) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Topological Sort (Kahn/DFS)",
+              "push() & pop()",
+              "Overlapping Subproblems",
+              "Space Optimization O(1)"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "push() & pop() digunakan untuk menambah dan menghapus elemen di akhir array dalam waktu konstan O(1)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #2: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Operasi Array & Mutasi), konsep atau sintaks yang berfungsi untuk menghapus dan menambah elemen di awal array dengan biaya geser indeks O(n) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Recurrence Relation (Transition)",
+              "Kompleksitas O(L)",
+              "shift() & unshift()",
+              "push() & pop()"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "shift() & unshift() digunakan untuk menghapus dan menambah elemen di awal array dengan biaya geser indeks O(n)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #3: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Operasi Array & Mutasi), konsep atau sintaks yang berfungsi untuk slice() menyalin sebagian array tanpa mutasi, sedangkan splice() mengubah array asli adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Time vs Space Trade-off",
+              "Operasi push & pop Stack",
+              "Deque (Double-Ended Queue)",
+              "slice() vs splice()"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "slice() vs splice() digunakan untuk slice() menyalin sebagian array tanpa mutasi, sedangkan splice() mengubah array asli."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #4: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Operasi Array & Mutasi), konsep atau sintaks yang berfungsi untuk mengonversi objek iterable (seperti Set atau NodeList) menjadi array sejati adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Array.from()",
+              "Circular Queue",
+              "Anagram Frequency Map",
+              "set.has(val)"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Array.from() digunakan untuk mengonversi objek iterable (seperti Set atau NodeList) menjadi array sejati."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #5: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Operasi Array & Mutasi), konsep atau sintaks yang berfungsi untuk membuat salinan dangkal (shallow copy) array secara deklaratif dan ringkas adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "new Set(arr)",
+              "Spread [...arr]",
+              "Urutan Insersi Map",
+              "In-Place Mutation"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Spread [...arr] digunakan untuk membuat salinan dangkal (shallow copy) array secara deklaratif dan ringkas."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode Struktur Data berikut agar dapat menambah dan menghapus elemen di akhir array dalam waktu konstan O(1):",
+            "code": "arr.___(nilaiBaru);",
+            "accept": [
+              "push"
+            ],
+            "explain": "Gunakan push untuk menambah dan menghapus elemen di akhir array dalam waktu konstan O(1)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #6: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `shift() & unshift()` dalam topik Operasi Array & Mutasi (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "menemukan pasangan angka berjumlah target dalam O(n) waktu dan O(1) memori",
+              "pohon biner lengkap di mana nilai akar selalu merupakan elemen terkecil atau terbesar",
+              "menghapus dan menambah elemen di awal array dengan biaya geser indeks O(n)",
+              "matriks V×V dengan cek sisi O(1) namun boros memori O(V²) pada graf besar"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "shift() & unshift() berperan untuk menghapus dan menambah elemen di awal array dengan biaya geser indeks O(n)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #7: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `slice() vs splice()` dalam topik Operasi Array & Mutasi (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "representasi graf hemat memori O(V+E) yang paling ideal untuk graf jarang (sparse graph)",
+              "mengurutkan simpul DAG agar setiap dependensi diproses sebelum modul yang membutuhkannya",
+              "ciri masalah di mana sub-masalah identik dihitung berulang kali pada rekursi naif",
+              "slice() menyalin sebagian array tanpa mutasi, sedangkan splice() mengubah array asli"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "slice() vs splice() berperan untuk slice() menyalin sebagian array tanpa mutasi, sedangkan splice() mengubah array asli."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #8: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Array.from()` dalam topik Operasi Array & Mutasi (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "mengonversi objek iterable (seperti Set atau NodeList) menjadi array sejati",
+              "pengembangan Dijkstra dengan fungsi heuristik jarak agar pencarian rute peta jauh lebih cepat",
+              "rumus matematis yang menghubungkan dp[i] dengan nilai-nilai state sebelumnya",
+              "waktu cari/tambah hanya bergantung pada panjang kata L, bukan jumlah total kata N"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Array.from() berperan untuk mengonversi objek iterable (seperti Set atau NodeList) menjadi array sejati."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #9: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Spread [...arr]` dalam topik Operasi Array & Mutasi (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "penanda pada simpul Trie bahwa jalur dari akar hingga simpul tersebut membentuk kata utuh",
+              "membuat salinan dangkal (shallow copy) array secara deklaratif dan ringkas",
+              "menukar tambahan memori hash map O(n) demi memangkas waktu eksekusi dari O(n²) menjadi O(n)",
+              "menyisipkan data ke puncak tumpukan dan mengambil data dari puncak dalam O(1)"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
-          },
-          {
-            "type": "mc",
-            "q": "Konsep Struktur Data Dasar #10: Kompleksitas akses array berdasarkan indeks adalah:",
-            "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
-            ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Spread [...arr] berperan untuk membuat salinan dangkal (shallow copy) array secara deklaratif dan ringkas."
           }
         ]
       },
@@ -4331,123 +4253,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #11: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Stack (Tumpukan LIFO)), konsep atau sintaks yang berfungsi untuk elemen terakhir yang masuk (Last In) adalah elemen pertama yang keluar (First Out) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Prinsip LIFO",
+              "Spread [...arr]",
+              "Enqueue & Dequeue",
+              "Palindrome Check"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Prinsip LIFO digunakan untuk elemen terakhir yang masuk (Last In) adalah elemen pertama yang keluar (First Out)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #12: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Stack (Tumpukan LIFO)), konsep atau sintaks yang berfungsi untuk menyisipkan data ke puncak tumpukan dan mengambil data dari puncak dalam O(1) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "charCodeAt()",
+              "Operasi push & pop Stack",
+              "Frequency Counter Pattern",
+              "map.set() & map.get()"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Operasi push & pop Stack digunakan untuk menyisipkan data ke puncak tumpukan dan mengambil data dari puncak dalam O(1)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #13: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Stack (Tumpukan LIFO)), konsep atau sintaks yang berfungsi untuk melihat elemen paling atas pada Stack tanpa menghapusnya dari tumpukan adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "new Map()",
+              "Lookup O(1) vs Linear O(n)",
+              "Operasi peek()",
+              "Reverse Linked List"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Operasi peek() digunakan untuk melihat elemen paling atas pada Stack tanpa menghapusnya dari tumpukan."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #14: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Stack (Tumpukan LIFO)), konsep atau sintaks yang berfungsi untuk penerapan nyata Stack untuk melacak pemanggilan fungsi dan riwayat batal editor adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Sequential Access O(n)",
+              "Invarian BST",
+              "Post-Order (Kiri-Kanan-Akar)",
+              "Call Stack & Undo/Redo"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "Call Stack & Undo/Redo digunakan untuk penerapan nyata Stack untuk melacak pemanggilan fungsi dan riwayat batal editor."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #15: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Stack (Tumpukan LIFO)), konsep atau sintaks yang berfungsi untuk masalah klasik yang diselesaikan optimal dalam O(n) menggunakan struktur Stack adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Validasi Kurung Seimbang",
+              "Pre-Order (Akar-Kiri-Kanan)",
+              "Lower Bound / First Occurrence",
+              "Opposite Direction Pointers"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Validasi Kurung Seimbang digunakan untuk masalah klasik yang diselesaikan optimal dalam O(n) menggunakan struktur Stack."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #16: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Prinsip LIFO` dalam topik Stack (Tumpukan LIFO) (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "elemen terakhir yang masuk (Last In) adalah elemen pertama yang keluar (First Out)",
+              "menelusuri cabang sedalam mungkin via Stack/rekursi — cocok untuk deteksi siklus dan komponen",
+              "alasan Dijkstra gagal pada bobot negatif sehingga perlu Bellman-Ford untuk kasus tersebut",
+              "mengisi tabel array DP secara iteratif dari kasus dasar menuju target tanpa risiko stack overflow"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Prinsip LIFO berperan untuk elemen terakhir yang masuk (Last In) adalah elemen pertama yang keluar (First Out)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #17: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Operasi push & pop Stack` dalam topik Stack (Tumpukan LIFO) (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "menentukan parameter minimal yang secara unik membedakan setiap sub-masalah di cache",
+              "menyisipkan data ke puncak tumpukan dan mengambil data dari puncak dalam O(1)",
+              "penerapan utama Trie untuk menemukan seluruh kata berawalan prefiks tertentu",
+              "loop bersarang dua tingkat yang mulai melambat drastis saat N mencapai puluhan ribu"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Operasi push & pop Stack berperan untuk menyisipkan data ke puncak tumpukan dan mengambil data dari puncak dalam O(1)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #18: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Operasi peek()` dalam topik Stack (Tumpukan LIFO) (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "penelusuran sekali jalan (linear) vs pengurutan optimal (Merge/Quick Sort)",
+              "membuat salinan dangkal (shallow copy) array secara deklaratif dan ringkas",
+              "melihat elemen paling atas pada Stack tanpa menghapusnya dari tumpukan",
+              "menambah elemen di belakang antrean dan mengeluarkan elemen dari depan antrean"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Operasi peek() berperan untuk melihat elemen paling atas pada Stack tanpa menghapusnya dari tumpukan."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #19: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Call Stack & Undo/Redo` dalam topik Stack (Tumpukan LIFO) (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "elemen pertama yang masuk (First In) diproses pertama kali (First Out)",
+              "mengambil kode numerik UTF-16 karakter untuk perhitungan frekuensi huruf atau sandi",
+              "mengganti loop bersarang O(n²) menjadi O(n) dengan menyimpan hitungan di objek hash",
+              "penerapan nyata Stack untuk melacak pemanggilan fungsi dan riwayat batal editor"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "Call Stack & Undo/Redo berperan untuk penerapan nyata Stack untuk melacak pemanggilan fungsi dan riwayat batal editor."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #20: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Validasi Kurung Seimbang` dalam topik Stack (Tumpukan LIFO) (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "masalah klasik yang diselesaikan optimal dalam O(n) menggunakan struktur Stack",
+              "mengubah pasangan kunci-nilai objek menjadi array tuple [key, value]",
+              "koleksi pasangan key-value terurut yang menerima tipe kunci apa pun termasuk objek dan angka",
+              "mengganti Array.includes() di dalam loop dengan Set.has() agar waktu turun dari O(n²) ke O(n)"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Validasi Kurung Seimbang berperan untuk masalah klasik yang diselesaikan optimal dalam O(n) menggunakan struktur Stack."
           }
         ]
       },
@@ -4458,123 +4380,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #21: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Queue (Antrean FIFO)), konsep atau sintaks yang berfungsi untuk elemen pertama yang masuk (First In) diproses pertama kali (First Out) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Pemilihan Array vs Set",
+              "Insert di Head O(1)",
+              "Sentinel Dummy Head/Tail",
+              "Prinsip FIFO"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "Prinsip FIFO digunakan untuk elemen pertama yang masuk (First In) diproses pertama kali (First Out)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #22: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Queue (Antrean FIFO)), konsep atau sintaks yang berfungsi untuk menambah elemen di belakang antrean dan mengeluarkan elemen dari depan antrean adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Enqueue & Dequeue",
+              "Overhead Memori prev",
+              "In-Order (Kiri-Akar-Kanan)",
+              "Kompleksitas O(log n)"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Enqueue & Dequeue digunakan untuk menambah elemen di belakang antrean dan mengeluarkan elemen dari depan antrean."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #23: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Queue (Antrean FIFO)), konsep atau sintaks yang berfungsi untuk antrean berbasis array melingkar agar operasi dequeue tetap O(1) tanpa menggeser elemen adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "mid = low + Math.floor((high - low) / 2)",
+              "Circular Queue",
+              "Comparator (a, b) => a - b",
+              "Fixed-Size Window"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Circular Queue digunakan untuk antrean berbasis array melingkar agar operasi dequeue tetap O(1) tanpa menggeser elemen."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #24: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Queue (Antrean FIFO)), konsep atau sintaks yang berfungsi untuk struktur antrean yang mengizinkan penambahan dan penghapusan dari kedua ujung adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Container With Most Water",
+              "Representasi Array Heap",
+              "Deque (Double-Ended Queue)",
+              "Directed vs Undirected Graph"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Deque (Double-Ended Queue) digunakan untuk struktur antrean yang mengizinkan penambahan dan penghapusan dari kedua ujung."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #25: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Queue (Antrean FIFO)), konsep atau sintaks yang berfungsi untuk penerapan Queue untuk penjadwalan job print, message broker, dan penelusuran level graf adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Adjacency Matrix",
+              "Connected Components",
+              "Optimal Substructure",
+              "Antrean Tugas & BFS"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "Antrean Tugas & BFS digunakan untuk penerapan Queue untuk penjadwalan job print, message broker, dan penelusuran level graf."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #26: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Prinsip FIFO` dalam topik Queue (Antrean FIFO) (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "slice() menyalin sebagian array tanpa mutasi, sedangkan splice() mengubah array asli",
+              "masalah klasik yang diselesaikan optimal dalam O(n) menggunakan struktur Stack",
+              "memecah string menjadi array substring lalu menggabungkannya kembali",
+              "elemen pertama yang masuk (First In) diproses pertama kali (First Out)"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "Prinsip FIFO berperan untuk elemen pertama yang masuk (First In) diproses pertama kali (First Out)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #27: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Enqueue & Dequeue` dalam topik Queue (Antrean FIFO) (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "menambah elemen di belakang antrean dan mengeluarkan elemen dari depan antrean",
+              "sifat string di JavaScript di mana setiap modifikasi menghasilkan string baru di memori",
+              "menangani kolisi hash dengan menyimpan daftar elemen pada bucket indeks yang sama",
+              "menggabungkan atau mencari irisan dua koleksi data unik secara bersih"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Enqueue & Dequeue berperan untuk menambah elemen di belakang antrean dan mengeluarkan elemen dari depan antrean."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #28: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Circular Queue` dalam topik Queue (Antrean FIFO) (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "properti jumlah elemen unik di dalam Set (berbeda dengan .length pada Array)",
+              "antrean berbasis array melingkar agar operasi dequeue tetap O(1) tanpa menggeser elemen",
+              "memakai Array bila butuh akses indeks/duplikat dan Set bila butuh keanggotaan unik O(1)",
+              "menyisipkan elemen di depan daftar jauh lebih cepat dibanding unshift() pada Array"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Circular Queue berperan untuk antrean berbasis array melingkar agar operasi dequeue tetap O(1) tanpa menggeser elemen."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #29: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Deque (Double-Ended Queue)` dalam topik Queue (Antrean FIFO) (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "penunjuk node pertama dan terakhir agar operasi tambah di awal/akhir tetap O(1)",
+              "biaya tambahan satu pointer ekstra per node dibanding Singly Linked List",
+              "struktur antrean yang mengizinkan penambahan dan penghapusan dari kedua ujung",
+              "menghasilkan seluruh nilai Binary Search Tree dalam urutan menaik (sorted)"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Deque (Double-Ended Queue) berperan untuk struktur antrean yang mengizinkan penambahan dan penghapusan dari kedua ujung."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #30: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Antrean Tugas & BFS` dalam topik Queue (Antrean FIFO) (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "istilah akar puncak pohon, simpul daun tanpa anak, dan kedalaman maksimum pohon",
+              "menghitung indeks tengah secara aman dari overflow batas integer",
+              "fungsi pembanding wajib saat mengurutkan angka di JS agar 10 tidak ditaruh sebelum 2",
+              "penerapan Queue untuk penjadwalan job print, message broker, dan penelusuran level graf"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "Antrean Tugas & BFS berperan untuk penerapan Queue untuk penjadwalan job print, message broker, dan penelusuran level graf."
           }
         ]
       },
@@ -4585,123 +4507,120 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #31: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (String & Karakter), konsep atau sintaks yang berfungsi untuk sifat string di JavaScript di mana setiap modifikasi menghasilkan string baru di memori adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Quick Sort",
+              "Two Sum pada Array Terurut",
+              "Imutabilitas String",
+              "Min-Heap & Max-Heap"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Imutabilitas String digunakan untuk sifat string di JavaScript di mana setiap modifikasi menghasilkan string baru di memori."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #32: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (String & Karakter), konsep atau sintaks yang berfungsi untuk memecah string menjadi array substring lalu menggabungkannya kembali adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Minimum Window Substring",
+              "Adjacency List",
+              "Topological Sort (Kahn/DFS)",
+              "split() & join()"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "split() & join() digunakan untuk memecah string menjadi array substring lalu menggabungkannya kembali."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #33: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (String & Karakter), konsep atau sintaks yang berfungsi untuk mengambil kode numerik UTF-16 karakter untuk perhitungan frekuensi huruf atau sandi adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "charCodeAt()",
+              "Visited Set Wajib",
+              "A* Search Heuristic",
+              "Recurrence Relation (Transition)"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "charCodeAt() digunakan untuk mengambil kode numerik UTF-16 karakter untuk perhitungan frekuensi huruf atau sandi."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #34: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (String & Karakter), konsep atau sintaks yang berfungsi untuk memeriksa kesamaan string dari depan dan belakang secara efisien memakai dua pointer O(n) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Bottom-Up Tabulation",
+              "Palindrome Check",
+              "Flag isEndOfWord",
+              "Time vs Space Trade-off"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Palindrome Check digunakan untuk memeriksa kesamaan string dari depan dan belakang secara efisien memakai dua pointer O(n)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #35: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (String & Karakter), konsep atau sintaks yang berfungsi untuk menghitung kemunculan tiap karakter guna memastikan dua kata tersusun dari huruf identik adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "O(n²) Quadratic",
+              "Prinsip LIFO",
+              "Anagram Frequency Map",
+              "Circular Queue"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Anagram Frequency Map digunakan untuk menghitung kemunculan tiap karakter guna memastikan dua kata tersusun dari huruf identik."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #36: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Imutabilitas String` dalam topik String & Karakter (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "peta berkunci objek yang tidak menghalangi Garbage Collector membersihkan kunci tak terpakai",
+              "elemen dasar Linked List yang menyimpan data dan pointer menuju node berikutnya",
+              "sifat string di JavaScript di mana setiap modifikasi menghasilkan string baru di memori",
+              "kombinasi klasik Map untuk akses O(1) dan Doubly Linked List untuk eviksi item terlama O(1)"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Imutabilitas String berperan untuk sifat string di JavaScript di mana setiap modifikasi menghasilkan string baru di memori."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode Struktur Data berikut agar dapat memecah string menjadi array substring lalu menggabungkannya kembali:",
+            "code": "teks.___(\" \").join(\"-\");",
+            "accept": [
+              "split"
+            ],
+            "explain": "Gunakan split untuk memecah string menjadi array substring lalu menggabungkannya kembali."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #37: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `charCodeAt()` dalam topik String & Karakter (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "mengambil kode numerik UTF-16 karakter untuk perhitungan frekuensi huruf atau sandi",
+              "implementasi DFS memakai call stack rekursi atau stack eksplisit untuk menghindari stack overflow",
+              "algoritma in-place sangat cepat secara rata-rata O(n log n) memakai partisi pivot",
+              "menemukan pasangan angka berjumlah target dalam O(n) waktu dan O(1) memori"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "charCodeAt() berperan untuk mengambil kode numerik UTF-16 karakter untuk perhitungan frekuensi huruf atau sandi."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #38: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Palindrome Check` dalam topik String & Karakter (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "menghapus elemen duplikat pada array terurut memakai pointer baca dan pointer tulis",
+              "memeriksa kesamaan string dari depan dan belakang secara efisien memakai dua pointer O(n)",
+              "mencari rentang terpendek yang memuat seluruh karakter target memakai hitungan frekuensi",
+              "representasi graf hemat memori O(V+E) yang paling ideal untuk graf jarang (sparse graph)"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Palindrome Check berperan untuk memeriksa kesamaan string dari depan dan belakang secara efisien memakai dua pointer O(n)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #39: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Anagram Frequency Map` dalam topik String & Karakter (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "komponen pembentuk graf untuk memodelkan jejaring sosial, peta jalan, dan dependensi",
+              "mencegah loop tak berujung saat menjelajahi graf yang mengandung siklus",
+              "menghitung kemunculan tiap karakter guna memastikan dua kata tersusun dari huruf identik",
+              "pengembangan Dijkstra dengan fungsi heuristik jarak agar pencarian rute peta jauh lebih cepat"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
-          },
-          {
-            "type": "mc",
-            "q": "Konsep Struktur Data Dasar #40: Kompleksitas akses array berdasarkan indeks adalah:",
-            "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
-            ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Anagram Frequency Map berperan untuk menghitung kemunculan tiap karakter guna memastikan dua kata tersusun dari huruf identik."
           }
         ]
       },
@@ -4712,123 +4631,120 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #41: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Objek & Hash Sederhana), konsep atau sintaks yang berfungsi untuk mengakses nilai berdasarkan kunci secara langsung dalam waktu rata-rata konstan adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Kompleksitas O((V+E) log V)",
+              "Hash Table Lookup O(1)",
+              "State Key Definition",
+              "Autocomplete & Search Suggest"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Hash Table Lookup O(1) digunakan untuk mengakses nilai berdasarkan kunci secara langsung dalam waktu rata-rata konstan."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #42: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Objek & Hash Sederhana), konsep atau sintaks yang berfungsi untuk kondisi ketika dua kunci berbeda menghasilkan indeks hash yang sama di tabel adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Struktur Trie",
+              "O(n) vs O(n log n)",
+              "Hash Collision",
+              "Spread [...arr]"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Hash Collision digunakan untuk kondisi ketika dua kunci berbeda menghasilkan indeks hash yang sama di tabel."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #43: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Objek & Hash Sederhana), konsep atau sintaks yang berfungsi untuk menangani kolisi hash dengan menyimpan daftar elemen pada bucket indeks yang sama adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Array.from()",
+              "Prinsip FIFO",
+              "charCodeAt()",
+              "Separate Chaining"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "Separate Chaining digunakan untuk menangani kolisi hash dengan menyimpan daftar elemen pada bucket indeks yang sama."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #44: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Objek & Hash Sederhana), konsep atau sintaks yang berfungsi untuk mengubah pasangan kunci-nilai objek menjadi array tuple [key, value] adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Object.entries()",
+              "split() & join()",
+              "new Map()",
+              "Lookup O(1) vs Linear O(n)"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Object.entries() digunakan untuk mengubah pasangan kunci-nilai objek menjadi array tuple [key, value]."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #45: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Objek & Hash Sederhana), konsep atau sintaks yang berfungsi untuk mengganti loop bersarang O(n²) menjadi O(n) dengan menyimpan hitungan di objek hash adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Operasi Himpunan (Union/Intersection)",
+              "Frequency Counter Pattern",
+              "LIFO vs FIFO",
+              "Sequential Access O(n)"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Frequency Counter Pattern digunakan untuk mengganti loop bersarang O(n²) menjadi O(n) dengan menyimpan hitungan di objek hash."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #46: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Hash Table Lookup O(1)` dalam topik Objek & Hash Sederhana (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "menerapkan pencarian biner pada rentang nilai hasil yang bersifat monotonik",
+              "mengakses nilai berdasarkan kunci secara langsung dalam waktu rata-rata konstan",
+              "mendeteksi siklus (cycle) atau mencari titik tengah Linked List dalam ruang O(1)",
+              "menggunakan ulang total jendela sebelumnya alih-alih menjumlahkan ulang seluruh isi jendela"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Hash Table Lookup O(1) berperan untuk mengakses nilai berdasarkan kunci secara langsung dalam waktu rata-rata konstan."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #47: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Hash Collision` dalam topik Objek & Hash Sederhana (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "masalah klasik yang diselesaikan O(n) memadukan Sliding Window dengan Map/Set",
+              "antrean yang selalu memproses tugas berprioritas tertinggi lebih dulu, dipakai di Dijkstra",
+              "kondisi ketika dua kunci berbeda menghasilkan indeks hash yang sama di tabel",
+              "menelusuri cabang sedalam mungkin via Stack/rekursi — cocok untuk deteksi siklus dan komponen"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Hash Collision berperan untuk kondisi ketika dua kunci berbeda menghasilkan indeks hash yang sama di tabel."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #48: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Separate Chaining` dalam topik Objek & Hash Sederhana (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "menemukan jalur terpendek pada graf tak berbobot dengan menjelajah lapis demi lapis via Queue",
+              "efisiensi Dijkstra saat dipadukan dengan Min-Heap / Priority Queue",
+              "menentukan parameter minimal yang secara unik membedakan setiap sub-masalah di cache",
+              "menangani kolisi hash dengan menyimpan daftar elemen pada bucket indeks yang sama"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "Separate Chaining berperan untuk menangani kolisi hash dengan menyimpan daftar elemen pada bucket indeks yang sama."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode Struktur Data berikut agar dapat mengubah pasangan kunci-nilai objek menjadi array tuple [key, value]:",
+            "code": "for (const [k, v] of Object.___(obj)) {}",
+            "accept": [
+              "entries"
+            ],
+            "explain": "Gunakan entries untuk mengubah pasangan kunci-nilai objek menjadi array tuple [key, value]."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #49: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Frequency Counter Pattern` dalam topik Objek & Hash Sederhana (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "input terpotong separuh di tiap langkah (Binary Search, operasi BST seimbang)",
+              "mengganti loop bersarang O(n²) menjadi O(n) dengan menyimpan hitungan di objek hash",
+              "mengonversi objek iterable (seperti Set atau NodeList) menjadi array sejati",
+              "elemen pertama yang masuk (First In) diproses pertama kali (First Out)"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
-          },
-          {
-            "type": "mc",
-            "q": "Konsep Struktur Data Dasar #50: Kompleksitas akses array berdasarkan indeks adalah:",
-            "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
-            ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Frequency Counter Pattern berperan untuk mengganti loop bersarang O(n²) menjadi O(n) dengan menyimpan hitungan di objek hash."
           }
         ]
       },
@@ -4839,123 +4755,117 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #51: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Set & Nilai Unik), konsep atau sintaks yang berfungsi untuk menghapus seluruh elemen duplikat dari array secara otomatis adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "new Set(arr)",
+              "Call Stack & Undo/Redo",
+              "Imutabilitas String",
+              "Separate Chaining"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "new Set(arr) digunakan untuk menghapus seluruh elemen duplikat dari array secara otomatis."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #52: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Set & Nilai Unik), konsep atau sintaks yang berfungsi untuk memeriksa keberadaan anggota di dalam Set dalam waktu rata-rata O(1) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Hash Collision",
+              "set.has(val)",
+              "set.size",
+              "Pemilihan Array vs Set"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "set.has(val) digunakan untuk memeriksa keberadaan anggota di dalam Set dalam waktu rata-rata O(1)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #53: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Set & Nilai Unik), konsep atau sintaks yang berfungsi untuk menambah elemen baru jika belum ada dan menghapus anggota tertentu dari Set adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Kapan Map vs Object",
+              "Head & Tail Pointer",
+              "set.add() & set.delete()",
+              "Overhead Memori prev"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "set.add() & set.delete() digunakan untuk menambah elemen baru jika belum ada dan menghapus anggota tertentu dari Set."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #54: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Set & Nilai Unik), konsep atau sintaks yang berfungsi untuk properti jumlah elemen unik di dalam Set (berbeda dengan .length pada Array) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "LRU Cache (Map + DLL)",
+              "Root, Leaf & Height",
+              "mid = low + Math.floor((high - low) / 2)",
+              "set.size"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "set.size digunakan untuk properti jumlah elemen unik di dalam Set (berbeda dengan .length pada Array)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #55: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Set & Nilai Unik), konsep atau sintaks yang berfungsi untuk menggabungkan atau mencari irisan dua koleksi data unik secara bersih adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Operasi Himpunan (Union/Intersection)",
+              "Syarat Array Terurut",
+              "Timsort (Array.prototype.sort)",
+              "Container With Most Water"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Operasi Himpunan (Union/Intersection) digunakan untuk menggabungkan atau mencari irisan dua koleksi data unik secara bersih."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode Struktur Data berikut agar dapat menghapus seluruh elemen duplikat dari array secara otomatis:",
+            "code": "const unik = [...new ___(arr)];",
+            "accept": [
+              "Set"
+            ],
+            "explain": "Gunakan Set untuk menghapus seluruh elemen duplikat dari array secara otomatis."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode Struktur Data berikut agar dapat memeriksa keberadaan anggota di dalam Set dalam waktu rata-rata O(1):",
+            "code": "if (visited.___(node)) return;",
+            "accept": [
+              "has"
+            ],
+            "explain": "Gunakan has untuk memeriksa keberadaan anggota di dalam Set dalam waktu rata-rata O(1)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #56: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `set.add() & set.delete()` dalam topik Set & Nilai Unik (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "menghapus dan menambah elemen di awal array dengan biaya geser indeks O(n)",
+              "penerapan nyata Stack untuk melacak pemanggilan fungsi dan riwayat batal editor",
+              "menambah elemen baru jika belum ada dan menghapus anggota tertentu dari Set",
+              "sifat string di JavaScript di mana setiap modifikasi menghasilkan string baru di memori"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "set.add() & set.delete() berperan untuk menambah elemen baru jika belum ada dan menghapus anggota tertentu dari Set."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #57: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `set.size` dalam topik Set & Nilai Unik (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "penerapan Queue untuk penjadwalan job print, message broker, dan penelusuran level graf",
+              "kondisi ketika dua kunci berbeda menghasilkan indeks hash yang sama di tabel",
+              "memakai Array bila butuh akses indeks/duplikat dan Set bila butuh keanggotaan unik O(1)",
+              "properti jumlah elemen unik di dalam Set (berbeda dengan .length pada Array)"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "set.size berperan untuk properti jumlah elemen unik di dalam Set (berbeda dengan .length pada Array)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #58: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Operasi Himpunan (Union/Intersection)` dalam topik Set & Nilai Unik (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "menggabungkan atau mencari irisan dua koleksi data unik secara bersih",
+              "menambah elemen baru jika belum ada dan menghapus anggota tertentu dari Set",
+              "memilih Map saat kunci dinamis/sering ditambah-hapus, dan Object untuk struktur JSON statis",
+              "penunjuk node pertama dan terakhir agar operasi tambah di awal/akhir tetap O(1)"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
-          },
-          {
-            "type": "mc",
-            "q": "Konsep Struktur Data Dasar #59: Kompleksitas akses array berdasarkan indeks adalah:",
-            "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
-            ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
-          },
-          {
-            "type": "mc",
-            "q": "Konsep Struktur Data Dasar #60: Kompleksitas akses array berdasarkan indeks adalah:",
-            "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
-            ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Operasi Himpunan (Union/Intersection) berperan untuk menggabungkan atau mencari irisan dua koleksi data unik secara bersih."
           }
         ]
       },
@@ -4966,123 +4876,117 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #61: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Map & Key-Value Dinamis), konsep atau sintaks yang berfungsi untuk koleksi pasangan key-value terurut yang menerima tipe kunci apa pun termasuk objek dan angka adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "In-Place Mutation",
+              "Hapus Node O(1)",
+              "Self-Balancing Tree (AVL/Red-Black)",
+              "new Map()"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "new Map() digunakan untuk koleksi pasangan key-value terurut yang menerima tipe kunci apa pun termasuk objek dan angka."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #62: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Map & Key-Value Dinamis), konsep atau sintaks yang berfungsi untuk menyimpan dan mengambil nilai berpasangan secara aman tanpa bentrok properti prototype adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "map.set() & map.get()",
+              "Skewed Tree O(n)",
+              "Rekursi vs Iteratif Stack",
+              "Quick Sort"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "map.set() & map.get() digunakan untuk menyimpan dan mengambil nilai berpasangan secara aman tanpa bentrok properti prototype."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #63: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Map & Key-Value Dinamis), konsep atau sintaks yang berfungsi untuk menjamin iterasi Map selalu mengikuti urutan penambahan entri (ideal untuk LRU Cache) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Merge Sort O(n log n)",
+              "Urutan Insersi Map",
+              "Deduplikasi In-Place",
+              "Minimum Window Substring"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Urutan Insersi Map digunakan untuk menjamin iterasi Map selalu mengikuti urutan penambahan entri (ideal untuk LRU Cache)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #64: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Map & Key-Value Dinamis), konsep atau sintaks yang berfungsi untuk peta berkunci objek yang tidak menghalangi Garbage Collector membersihkan kunci tak terpakai adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Menghindari Rekomputasi O(n·k)",
+              "Vertex (Simpul) & Edge (Sisi)",
+              "WeakMap",
+              "Visited Set Wajib"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "WeakMap digunakan untuk peta berkunci objek yang tidak menghalangi Garbage Collector membersihkan kunci tak terpakai."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #65: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Map & Key-Value Dinamis), konsep atau sintaks yang berfungsi untuk memilih Map saat kunci dinamis/sering ditambah-hapus, dan Object untuk struktur JSON statis adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "DFS (Depth-First Search)",
+              "Batasan Bobot Negatif",
+              "Bottom-Up Tabulation",
+              "Kapan Map vs Object"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "Kapan Map vs Object digunakan untuk memilih Map saat kunci dinamis/sering ditambah-hapus, dan Object untuk struktur JSON statis."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode Struktur Data berikut agar dapat koleksi pasangan key-value terurut yang menerima tipe kunci apa pun termasuk objek dan angka:",
+            "code": "const cache = new ___();",
+            "accept": [
+              "Map"
+            ],
+            "explain": "Gunakan Map untuk koleksi pasangan key-value terurut yang menerima tipe kunci apa pun termasuk objek dan angka."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode Struktur Data berikut agar dapat menyimpan dan mengambil nilai berpasangan secara aman tanpa bentrok properti prototype:",
+            "code": "cache.___(\"kunci\", 42);",
+            "accept": [
+              "set"
+            ],
+            "explain": "Gunakan set untuk menyimpan dan mengambil nilai berpasangan secara aman tanpa bentrok properti prototype."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #66: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Urutan Insersi Map` dalam topik Map & Key-Value Dinamis (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "menghemat ruang memori O(1) dengan memodifikasi array langsung tanpa membuat array salinan",
+              "menjamin iterasi Map selalu mengikuti urutan penambahan entri (ideal untuk LRU Cache)",
+              "menghapus node yang referensinya sudah diketahui tanpa perlu mencari node pendahulunya",
+              "menjaga tinggi pohon tetap logaritmik melalui rotasi otomatis saat insert/delete"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Urutan Insersi Map berperan untuk menjamin iterasi Map selalu mengikuti urutan penambahan entri (ideal untuk LRU Cache)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #67: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `WeakMap` dalam topik Map & Key-Value Dinamis (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "memungkinkan penelusuran dua arah maju dan mundur pada setiap node",
+              "kondisi terburuk BST ketika data terurut dimasukkan tanpa penyeimbangan (menjadi seperti Linked List)",
+              "peta berkunci objek yang tidak menghalangi Garbage Collector membersihkan kunci tak terpakai",
+              "implementasi DFS memakai call stack rekursi atau stack eksplisit untuk menghindari stack overflow"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "WeakMap berperan untuk peta berkunci objek yang tidak menghalangi Garbage Collector membersihkan kunci tak terpakai."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #68: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Kapan Map vs Object` dalam topik Map & Key-Value Dinamis (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "menjelajahi pohon lapis demi lapis dari atas ke bawah menggunakan Queue",
+              "algoritma divide-and-conquer stabil yang membagi array lalu menggabungkannya terurut",
+              "menghapus elemen duplikat pada array terurut memakai pointer baca dan pointer tulis",
+              "memilih Map saat kunci dinamis/sering ditambah-hapus, dan Object untuk struktur JSON statis"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
-          },
-          {
-            "type": "mc",
-            "q": "Konsep Struktur Data Dasar #69: Kompleksitas akses array berdasarkan indeks adalah:",
-            "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
-            ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
-          },
-          {
-            "type": "mc",
-            "q": "Konsep Struktur Data Dasar #70: Kompleksitas akses array berdasarkan indeks adalah:",
-            "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
-            ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "Kapan Map vs Object berperan untuk memilih Map saat kunci dinamis/sering ditambah-hapus, dan Object untuk struktur JSON statis."
           }
         ]
       },
@@ -5093,123 +4997,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #71: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Review Struktur Data Dasar), konsep atau sintaks yang berfungsi untuk memakai Array bila butuh akses indeks/duplikat dan Set bila butuh keanggotaan unik O(1) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Opposite Direction Pointers",
+              "Longest Substring Without Repeating",
+              "Pemilihan Array vs Set",
+              "Priority Queue"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Pemilihan Array vs Set digunakan untuk memakai Array bila butuh akses indeks/duplikat dan Set bila butuh keanggotaan unik O(1)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #72: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Review Struktur Data Dasar), konsep atau sintaks yang berfungsi untuk membedakan Stack (tumpukan terakhir masuk) dari Queue (antrean pertama masuk) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Top-K Elements",
+              "BFS (Breadth-First Search)",
+              "Kompleksitas O((V+E) log V)",
+              "LIFO vs FIFO"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "LIFO vs FIFO digunakan untuk membedakan Stack (tumpukan terakhir masuk) dari Queue (antrean pertama masuk)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #73: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Review Struktur Data Dasar), konsep atau sintaks yang berfungsi untuk mengganti Array.includes() di dalam loop dengan Set.has() agar waktu turun dari O(n²) ke O(n) adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Lookup O(1) vs Linear O(n)",
+              "Edge Relaxation",
+              "Fibonacci O(2ⁿ) → O(n)",
+              "Struktur Trie"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Lookup O(1) vs Linear O(n) digunakan untuk mengganti Array.includes() di dalam loop dengan Set.has() agar waktu turun dari O(n²) ke O(n)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #74: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Review Struktur Data Dasar), konsep atau sintaks yang berfungsi untuk memahami bahwa spread hanya menyalin satu tingkat, sedangkan structuredClone() menyalin bersarang adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "Coin Change Minimum",
+              "Shallow vs Deep Copy",
+              "O(log n) Logarithmic",
+              "Array.from()"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Shallow vs Deep Copy digunakan untuk memahami bahwa spread hanya menyalin satu tingkat, sedangkan structuredClone() menyalin bersarang."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #75: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Pada Struktur Data (Review Struktur Data Dasar), konsep atau sintaks yang berfungsi untuk menghemat ruang memori O(1) dengan memodifikasi array langsung tanpa membuat array salinan adalah",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "slice() vs splice()",
+              "Validasi Kurung Seimbang",
+              "In-Place Mutation",
+              "split() & join()"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "In-Place Mutation digunakan untuk menghemat ruang memori O(1) dengan memodifikasi array langsung tanpa membuat array salinan."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #76: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Pemilihan Array vs Set` dalam topik Review Struktur Data Dasar (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "mengganti Array.includes() di dalam loop dengan Set.has() agar waktu turun dari O(n²) ke O(n)",
+              "membalik arah seluruh pointer next secara in-place memakai tiga pointer prev, curr, next",
+              "memakai Array bila butuh akses indeks/duplikat dan Set bila butuh keanggotaan unik O(1)",
+              "memangkas separuh ruang pencarian di setiap langkah perbandingan nilai node"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "Pemilihan Array vs Set berperan untuk memakai Array bila butuh akses indeks/duplikat dan Set bila butuh keanggotaan unik O(1)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #77: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `LIFO vs FIFO` dalam topik Review Struktur Data Dasar (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "nilai seluruh subtree kiri lebih kecil dari node induk, dan subtree kanan lebih besar",
+              "mengunjungi anak sebelum induk — cocok untuk menghapus pohon atau evaluasi ekspresi",
+              "menerapkan pencarian biner pada rentang nilai hasil yang bersifat monotonik",
+              "membedakan Stack (tumpukan terakhir masuk) dari Queue (antrean pertama masuk)"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 3,
+            "explain": "LIFO vs FIFO berperan untuk membedakan Stack (tumpukan terakhir masuk) dari Queue (antrean pertama masuk)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #78: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Lookup O(1) vs Linear O(n)` dalam topik Review Struktur Data Dasar (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "mengganti Array.includes() di dalam loop dengan Set.has() agar waktu turun dari O(n²) ke O(n)",
+              "menemukan posisi paling kiri elemen target pada array terurut yang memiliki duplikat",
+              "menempatkan pointer kiri dan kanan di kedua ujung array terurut lalu bergerak mendekat",
+              "masalah klasik yang diselesaikan O(n) memadukan Sliding Window dengan Map/Set"
             ],
             "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "explain": "Lookup O(1) vs Linear O(n) berperan untuk mengganti Array.includes() di dalam loop dengan Set.has() agar waktu turun dari O(n²) ke O(n)."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #79: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `Shallow vs Deep Copy` dalam topik Review Struktur Data Dasar (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "memperlebar sisi kanan dan menyusutkan sisi kiri saat syarat jendela terpenuhi atau dilanggar",
+              "memahami bahwa spread hanya menyalin satu tingkat, sedangkan structuredClone() menyalin bersarang",
+              "menemukan K item terbesar/tersering dalam O(n log k) menggunakan Min-Heap berukuran K",
+              "menemukan jalur terpendek pada graf tak berbobot dengan menjelajah lapis demi lapis via Queue"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 1,
+            "explain": "Shallow vs Deep Copy berperan untuk memahami bahwa spread hanya menyalin satu tingkat, sedangkan structuredClone() menyalin bersarang."
           },
           {
             "type": "mc",
-            "q": "Konsep Struktur Data Dasar #80: Kompleksitas akses array berdasarkan indeks adalah:",
+            "q": "Apa fungsi utama dari `In-Place Mutation` dalam topik Review Struktur Data Dasar (Struktur Data)?",
             "options": [
-              "O(1) - Waktu konstan langsung lompat ke memori",
-              "O(n) - Linear",
-              "O(log n) - Logaritmik",
-              "O(n^2) - Kuadratik"
+              "graf di mana tiap sisi memiliki bobot jarak, biaya, atau latensi",
+              "memperbarui jarak terpendek tetangga bila jalur melalui simpul saat ini lebih murah",
+              "menghemat ruang memori O(1) dengan memodifikasi array langsung tanpa membuat array salinan",
+              "penurunan drastis waktu eksekusi berkat caching hasil sub-masalah sebelumnya"
             ],
-            "a": 0,
-            "explain": "Akses array via indeks langsung menghitung offset memori (O(1))."
+            "a": 2,
+            "explain": "In-Place Mutation berperan untuk menghemat ruang memori O(1) dengan memodifikasi array langsung tanpa membuat array salinan."
           }
         ]
       },
@@ -5478,123 +5382,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Doubly Linked List] #1:",
+            "q": "Pada Struktur Data (Singly Linked List), konsep atau sintaks yang berfungsi untuk elemen dasar Linked List yang menyimpan data dan pointer menuju node berikutnya adalah",
             "options": [
-              "Node memiliki pointer next dan prev dua arah",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Sequential Access O(n)",
+              "Invarian BST",
+              "Post-Order (Kiri-Kanan-Akar)",
+              "Node (value + next)"
             ],
-            "a": 0,
-            "explain": "Node memiliki pointer next dan prev dua arah."
+            "a": 3,
+            "explain": "Node (value + next) digunakan untuk elemen dasar Linked List yang menyimpan data dan pointer menuju node berikutnya."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Doubly Linked List] #2:",
+            "q": "Pada Struktur Data (Singly Linked List), konsep atau sintaks yang berfungsi untuk penunjuk node pertama dan terakhir agar operasi tambah di awal/akhir tetap O(1) adalah",
             "options": [
-              "Node memiliki pointer next dan prev dua arah",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Head & Tail Pointer",
+              "Pre-Order (Akar-Kiri-Kanan)",
+              "Lower Bound / First Occurrence",
+              "Opposite Direction Pointers"
             ],
             "a": 0,
-            "explain": "Node memiliki pointer next dan prev dua arah."
+            "explain": "Head & Tail Pointer digunakan untuk penunjuk node pertama dan terakhir agar operasi tambah di awal/akhir tetap O(1)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Doubly Linked List] #3:",
+            "q": "Pada Struktur Data (Singly Linked List), konsep atau sintaks yang berfungsi untuk menyisipkan elemen di depan daftar jauh lebih cepat dibanding unshift() pada Array adalah",
             "options": [
-              "Node memiliki pointer next dan prev dua arah",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Bubble / Insertion Sort O(n²)",
+              "Insert di Head O(1)",
+              "Dynamic-Size Window",
+              "Top-K Elements"
             ],
-            "a": 0,
-            "explain": "Node memiliki pointer next dan prev dua arah."
+            "a": 1,
+            "explain": "Insert di Head O(1) digunakan untuk menyisipkan elemen di depan daftar jauh lebih cepat dibanding unshift() pada Array."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Doubly Linked List] #4:",
+            "q": "Pada Struktur Data (Singly Linked List), konsep atau sintaks yang berfungsi untuk kelemahan Linked List karena tidak mendukung lompat langsung via indeks seperti array[i] adalah",
             "options": [
-              "Node memiliki pointer next dan prev dua arah",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Insert & Extract-Min O(log n)",
+              "Weighted Graph",
+              "Sequential Access O(n)",
+              "Edge Relaxation"
             ],
-            "a": 0,
-            "explain": "Node memiliki pointer next dan prev dua arah."
+            "a": 2,
+            "explain": "Sequential Access O(n) digunakan untuk kelemahan Linked List karena tidak mendukung lompat langsung via indeks seperti array[i]."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Doubly Linked List] #5:",
+            "q": "Pada Struktur Data (Singly Linked List), konsep atau sintaks yang berfungsi untuk membalik arah seluruh pointer next secara in-place memakai tiga pointer prev, curr, next adalah",
             "options": [
-              "Node memiliki pointer next dan prev dua arah",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Algoritma Dijkstra",
+              "Top-Down Memoization",
+              "Coin Change Minimum",
+              "Reverse Linked List"
             ],
-            "a": 0,
-            "explain": "Node memiliki pointer next dan prev dua arah."
+            "a": 3,
+            "explain": "Reverse Linked List digunakan untuk membalik arah seluruh pointer next secara in-place memakai tiga pointer prev, curr, next."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Doubly Linked List] #6:",
+            "q": "Apa fungsi utama dari `Node (value + next)` dalam topik Singly Linked List (Struktur Data)?",
             "options": [
-              "Node memiliki pointer next dan prev dua arah",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "elemen pertama yang masuk (First In) diproses pertama kali (First Out)",
+              "mengambil kode numerik UTF-16 karakter untuk perhitungan frekuensi huruf atau sandi",
+              "mengganti loop bersarang O(n²) menjadi O(n) dengan menyimpan hitungan di objek hash",
+              "elemen dasar Linked List yang menyimpan data dan pointer menuju node berikutnya"
             ],
-            "a": 0,
-            "explain": "Node memiliki pointer next dan prev dua arah."
+            "a": 3,
+            "explain": "Node (value + next) berperan untuk elemen dasar Linked List yang menyimpan data dan pointer menuju node berikutnya."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Doubly Linked List] #7:",
+            "q": "Apa fungsi utama dari `Head & Tail Pointer` dalam topik Singly Linked List (Struktur Data)?",
             "options": [
-              "Node memiliki pointer next dan prev dua arah",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "penunjuk node pertama dan terakhir agar operasi tambah di awal/akhir tetap O(1)",
+              "mengubah pasangan kunci-nilai objek menjadi array tuple [key, value]",
+              "koleksi pasangan key-value terurut yang menerima tipe kunci apa pun termasuk objek dan angka",
+              "mengganti Array.includes() di dalam loop dengan Set.has() agar waktu turun dari O(n²) ke O(n)"
             ],
             "a": 0,
-            "explain": "Node memiliki pointer next dan prev dua arah."
+            "explain": "Head & Tail Pointer berperan untuk penunjuk node pertama dan terakhir agar operasi tambah di awal/akhir tetap O(1)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Doubly Linked List] #8:",
+            "q": "Apa fungsi utama dari `Insert di Head O(1)` dalam topik Singly Linked List (Struktur Data)?",
             "options": [
-              "Node memiliki pointer next dan prev dua arah",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "membedakan Stack (tumpukan terakhir masuk) dari Queue (antrean pertama masuk)",
+              "menyisipkan elemen di depan daftar jauh lebih cepat dibanding unshift() pada Array",
+              "kelemahan Linked List karena tidak mendukung lompat langsung via indeks seperti array[i]",
+              "nilai seluruh subtree kiri lebih kecil dari node induk, dan subtree kanan lebih besar"
             ],
-            "a": 0,
-            "explain": "Node memiliki pointer next dan prev dua arah."
+            "a": 1,
+            "explain": "Insert di Head O(1) berperan untuk menyisipkan elemen di depan daftar jauh lebih cepat dibanding unshift() pada Array."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Doubly Linked List] #9:",
+            "q": "Apa fungsi utama dari `Sequential Access O(n)` dalam topik Singly Linked List (Struktur Data)?",
             "options": [
-              "Node memiliki pointer next dan prev dua arah",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "node bantu di kedua ujung agar kode insert/delete bebas dari percabangan null rumit",
+              "mengunjungi induk sebelum anak — cocok untuk menyalin atau menserialisasi struktur pohon",
+              "kelemahan Linked List karena tidak mendukung lompat langsung via indeks seperti array[i]",
+              "menemukan posisi paling kiri elemen target pada array terurut yang memiliki duplikat"
             ],
-            "a": 0,
-            "explain": "Node memiliki pointer next dan prev dua arah."
+            "a": 2,
+            "explain": "Sequential Access O(n) berperan untuk kelemahan Linked List karena tidak mendukung lompat langsung via indeks seperti array[i]."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Doubly Linked List] #10:",
+            "q": "Apa fungsi utama dari `Reverse Linked List` dalam topik Singly Linked List (Struktur Data)?",
             "options": [
-              "Node memiliki pointer next dan prev dua arah",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "hanya butuh paling banyak ~20 langkah perbandingan untuk mencari di antara 1 juta elemen",
+              "algoritma sederhana yang hanya efisien pada koleksi sangat kecil atau hampir terurut",
+              "memperlebar sisi kanan dan menyusutkan sisi kiri saat syarat jendela terpenuhi atau dilanggar",
+              "membalik arah seluruh pointer next secara in-place memakai tiga pointer prev, curr, next"
             ],
-            "a": 0,
-            "explain": "Node memiliki pointer next dan prev dua arah."
+            "a": 3,
+            "explain": "Reverse Linked List berperan untuk membalik arah seluruh pointer next secara in-place memakai tiga pointer prev, curr, next."
           }
         ]
       },
@@ -5605,123 +5509,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Inorder Traversal] #1:",
+            "q": "Pada Struktur Data (Doubly Linked List), konsep atau sintaks yang berfungsi untuk memungkinkan penelusuran dua arah maju dan mundur pada setiap node adalah",
             "options": [
-              "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Container With Most Water",
+              "Representasi Array Heap",
+              "Pointer prev & next",
+              "Directed vs Undirected Graph"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)."
+            "a": 2,
+            "explain": "Pointer prev & next digunakan untuk memungkinkan penelusuran dua arah maju dan mundur pada setiap node."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Inorder Traversal] #2:",
+            "q": "Pada Struktur Data (Doubly Linked List), konsep atau sintaks yang berfungsi untuk menghapus node yang referensinya sudah diketahui tanpa perlu mencari node pendahulunya adalah",
             "options": [
-              "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Adjacency Matrix",
+              "Connected Components",
+              "Optimal Substructure",
+              "Hapus Node O(1)"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)."
+            "a": 3,
+            "explain": "Hapus Node O(1) digunakan untuk menghapus node yang referensinya sudah diketahui tanpa perlu mencari node pendahulunya."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Inorder Traversal] #3:",
+            "q": "Pada Struktur Data (Doubly Linked List), konsep atau sintaks yang berfungsi untuk kombinasi klasik Map untuk akses O(1) dan Doubly Linked List untuk eviksi item terlama O(1) adalah",
             "options": [
-              "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "LRU Cache (Map + DLL)",
+              "Overlapping Subproblems",
+              "Space Optimization O(1)",
+              "Compressed Trie (Radix Tree)"
             ],
             "a": 0,
-            "explain": "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)."
+            "explain": "LRU Cache (Map + DLL) digunakan untuk kombinasi klasik Map untuk akses O(1) dan Doubly Linked List untuk eviksi item terlama O(1)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Inorder Traversal] #4:",
+            "q": "Pada Struktur Data (Doubly Linked List), konsep atau sintaks yang berfungsi untuk biaya tambahan satu pointer ekstra per node dibanding Singly Linked List adalah",
             "options": [
-              "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Kompleksitas O(L)",
+              "Overhead Memori prev",
+              "push() & pop()",
+              "Operasi peek()"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)."
+            "a": 1,
+            "explain": "Overhead Memori prev digunakan untuk biaya tambahan satu pointer ekstra per node dibanding Singly Linked List."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Inorder Traversal] #5:",
+            "q": "Pada Struktur Data (Doubly Linked List), konsep atau sintaks yang berfungsi untuk node bantu di kedua ujung agar kode insert/delete bebas dari percabangan null rumit adalah",
             "options": [
-              "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Operasi push & pop Stack",
+              "Deque (Double-Ended Queue)",
+              "Sentinel Dummy Head/Tail",
+              "Hash Table Lookup O(1)"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)."
+            "a": 2,
+            "explain": "Sentinel Dummy Head/Tail digunakan untuk node bantu di kedua ujung agar kode insert/delete bebas dari percabangan null rumit."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Inorder Traversal] #6:",
+            "q": "Apa fungsi utama dari `Pointer prev & next` dalam topik Doubly Linked List (Struktur Data)?",
             "options": [
-              "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "penunjuk node pertama dan terakhir agar operasi tambah di awal/akhir tetap O(1)",
+              "biaya tambahan satu pointer ekstra per node dibanding Singly Linked List",
+              "memungkinkan penelusuran dua arah maju dan mundur pada setiap node",
+              "menghasilkan seluruh nilai Binary Search Tree dalam urutan menaik (sorted)"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)."
+            "a": 2,
+            "explain": "Pointer prev & next berperan untuk memungkinkan penelusuran dua arah maju dan mundur pada setiap node."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Inorder Traversal] #7:",
+            "q": "Apa fungsi utama dari `Hapus Node O(1)` dalam topik Doubly Linked List (Struktur Data)?",
             "options": [
-              "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "istilah akar puncak pohon, simpul daun tanpa anak, dan kedalaman maksimum pohon",
+              "menghitung indeks tengah secara aman dari overflow batas integer",
+              "fungsi pembanding wajib saat mengurutkan angka di JS agar 10 tidak ditaruh sebelum 2",
+              "menghapus node yang referensinya sudah diketahui tanpa perlu mencari node pendahulunya"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)."
+            "a": 3,
+            "explain": "Hapus Node O(1) berperan untuk menghapus node yang referensinya sudah diketahui tanpa perlu mencari node pendahulunya."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Inorder Traversal] #8:",
+            "q": "Apa fungsi utama dari `LRU Cache (Map + DLL)` dalam topik Doubly Linked List (Struktur Data)?",
             "options": [
-              "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "kombinasi klasik Map untuk akses O(1) dan Doubly Linked List untuk eviksi item terlama O(1)",
+              "algoritma hibrida stabil yang digunakan mesin JS modern untuk mengurutkan array",
+              "menggeser pointer sisi terpendek secara greedy untuk memaksimalkan luas wadah",
+              "anak kiri di 2i+1, anak kanan di 2i+2, dan induk di Math.floor((i-1)/2) tanpa pointer"
             ],
             "a": 0,
-            "explain": "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)."
+            "explain": "LRU Cache (Map + DLL) berperan untuk kombinasi klasik Map untuk akses O(1) dan Doubly Linked List untuk eviksi item terlama O(1)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Inorder Traversal] #9:",
+            "q": "Apa fungsi utama dari `Overhead Memori prev` dalam topik Doubly Linked List (Struktur Data)?",
             "options": [
-              "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "pohon biner lengkap di mana nilai akar selalu merupakan elemen terkecil atau terbesar",
+              "biaya tambahan satu pointer ekstra per node dibanding Singly Linked List",
+              "matriks V×V dengan cek sisi O(1) namun boros memori O(V²) pada graf besar",
+              "menghitung jumlah pulau atau klaster simpul yang saling terhubung pada graf"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)."
+            "a": 1,
+            "explain": "Overhead Memori prev berperan untuk biaya tambahan satu pointer ekstra per node dibanding Singly Linked List."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Inorder Traversal] #10:",
+            "q": "Apa fungsi utama dari `Sentinel Dummy Head/Tail` dalam topik Doubly Linked List (Struktur Data)?",
             "options": [
-              "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "mengurutkan simpul DAG agar setiap dependensi diproses sebelum modul yang membutuhkannya",
+              "ciri masalah di mana sub-masalah identik dihitung berulang kali pada rekursi naif",
+              "node bantu di kedua ujung agar kode insert/delete bebas dari percabangan null rumit",
+              "menyimpan hanya 1–2 variabel terakhir bila dp[i] hanya bergantung pada dp[i-1] dan dp[i-2]"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, node sekarang, lalu anak kanan (menghasilkan urutan terurut)."
+            "a": 2,
+            "explain": "Sentinel Dummy Head/Tail berperan untuk node bantu di kedua ujung agar kode insert/delete bebas dari percabangan null rumit."
           }
         ]
       },
@@ -5732,123 +5636,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Preorder Traversal] #1:",
+            "q": "Pada Struktur Data (Binary Search Tree Dasar), konsep atau sintaks yang berfungsi untuk nilai seluruh subtree kiri lebih kecil dari node induk, dan subtree kanan lebih besar adalah",
             "options": [
-              "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Bottom-Up Tabulation",
+              "Invarian BST",
+              "Flag isEndOfWord",
+              "Time vs Space Trade-off"
             ],
-            "a": 0,
-            "explain": "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan."
+            "a": 1,
+            "explain": "Invarian BST digunakan untuk nilai seluruh subtree kiri lebih kecil dari node induk, dan subtree kanan lebih besar."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Preorder Traversal] #2:",
+            "q": "Pada Struktur Data (Binary Search Tree Dasar), konsep atau sintaks yang berfungsi untuk memangkas separuh ruang pencarian di setiap langkah perbandingan nilai node adalah",
             "options": [
-              "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "O(n²) Quadratic",
+              "Prinsip LIFO",
+              "Pencarian BST Seimbang O(log n)",
+              "Circular Queue"
             ],
-            "a": 0,
-            "explain": "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan."
+            "a": 2,
+            "explain": "Pencarian BST Seimbang O(log n) digunakan untuk memangkas separuh ruang pencarian di setiap langkah perbandingan nilai node."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Preorder Traversal] #3:",
+            "q": "Pada Struktur Data (Binary Search Tree Dasar), konsep atau sintaks yang berfungsi untuk kondisi terburuk BST ketika data terurut dimasukkan tanpa penyeimbangan (menjadi seperti Linked List) adalah",
             "options": [
-              "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Enqueue & Dequeue",
+              "Palindrome Check",
+              "new Set(arr)",
+              "Skewed Tree O(n)"
             ],
-            "a": 0,
-            "explain": "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan."
+            "a": 3,
+            "explain": "Skewed Tree O(n) digunakan untuk kondisi terburuk BST ketika data terurut dimasukkan tanpa penyeimbangan (menjadi seperti Linked List)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Preorder Traversal] #4:",
+            "q": "Pada Struktur Data (Binary Search Tree Dasar), konsep atau sintaks yang berfungsi untuk menjaga tinggi pohon tetap logaritmik melalui rotasi otomatis saat insert/delete adalah",
             "options": [
-              "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Self-Balancing Tree (AVL/Red-Black)",
+              "Frequency Counter Pattern",
+              "map.set() & map.get()",
+              "Shallow vs Deep Copy"
             ],
             "a": 0,
-            "explain": "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan."
+            "explain": "Self-Balancing Tree (AVL/Red-Black) digunakan untuk menjaga tinggi pohon tetap logaritmik melalui rotasi otomatis saat insert/delete."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Preorder Traversal] #5:",
+            "q": "Pada Struktur Data (Binary Search Tree Dasar), konsep atau sintaks yang berfungsi untuk istilah akar puncak pohon, simpul daun tanpa anak, dan kedalaman maksimum pohon adalah",
             "options": [
-              "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Lookup O(1) vs Linear O(n)",
+              "Root, Leaf & Height",
+              "Reverse Linked List",
+              "Pencarian BST Seimbang O(log n)"
             ],
-            "a": 0,
-            "explain": "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan."
+            "a": 1,
+            "explain": "Root, Leaf & Height digunakan untuk istilah akar puncak pohon, simpul daun tanpa anak, dan kedalaman maksimum pohon."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Preorder Traversal] #6:",
+            "q": "Apa fungsi utama dari `Invarian BST` dalam topik Binary Search Tree Dasar (Struktur Data)?",
             "options": [
-              "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menghapus elemen duplikat pada array terurut memakai pointer baca dan pointer tulis",
+              "nilai seluruh subtree kiri lebih kecil dari node induk, dan subtree kanan lebih besar",
+              "mencari rentang terpendek yang memuat seluruh karakter target memakai hitungan frekuensi",
+              "representasi graf hemat memori O(V+E) yang paling ideal untuk graf jarang (sparse graph)"
             ],
-            "a": 0,
-            "explain": "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan."
+            "a": 1,
+            "explain": "Invarian BST berperan untuk nilai seluruh subtree kiri lebih kecil dari node induk, dan subtree kanan lebih besar."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Preorder Traversal] #7:",
+            "q": "Apa fungsi utama dari `Pencarian BST Seimbang O(log n)` dalam topik Binary Search Tree Dasar (Struktur Data)?",
             "options": [
-              "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "komponen pembentuk graf untuk memodelkan jejaring sosial, peta jalan, dan dependensi",
+              "mencegah loop tak berujung saat menjelajahi graf yang mengandung siklus",
+              "memangkas separuh ruang pencarian di setiap langkah perbandingan nilai node",
+              "pengembangan Dijkstra dengan fungsi heuristik jarak agar pencarian rute peta jauh lebih cepat"
             ],
-            "a": 0,
-            "explain": "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan."
+            "a": 2,
+            "explain": "Pencarian BST Seimbang O(log n) berperan untuk memangkas separuh ruang pencarian di setiap langkah perbandingan nilai node."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Preorder Traversal] #8:",
+            "q": "Apa fungsi utama dari `Skewed Tree O(n)` dalam topik Binary Search Tree Dasar (Struktur Data)?",
             "options": [
-              "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "alasan Dijkstra gagal pada bobot negatif sehingga perlu Bellman-Ford untuk kasus tersebut",
+              "mengisi tabel array DP secara iteratif dari kasus dasar menuju target tanpa risiko stack overflow",
+              "penanda pada simpul Trie bahwa jalur dari akar hingga simpul tersebut membentuk kata utuh",
+              "kondisi terburuk BST ketika data terurut dimasukkan tanpa penyeimbangan (menjadi seperti Linked List)"
             ],
-            "a": 0,
-            "explain": "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan."
+            "a": 3,
+            "explain": "Skewed Tree O(n) berperan untuk kondisi terburuk BST ketika data terurut dimasukkan tanpa penyeimbangan (menjadi seperti Linked List)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Preorder Traversal] #9:",
+            "q": "Apa fungsi utama dari `Self-Balancing Tree (AVL/Red-Black)` dalam topik Binary Search Tree Dasar (Struktur Data)?",
             "options": [
-              "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menjaga tinggi pohon tetap logaritmik melalui rotasi otomatis saat insert/delete",
+              "penerapan utama Trie untuk menemukan seluruh kata berawalan prefiks tertentu",
+              "loop bersarang dua tingkat yang mulai melambat drastis saat N mencapai puluhan ribu",
+              "elemen terakhir yang masuk (Last In) adalah elemen pertama yang keluar (First Out)"
             ],
             "a": 0,
-            "explain": "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan."
+            "explain": "Self-Balancing Tree (AVL/Red-Black) berperan untuk menjaga tinggi pohon tetap logaritmik melalui rotasi otomatis saat insert/delete."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Preorder Traversal] #10:",
+            "q": "Apa fungsi utama dari `Root, Leaf & Height` dalam topik Binary Search Tree Dasar (Struktur Data)?",
             "options": [
-              "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "membuat salinan dangkal (shallow copy) array secara deklaratif dan ringkas",
+              "istilah akar puncak pohon, simpul daun tanpa anak, dan kedalaman maksimum pohon",
+              "menambah elemen di belakang antrean dan mengeluarkan elemen dari depan antrean",
+              "memeriksa kesamaan string dari depan dan belakang secara efisien memakai dua pointer O(n)"
             ],
-            "a": 0,
-            "explain": "Kunjungi node sekarang, lalu anak kiri, lalu anak kanan."
+            "a": 1,
+            "explain": "Root, Leaf & Height berperan untuk istilah akar puncak pohon, simpul daun tanpa anak, dan kedalaman maksimum pohon."
           }
         ]
       },
@@ -5859,123 +5763,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Postorder Traversal] #1:",
+            "q": "Pada Struktur Data (Tree Traversal), konsep atau sintaks yang berfungsi untuk menghasilkan seluruh nilai Binary Search Tree dalam urutan menaik (sorted) adalah",
             "options": [
-              "Kunjungi anak kiri, anak kanan, baru proses node sekarang",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "In-Order (Kiri-Akar-Kanan)",
+              "split() & join()",
+              "Object.entries()",
+              "new Map()"
             ],
             "a": 0,
-            "explain": "Kunjungi anak kiri, anak kanan, baru proses node sekarang."
+            "explain": "In-Order (Kiri-Akar-Kanan) digunakan untuk menghasilkan seluruh nilai Binary Search Tree dalam urutan menaik (sorted)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Postorder Traversal] #2:",
+            "q": "Pada Struktur Data (Tree Traversal), konsep atau sintaks yang berfungsi untuk mengunjungi induk sebelum anak — cocok untuk menyalin atau menserialisasi struktur pohon adalah",
             "options": [
-              "Kunjungi anak kiri, anak kanan, baru proses node sekarang",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Operasi Himpunan (Union/Intersection)",
+              "Pre-Order (Akar-Kiri-Kanan)",
+              "LIFO vs FIFO",
+              "Sequential Access O(n)"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, anak kanan, baru proses node sekarang."
+            "a": 1,
+            "explain": "Pre-Order (Akar-Kiri-Kanan) digunakan untuk mengunjungi induk sebelum anak — cocok untuk menyalin atau menserialisasi struktur pohon."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Postorder Traversal] #3:",
+            "q": "Pada Struktur Data (Tree Traversal), konsep atau sintaks yang berfungsi untuk mengunjungi anak sebelum induk — cocok untuk menghapus pohon atau evaluasi ekspresi adalah",
             "options": [
-              "Kunjungi anak kiri, anak kanan, baru proses node sekarang",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Insert di Head O(1)",
+              "Sentinel Dummy Head/Tail",
+              "Post-Order (Kiri-Kanan-Akar)",
+              "Pre-Order (Akar-Kiri-Kanan)"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, anak kanan, baru proses node sekarang."
+            "a": 2,
+            "explain": "Post-Order (Kiri-Kanan-Akar) digunakan untuk mengunjungi anak sebelum induk — cocok untuk menghapus pohon atau evaluasi ekspresi."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Postorder Traversal] #4:",
+            "q": "Pada Struktur Data (Tree Traversal), konsep atau sintaks yang berfungsi untuk menjelajahi pohon lapis demi lapis dari atas ke bawah menggunakan Queue adalah",
             "options": [
-              "Kunjungi anak kiri, anak kanan, baru proses node sekarang",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "In-Order (Kiri-Akar-Kanan)",
+              "Kompleksitas O(log n)",
+              "Bubble / Insertion Sort O(n²)",
+              "Level-Order (BFS)"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, anak kanan, baru proses node sekarang."
+            "a": 3,
+            "explain": "Level-Order (BFS) digunakan untuk menjelajahi pohon lapis demi lapis dari atas ke bawah menggunakan Queue."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Postorder Traversal] #5:",
+            "q": "Pada Struktur Data (Tree Traversal), konsep atau sintaks yang berfungsi untuk implementasi DFS memakai call stack rekursi atau stack eksplisit untuk menghindari stack overflow adalah",
             "options": [
-              "Kunjungi anak kiri, anak kanan, baru proses node sekarang",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Rekursi vs Iteratif Stack",
+              "Comparator (a, b) => a - b",
+              "Fixed-Size Window",
+              "Insert & Extract-Min O(log n)"
             ],
             "a": 0,
-            "explain": "Kunjungi anak kiri, anak kanan, baru proses node sekarang."
+            "explain": "Rekursi vs Iteratif Stack digunakan untuk implementasi DFS memakai call stack rekursi atau stack eksplisit untuk menghindari stack overflow."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Postorder Traversal] #6:",
+            "q": "Apa fungsi utama dari `In-Order (Kiri-Akar-Kanan)` dalam topik Tree Traversal (Struktur Data)?",
             "options": [
-              "Kunjungi anak kiri, anak kanan, baru proses node sekarang",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menghasilkan seluruh nilai Binary Search Tree dalam urutan menaik (sorted)",
+              "penurunan drastis waktu eksekusi berkat caching hasil sub-masalah sebelumnya",
+              "pohon karakter di mana simpul berbagi prefiks awal kata untuk pencarian cepat O(L)",
+              "penelusuran sekali jalan (linear) vs pengurutan optimal (Merge/Quick Sort)"
             ],
             "a": 0,
-            "explain": "Kunjungi anak kiri, anak kanan, baru proses node sekarang."
+            "explain": "In-Order (Kiri-Akar-Kanan) berperan untuk menghasilkan seluruh nilai Binary Search Tree dalam urutan menaik (sorted)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Postorder Traversal] #7:",
+            "q": "Apa fungsi utama dari `Pre-Order (Akar-Kiri-Kanan)` dalam topik Tree Traversal (Struktur Data)?",
             "options": [
-              "Kunjungi anak kiri, anak kanan, baru proses node sekarang",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "input terpotong separuh di tiap langkah (Binary Search, operasi BST seimbang)",
+              "mengunjungi induk sebelum anak — cocok untuk menyalin atau menserialisasi struktur pohon",
+              "mengonversi objek iterable (seperti Set atau NodeList) menjadi array sejati",
+              "elemen pertama yang masuk (First In) diproses pertama kali (First Out)"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, anak kanan, baru proses node sekarang."
+            "a": 1,
+            "explain": "Pre-Order (Akar-Kiri-Kanan) berperan untuk mengunjungi induk sebelum anak — cocok untuk menyalin atau menserialisasi struktur pohon."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Postorder Traversal] #8:",
+            "q": "Apa fungsi utama dari `Post-Order (Kiri-Kanan-Akar)` dalam topik Tree Traversal (Struktur Data)?",
             "options": [
-              "Kunjungi anak kiri, anak kanan, baru proses node sekarang",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "masalah klasik yang diselesaikan optimal dalam O(n) menggunakan struktur Stack",
+              "memecah string menjadi array substring lalu menggabungkannya kembali",
+              "mengunjungi anak sebelum induk — cocok untuk menghapus pohon atau evaluasi ekspresi",
+              "mengubah pasangan kunci-nilai objek menjadi array tuple [key, value]"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, anak kanan, baru proses node sekarang."
+            "a": 2,
+            "explain": "Post-Order (Kiri-Kanan-Akar) berperan untuk mengunjungi anak sebelum induk — cocok untuk menghapus pohon atau evaluasi ekspresi."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Postorder Traversal] #9:",
+            "q": "Apa fungsi utama dari `Level-Order (BFS)` dalam topik Tree Traversal (Struktur Data)?",
             "options": [
-              "Kunjungi anak kiri, anak kanan, baru proses node sekarang",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menangani kolisi hash dengan menyimpan daftar elemen pada bucket indeks yang sama",
+              "menggabungkan atau mencari irisan dua koleksi data unik secara bersih",
+              "membedakan Stack (tumpukan terakhir masuk) dari Queue (antrean pertama masuk)",
+              "menjelajahi pohon lapis demi lapis dari atas ke bawah menggunakan Queue"
             ],
-            "a": 0,
-            "explain": "Kunjungi anak kiri, anak kanan, baru proses node sekarang."
+            "a": 3,
+            "explain": "Level-Order (BFS) berperan untuk menjelajahi pohon lapis demi lapis dari atas ke bawah menggunakan Queue."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Postorder Traversal] #10:",
+            "q": "Apa fungsi utama dari `Rekursi vs Iteratif Stack` dalam topik Tree Traversal (Struktur Data)?",
             "options": [
-              "Kunjungi anak kiri, anak kanan, baru proses node sekarang",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "implementasi DFS memakai call stack rekursi atau stack eksplisit untuk menghindari stack overflow",
+              "memakai Array bila butuh akses indeks/duplikat dan Set bila butuh keanggotaan unik O(1)",
+              "menyisipkan elemen di depan daftar jauh lebih cepat dibanding unshift() pada Array",
+              "node bantu di kedua ujung agar kode insert/delete bebas dari percabangan null rumit"
             ],
             "a": 0,
-            "explain": "Kunjungi anak kiri, anak kanan, baru proses node sekarang."
+            "explain": "Rekursi vs Iteratif Stack berperan untuk implementasi DFS memakai call stack rekursi atau stack eksplisit untuk menghindari stack overflow."
           }
         ]
       },
@@ -5986,123 +5890,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Two Pointers] #1:",
+            "q": "Pada Struktur Data (Binary Search Algorithm), konsep atau sintaks yang berfungsi untuk prasyarat mutlak agar pencarian biner dapat membuang setengah rentang pencarian adalah",
             "options": [
-              "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "LRU Cache (Map + DLL)",
+              "Root, Leaf & Height",
+              "mid = low + Math.floor((high - low) / 2)",
+              "Syarat Array Terurut"
             ],
-            "a": 0,
-            "explain": "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)."
+            "a": 3,
+            "explain": "Syarat Array Terurut digunakan untuk prasyarat mutlak agar pencarian biner dapat membuang setengah rentang pencarian."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Two Pointers] #2:",
+            "q": "Pada Struktur Data (Binary Search Algorithm), konsep atau sintaks yang berfungsi untuk menghitung indeks tengah secara aman dari overflow batas integer adalah",
             "options": [
-              "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "mid = low + Math.floor((high - low) / 2)",
+              "Syarat Array Terurut",
+              "Timsort (Array.prototype.sort)",
+              "Container With Most Water"
             ],
             "a": 0,
-            "explain": "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)."
+            "explain": "mid = low + Math.floor((high - low) / 2) digunakan untuk menghitung indeks tengah secara aman dari overflow batas integer."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Two Pointers] #3:",
+            "q": "Pada Struktur Data (Binary Search Algorithm), konsep atau sintaks yang berfungsi untuk hanya butuh paling banyak ~20 langkah perbandingan untuk mencari di antara 1 juta elemen adalah",
             "options": [
-              "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Two Sum pada Array Terurut",
+              "Kompleksitas O(log n)",
+              "Min-Heap & Max-Heap",
+              "Adjacency Matrix"
             ],
-            "a": 0,
-            "explain": "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)."
+            "a": 1,
+            "explain": "Kompleksitas O(log n) digunakan untuk hanya butuh paling banyak ~20 langkah perbandingan untuk mencari di antara 1 juta elemen."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Two Pointers] #4:",
+            "q": "Pada Struktur Data (Binary Search Algorithm), konsep atau sintaks yang berfungsi untuk menemukan posisi paling kiri elemen target pada array terurut yang memiliki duplikat adalah",
             "options": [
-              "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Adjacency List",
+              "Topological Sort (Kahn/DFS)",
+              "Lower Bound / First Occurrence",
+              "Overlapping Subproblems"
             ],
-            "a": 0,
-            "explain": "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)."
+            "a": 2,
+            "explain": "Lower Bound / First Occurrence digunakan untuk menemukan posisi paling kiri elemen target pada array terurut yang memiliki duplikat."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Two Pointers] #5:",
+            "q": "Pada Struktur Data (Binary Search Algorithm), konsep atau sintaks yang berfungsi untuk menerapkan pencarian biner pada rentang nilai hasil yang bersifat monotonik adalah",
             "options": [
-              "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "A* Search Heuristic",
+              "Recurrence Relation (Transition)",
+              "Kompleksitas O(L)",
+              "Binary Search on Answer"
             ],
-            "a": 0,
-            "explain": "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)."
+            "a": 3,
+            "explain": "Binary Search on Answer digunakan untuk menerapkan pencarian biner pada rentang nilai hasil yang bersifat monotonik."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Two Pointers] #6:",
+            "q": "Apa fungsi utama dari `Syarat Array Terurut` dalam topik Binary Search Algorithm (Struktur Data)?",
             "options": [
-              "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "penerapan Queue untuk penjadwalan job print, message broker, dan penelusuran level graf",
+              "kondisi ketika dua kunci berbeda menghasilkan indeks hash yang sama di tabel",
+              "properti jumlah elemen unik di dalam Set (berbeda dengan .length pada Array)",
+              "prasyarat mutlak agar pencarian biner dapat membuang setengah rentang pencarian"
             ],
-            "a": 0,
-            "explain": "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)."
+            "a": 3,
+            "explain": "Syarat Array Terurut berperan untuk prasyarat mutlak agar pencarian biner dapat membuang setengah rentang pencarian."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Two Pointers] #7:",
+            "q": "Apa fungsi utama dari `mid = low + Math.floor((high - low) / 2)` dalam topik Binary Search Algorithm (Struktur Data)?",
             "options": [
-              "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menghitung indeks tengah secara aman dari overflow batas integer",
+              "menambah elemen baru jika belum ada dan menghapus anggota tertentu dari Set",
+              "memilih Map saat kunci dinamis/sering ditambah-hapus, dan Object untuk struktur JSON statis",
+              "penunjuk node pertama dan terakhir agar operasi tambah di awal/akhir tetap O(1)"
             ],
             "a": 0,
-            "explain": "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)."
+            "explain": "mid = low + Math.floor((high - low) / 2) berperan untuk menghitung indeks tengah secara aman dari overflow batas integer."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Two Pointers] #8:",
+            "q": "Apa fungsi utama dari `Kompleksitas O(log n)` dalam topik Binary Search Algorithm (Struktur Data)?",
             "options": [
-              "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "elemen dasar Linked List yang menyimpan data dan pointer menuju node berikutnya",
+              "hanya butuh paling banyak ~20 langkah perbandingan untuk mencari di antara 1 juta elemen",
+              "kombinasi klasik Map untuk akses O(1) dan Doubly Linked List untuk eviksi item terlama O(1)",
+              "istilah akar puncak pohon, simpul daun tanpa anak, dan kedalaman maksimum pohon"
             ],
-            "a": 0,
-            "explain": "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)."
+            "a": 1,
+            "explain": "Kompleksitas O(log n) berperan untuk hanya butuh paling banyak ~20 langkah perbandingan untuk mencari di antara 1 juta elemen."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Two Pointers] #9:",
+            "q": "Apa fungsi utama dari `Lower Bound / First Occurrence` dalam topik Binary Search Algorithm (Struktur Data)?",
             "options": [
-              "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menjaga tinggi pohon tetap logaritmik melalui rotasi otomatis saat insert/delete",
+              "prasyarat mutlak agar pencarian biner dapat membuang setengah rentang pencarian",
+              "menemukan posisi paling kiri elemen target pada array terurut yang memiliki duplikat",
+              "algoritma hibrida stabil yang digunakan mesin JS modern untuk mengurutkan array"
             ],
-            "a": 0,
-            "explain": "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)."
+            "a": 2,
+            "explain": "Lower Bound / First Occurrence berperan untuk menemukan posisi paling kiri elemen target pada array terurut yang memiliki duplikat."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Two Pointers] #10:",
+            "q": "Apa fungsi utama dari `Binary Search on Answer` dalam topik Binary Search Algorithm (Struktur Data)?",
             "options": [
-              "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "algoritma in-place sangat cepat secara rata-rata O(n log n) memakai partisi pivot",
+              "menemukan pasangan angka berjumlah target dalam O(n) waktu dan O(1) memori",
+              "pohon biner lengkap di mana nilai akar selalu merupakan elemen terkecil atau terbesar",
+              "menerapkan pencarian biner pada rentang nilai hasil yang bersifat monotonik"
             ],
-            "a": 0,
-            "explain": "Teknik dua penunjuk dari kiri dan kanan menuju tengah untuk optimasi O(n)."
+            "a": 3,
+            "explain": "Binary Search on Answer berperan untuk menerapkan pencarian biner pada rentang nilai hasil yang bersifat monotonik."
           }
         ]
       },
@@ -6113,123 +6017,120 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Sliding Window] #1:",
+            "q": "Pada Struktur Data (Sorting Dasar & Efisiensi), konsep atau sintaks yang berfungsi untuk algoritma divide-and-conquer stabil yang membagi array lalu menggabungkannya terurut adalah",
             "options": [
-              "Teknik jendela bergerak untuk sub-array/sub-string beruntun",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Menghindari Rekomputasi O(n·k)",
+              "Vertex (Simpul) & Edge (Sisi)",
+              "Merge Sort O(n log n)",
+              "Visited Set Wajib"
             ],
-            "a": 0,
-            "explain": "Teknik jendela bergerak untuk sub-array/sub-string beruntun."
+            "a": 2,
+            "explain": "Merge Sort O(n log n) digunakan untuk algoritma divide-and-conquer stabil yang membagi array lalu menggabungkannya terurut."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Sliding Window] #2:",
+            "q": "Pada Struktur Data (Sorting Dasar & Efisiensi), konsep atau sintaks yang berfungsi untuk algoritma in-place sangat cepat secara rata-rata O(n log n) memakai partisi pivot adalah",
             "options": [
-              "Teknik jendela bergerak untuk sub-array/sub-string beruntun",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "DFS (Depth-First Search)",
+              "Batasan Bobot Negatif",
+              "Bottom-Up Tabulation",
+              "Quick Sort"
             ],
-            "a": 0,
-            "explain": "Teknik jendela bergerak untuk sub-array/sub-string beruntun."
+            "a": 3,
+            "explain": "Quick Sort digunakan untuk algoritma in-place sangat cepat secara rata-rata O(n log n) memakai partisi pivot."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Sliding Window] #3:",
+            "q": "Pada Struktur Data (Sorting Dasar & Efisiensi), konsep atau sintaks yang berfungsi untuk algoritma hibrida stabil yang digunakan mesin JS modern untuk mengurutkan array adalah",
             "options": [
-              "Teknik jendela bergerak untuk sub-array/sub-string beruntun",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Timsort (Array.prototype.sort)",
+              "State Key Definition",
+              "Autocomplete & Search Suggest",
+              "O(n²) Quadratic"
             ],
             "a": 0,
-            "explain": "Teknik jendela bergerak untuk sub-array/sub-string beruntun."
+            "explain": "Timsort (Array.prototype.sort) digunakan untuk algoritma hibrida stabil yang digunakan mesin JS modern untuk mengurutkan array."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Sliding Window] #4:",
+            "q": "Pada Struktur Data (Sorting Dasar & Efisiensi), konsep atau sintaks yang berfungsi untuk fungsi pembanding wajib saat mengurutkan angka di JS agar 10 tidak ditaruh sebelum 2 adalah",
             "options": [
-              "Teknik jendela bergerak untuk sub-array/sub-string beruntun",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "O(n) vs O(n log n)",
+              "Comparator (a, b) => a - b",
+              "Spread [...arr]",
+              "Enqueue & Dequeue"
             ],
-            "a": 0,
-            "explain": "Teknik jendela bergerak untuk sub-array/sub-string beruntun."
+            "a": 1,
+            "explain": "Comparator (a, b) => a - b digunakan untuk fungsi pembanding wajib saat mengurutkan angka di JS agar 10 tidak ditaruh sebelum 2."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Sliding Window] #5:",
+            "q": "Pada Struktur Data (Sorting Dasar & Efisiensi), konsep atau sintaks yang berfungsi untuk algoritma sederhana yang hanya efisien pada koleksi sangat kecil atau hampir terurut adalah",
             "options": [
-              "Teknik jendela bergerak untuk sub-array/sub-string beruntun",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Prinsip FIFO",
+              "charCodeAt()",
+              "Bubble / Insertion Sort O(n²)",
+              "Frequency Counter Pattern"
             ],
-            "a": 0,
-            "explain": "Teknik jendela bergerak untuk sub-array/sub-string beruntun."
+            "a": 2,
+            "explain": "Bubble / Insertion Sort O(n²) digunakan untuk algoritma sederhana yang hanya efisien pada koleksi sangat kecil atau hampir terurut."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Sliding Window] #6:",
+            "q": "Apa fungsi utama dari `Merge Sort O(n log n)` dalam topik Sorting Dasar & Efisiensi (Struktur Data)?",
             "options": [
-              "Teknik jendela bergerak untuk sub-array/sub-string beruntun",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "memungkinkan penelusuran dua arah maju dan mundur pada setiap node",
+              "kondisi terburuk BST ketika data terurut dimasukkan tanpa penyeimbangan (menjadi seperti Linked List)",
+              "algoritma divide-and-conquer stabil yang membagi array lalu menggabungkannya terurut",
+              "implementasi DFS memakai call stack rekursi atau stack eksplisit untuk menghindari stack overflow"
             ],
-            "a": 0,
-            "explain": "Teknik jendela bergerak untuk sub-array/sub-string beruntun."
+            "a": 2,
+            "explain": "Merge Sort O(n log n) berperan untuk algoritma divide-and-conquer stabil yang membagi array lalu menggabungkannya terurut."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Sliding Window] #7:",
+            "q": "Apa fungsi utama dari `Quick Sort` dalam topik Sorting Dasar & Efisiensi (Struktur Data)?",
             "options": [
-              "Teknik jendela bergerak untuk sub-array/sub-string beruntun",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menjelajahi pohon lapis demi lapis dari atas ke bawah menggunakan Queue",
+              "algoritma divide-and-conquer stabil yang membagi array lalu menggabungkannya terurut",
+              "menghapus elemen duplikat pada array terurut memakai pointer baca dan pointer tulis",
+              "algoritma in-place sangat cepat secara rata-rata O(n log n) memakai partisi pivot"
             ],
-            "a": 0,
-            "explain": "Teknik jendela bergerak untuk sub-array/sub-string beruntun."
+            "a": 3,
+            "explain": "Quick Sort berperan untuk algoritma in-place sangat cepat secara rata-rata O(n log n) memakai partisi pivot."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Sliding Window] #8:",
+            "q": "Apa fungsi utama dari `Timsort (Array.prototype.sort)` dalam topik Sorting Dasar & Efisiensi (Struktur Data)?",
             "options": [
-              "Teknik jendela bergerak untuk sub-array/sub-string beruntun",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "algoritma hibrida stabil yang digunakan mesin JS modern untuk mengurutkan array",
+              "mendeteksi siklus (cycle) atau mencari titik tengah Linked List dalam ruang O(1)",
+              "menggunakan ulang total jendela sebelumnya alih-alih menjumlahkan ulang seluruh isi jendela",
+              "komponen pembentuk graf untuk memodelkan jejaring sosial, peta jalan, dan dependensi"
             ],
             "a": 0,
-            "explain": "Teknik jendela bergerak untuk sub-array/sub-string beruntun."
+            "explain": "Timsort (Array.prototype.sort) berperan untuk algoritma hibrida stabil yang digunakan mesin JS modern untuk mengurutkan array."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode Struktur Data berikut agar dapat fungsi pembanding wajib saat mengurutkan angka di JS agar 10 tidak ditaruh sebelum 2:",
+            "code": "nums.sort((a, b) => ___);",
+            "accept": [
+              "a - b"
+            ],
+            "explain": "Gunakan a - b untuk fungsi pembanding wajib saat mengurutkan angka di JS agar 10 tidak ditaruh sebelum 2."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Sliding Window] #9:",
+            "q": "Apa fungsi utama dari `Bubble / Insertion Sort O(n²)` dalam topik Sorting Dasar & Efisiensi (Struktur Data)?",
             "options": [
-              "Teknik jendela bergerak untuk sub-array/sub-string beruntun",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "efisiensi Dijkstra saat dipadukan dengan Min-Heap / Priority Queue",
+              "menentukan parameter minimal yang secara unik membedakan setiap sub-masalah di cache",
+              "algoritma sederhana yang hanya efisien pada koleksi sangat kecil atau hampir terurut",
+              "penerapan utama Trie untuk menemukan seluruh kata berawalan prefiks tertentu"
             ],
-            "a": 0,
-            "explain": "Teknik jendela bergerak untuk sub-array/sub-string beruntun."
-          },
-          {
-            "type": "mc",
-            "q": "Struktur Data Menengah [Sliding Window] #10:",
-            "options": [
-              "Teknik jendela bergerak untuk sub-array/sub-string beruntun",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
-            ],
-            "a": 0,
-            "explain": "Teknik jendela bergerak untuk sub-array/sub-string beruntun."
+            "a": 2,
+            "explain": "Bubble / Insertion Sort O(n²) berperan untuk algoritma sederhana yang hanya efisien pada koleksi sangat kecil atau hampir terurut."
           }
         ]
       },
@@ -6240,123 +6141,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Bubble Sort] #1:",
+            "q": "Pada Struktur Data (Two Pointers Technique), konsep atau sintaks yang berfungsi untuk menempatkan pointer kiri dan kanan di kedua ujung array terurut lalu bergerak mendekat adalah",
             "options": [
-              "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Coin Change Minimum",
+              "Opposite Direction Pointers",
+              "O(log n) Logarithmic",
+              "Array.from()"
             ],
-            "a": 0,
-            "explain": "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)."
+            "a": 1,
+            "explain": "Opposite Direction Pointers digunakan untuk menempatkan pointer kiri dan kanan di kedua ujung array terurut lalu bergerak mendekat."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Bubble Sort] #2:",
+            "q": "Pada Struktur Data (Two Pointers Technique), konsep atau sintaks yang berfungsi untuk mendeteksi siklus (cycle) atau mencari titik tengah Linked List dalam ruang O(1) adalah",
             "options": [
-              "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "slice() vs splice()",
+              "Validasi Kurung Seimbang",
+              "Fast & Slow Pointers (Floyd)",
+              "split() & join()"
             ],
-            "a": 0,
-            "explain": "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)."
+            "a": 2,
+            "explain": "Fast & Slow Pointers (Floyd) digunakan untuk mendeteksi siklus (cycle) atau mencari titik tengah Linked List dalam ruang O(1)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Bubble Sort] #3:",
+            "q": "Pada Struktur Data (Two Pointers Technique), konsep atau sintaks yang berfungsi untuk menghapus elemen duplikat pada array terurut memakai pointer baca dan pointer tulis adalah",
             "options": [
-              "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Imutabilitas String",
+              "Separate Chaining",
+              "Operasi Himpunan (Union/Intersection)",
+              "Deduplikasi In-Place"
             ],
-            "a": 0,
-            "explain": "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)."
+            "a": 3,
+            "explain": "Deduplikasi In-Place digunakan untuk menghapus elemen duplikat pada array terurut memakai pointer baca dan pointer tulis."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Bubble Sort] #4:",
+            "q": "Pada Struktur Data (Two Pointers Technique), konsep atau sintaks yang berfungsi untuk menemukan pasangan angka berjumlah target dalam O(n) waktu dan O(1) memori adalah",
             "options": [
-              "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Two Sum pada Array Terurut",
+              "set.size",
+              "Pemilihan Array vs Set",
+              "Insert di Head O(1)"
             ],
             "a": 0,
-            "explain": "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)."
+            "explain": "Two Sum pada Array Terurut digunakan untuk menemukan pasangan angka berjumlah target dalam O(n) waktu dan O(1) memori."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Bubble Sort] #5:",
+            "q": "Pada Struktur Data (Two Pointers Technique), konsep atau sintaks yang berfungsi untuk menggeser pointer sisi terpendek secara greedy untuk memaksimalkan luas wadah adalah",
             "options": [
-              "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Head & Tail Pointer",
+              "Container With Most Water",
+              "Overhead Memori prev",
+              "In-Order (Kiri-Akar-Kanan)"
             ],
-            "a": 0,
-            "explain": "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)."
+            "a": 1,
+            "explain": "Container With Most Water digunakan untuk menggeser pointer sisi terpendek secara greedy untuk memaksimalkan luas wadah."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Bubble Sort] #6:",
+            "q": "Apa fungsi utama dari `Opposite Direction Pointers` dalam topik Two Pointers Technique (Struktur Data)?",
             "options": [
-              "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "memperlebar sisi kanan dan menyusutkan sisi kiri saat syarat jendela terpenuhi atau dilanggar",
+              "menempatkan pointer kiri dan kanan di kedua ujung array terurut lalu bergerak mendekat",
+              "menemukan K item terbesar/tersering dalam O(n log k) menggunakan Min-Heap berukuran K",
+              "menemukan jalur terpendek pada graf tak berbobot dengan menjelajah lapis demi lapis via Queue"
             ],
-            "a": 0,
-            "explain": "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)."
+            "a": 1,
+            "explain": "Opposite Direction Pointers berperan untuk menempatkan pointer kiri dan kanan di kedua ujung array terurut lalu bergerak mendekat."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Bubble Sort] #7:",
+            "q": "Apa fungsi utama dari `Fast & Slow Pointers (Floyd)` dalam topik Two Pointers Technique (Struktur Data)?",
             "options": [
-              "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "graf di mana tiap sisi memiliki bobot jarak, biaya, atau latensi",
+              "memperbarui jarak terpendek tetangga bila jalur melalui simpul saat ini lebih murah",
+              "mendeteksi siklus (cycle) atau mencari titik tengah Linked List dalam ruang O(1)",
+              "penurunan drastis waktu eksekusi berkat caching hasil sub-masalah sebelumnya"
             ],
-            "a": 0,
-            "explain": "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)."
+            "a": 2,
+            "explain": "Fast & Slow Pointers (Floyd) berperan untuk mendeteksi siklus (cycle) atau mencari titik tengah Linked List dalam ruang O(1)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Bubble Sort] #8:",
+            "q": "Apa fungsi utama dari `Deduplikasi In-Place` dalam topik Two Pointers Technique (Struktur Data)?",
             "options": [
-              "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menyimpan hasil pemanggilan rekursif ke Map/cache agar tiap state hanya dihitung sekali",
+              "menghitung jumlah koin tersedikit untuk mencapai nilai target memakai tabel 1D DP",
+              "input terpotong separuh di tiap langkah (Binary Search, operasi BST seimbang)",
+              "menghapus elemen duplikat pada array terurut memakai pointer baca dan pointer tulis"
             ],
-            "a": 0,
-            "explain": "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)."
+            "a": 3,
+            "explain": "Deduplikasi In-Place berperan untuk menghapus elemen duplikat pada array terurut memakai pointer baca dan pointer tulis."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Bubble Sort] #9:",
+            "q": "Apa fungsi utama dari `Two Sum pada Array Terurut` dalam topik Two Pointers Technique (Struktur Data)?",
             "options": [
-              "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menemukan pasangan angka berjumlah target dalam O(n) waktu dan O(1) memori",
+              "waktu eksekusi tetap sama tidak peduli seberapa besar ukuran input N (mis. akses indeks array)",
+              "slice() menyalin sebagian array tanpa mutasi, sedangkan splice() mengubah array asli",
+              "masalah klasik yang diselesaikan optimal dalam O(n) menggunakan struktur Stack"
             ],
             "a": 0,
-            "explain": "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)."
+            "explain": "Two Sum pada Array Terurut berperan untuk menemukan pasangan angka berjumlah target dalam O(n) waktu dan O(1) memori."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Bubble Sort] #10:",
+            "q": "Apa fungsi utama dari `Container With Most Water` dalam topik Two Pointers Technique (Struktur Data)?",
             "options": [
-              "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "penerapan nyata Stack untuk melacak pemanggilan fungsi dan riwayat batal editor",
+              "menggeser pointer sisi terpendek secara greedy untuk memaksimalkan luas wadah",
+              "sifat string di JavaScript di mana setiap modifikasi menghasilkan string baru di memori",
+              "menangani kolisi hash dengan menyimpan daftar elemen pada bucket indeks yang sama"
             ],
-            "a": 0,
-            "explain": "Algoritma pengurutan dasar dengan menukar elemen bersebelahan O(n^2)."
+            "a": 1,
+            "explain": "Container With Most Water berperan untuk menggeser pointer sisi terpendek secara greedy untuk memaksimalkan luas wadah."
           }
         ]
       },
@@ -6367,123 +6268,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Quick Sort] #1:",
+            "q": "Pada Struktur Data (Sliding Window Technique), konsep atau sintaks yang berfungsi untuk menggeser jendela berukuran k dengan menambah elemen baru dan mengurangi elemen terlama O(n) adalah",
             "options": [
-              "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Fixed-Size Window",
+              "Hash Table Lookup O(1)",
+              "set.add() & set.delete()",
+              "Kapan Map vs Object"
             ],
             "a": 0,
-            "explain": "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)."
+            "explain": "Fixed-Size Window digunakan untuk menggeser jendela berukuran k dengan menambah elemen baru dan mengurangi elemen terlama O(n)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Quick Sort] #2:",
+            "q": "Pada Struktur Data (Sliding Window Technique), konsep atau sintaks yang berfungsi untuk memperlebar sisi kanan dan menyusutkan sisi kiri saat syarat jendela terpenuhi atau dilanggar adalah",
             "options": [
-              "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "WeakMap",
+              "Dynamic-Size Window",
+              "Node (value + next)",
+              "LRU Cache (Map + DLL)"
             ],
-            "a": 0,
-            "explain": "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)."
+            "a": 1,
+            "explain": "Dynamic-Size Window digunakan untuk memperlebar sisi kanan dan menyusutkan sisi kiri saat syarat jendela terpenuhi atau dilanggar."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Quick Sort] #3:",
+            "q": "Pada Struktur Data (Sliding Window Technique), konsep atau sintaks yang berfungsi untuk masalah klasik yang diselesaikan O(n) memadukan Sliding Window dengan Map/Set adalah",
             "options": [
-              "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Hapus Node O(1)",
+              "Self-Balancing Tree (AVL/Red-Black)",
+              "Longest Substring Without Repeating",
+              "Syarat Array Terurut"
             ],
-            "a": 0,
-            "explain": "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)."
+            "a": 2,
+            "explain": "Longest Substring Without Repeating digunakan untuk masalah klasik yang diselesaikan O(n) memadukan Sliding Window dengan Map/Set."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Quick Sort] #4:",
+            "q": "Pada Struktur Data (Sliding Window Technique), konsep atau sintaks yang berfungsi untuk menggunakan ulang total jendela sebelumnya alih-alih menjumlahkan ulang seluruh isi jendela adalah",
             "options": [
-              "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Rekursi vs Iteratif Stack",
+              "Quick Sort",
+              "Two Sum pada Array Terurut",
+              "Menghindari Rekomputasi O(n·k)"
             ],
-            "a": 0,
-            "explain": "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)."
+            "a": 3,
+            "explain": "Menghindari Rekomputasi O(n·k) digunakan untuk menggunakan ulang total jendela sebelumnya alih-alih menjumlahkan ulang seluruh isi jendela."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Quick Sort] #5:",
+            "q": "Pada Struktur Data (Sliding Window Technique), konsep atau sintaks yang berfungsi untuk mencari rentang terpendek yang memuat seluruh karakter target memakai hitungan frekuensi adalah",
             "options": [
-              "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "Minimum Window Substring",
+              "Deduplikasi In-Place",
+              "Adjacency List",
+              "Topological Sort (Kahn/DFS)"
             ],
             "a": 0,
-            "explain": "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)."
+            "explain": "Minimum Window Substring digunakan untuk mencari rentang terpendek yang memuat seluruh karakter target memakai hitungan frekuensi."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Quick Sort] #6:",
+            "q": "Apa fungsi utama dari `Fixed-Size Window` dalam topik Sliding Window Technique (Struktur Data)?",
             "options": [
-              "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menggeser jendela berukuran k dengan menambah elemen baru dan mengurangi elemen terlama O(n)",
+              "menyimpan hanya 1–2 variabel terakhir bila dp[i] hanya bergantung pada dp[i-1] dan dp[i-2]",
+              "menggabungkan simpul beranak tunggal untuk menghemat memori — dipakai di router HTTP cepat",
+              "menghapus dan menambah elemen di awal array dengan biaya geser indeks O(n)"
             ],
             "a": 0,
-            "explain": "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)."
+            "explain": "Fixed-Size Window berperan untuk menggeser jendela berukuran k dengan menambah elemen baru dan mengurangi elemen terlama O(n)."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Quick Sort] #7:",
+            "q": "Apa fungsi utama dari `Dynamic-Size Window` dalam topik Sliding Window Technique (Struktur Data)?",
             "options": [
-              "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "menambah dan menghapus elemen di akhir array dalam waktu konstan O(1)",
+              "memperlebar sisi kanan dan menyusutkan sisi kiri saat syarat jendela terpenuhi atau dilanggar",
+              "melihat elemen paling atas pada Stack tanpa menghapusnya dari tumpukan",
+              "penerapan Queue untuk penjadwalan job print, message broker, dan penelusuran level graf"
             ],
-            "a": 0,
-            "explain": "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)."
+            "a": 1,
+            "explain": "Dynamic-Size Window berperan untuk memperlebar sisi kanan dan menyusutkan sisi kiri saat syarat jendela terpenuhi atau dilanggar."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Quick Sort] #8:",
+            "q": "Apa fungsi utama dari `Longest Substring Without Repeating` dalam topik Sliding Window Technique (Struktur Data)?",
             "options": [
-              "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "struktur antrean yang mengizinkan penambahan dan penghapusan dari kedua ujung",
+              "mengakses nilai berdasarkan kunci secara langsung dalam waktu rata-rata konstan",
+              "masalah klasik yang diselesaikan O(n) memadukan Sliding Window dengan Map/Set",
+              "menambah elemen baru jika belum ada dan menghapus anggota tertentu dari Set"
             ],
-            "a": 0,
-            "explain": "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)."
+            "a": 2,
+            "explain": "Longest Substring Without Repeating berperan untuk masalah klasik yang diselesaikan O(n) memadukan Sliding Window dengan Map/Set."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Quick Sort] #9:",
+            "q": "Apa fungsi utama dari `Menghindari Rekomputasi O(n·k)` dalam topik Sliding Window Technique (Struktur Data)?",
             "options": [
-              "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "memeriksa keberadaan anggota di dalam Set dalam waktu rata-rata O(1)",
+              "peta berkunci objek yang tidak menghalangi Garbage Collector membersihkan kunci tak terpakai",
+              "elemen dasar Linked List yang menyimpan data dan pointer menuju node berikutnya",
+              "menggunakan ulang total jendela sebelumnya alih-alih menjumlahkan ulang seluruh isi jendela"
             ],
-            "a": 0,
-            "explain": "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)."
+            "a": 3,
+            "explain": "Menghindari Rekomputasi O(n·k) berperan untuk menggunakan ulang total jendela sebelumnya alih-alih menjumlahkan ulang seluruh isi jendela."
           },
           {
             "type": "mc",
-            "q": "Struktur Data Menengah [Quick Sort] #10:",
+            "q": "Apa fungsi utama dari `Minimum Window Substring` dalam topik Sliding Window Technique (Struktur Data)?",
             "options": [
-              "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)",
-              "Operasi CSS",
-              "Format teks",
-              "Simpan di database"
+              "mencari rentang terpendek yang memuat seluruh karakter target memakai hitungan frekuensi",
+              "menghemat ruang memori O(1) dengan memodifikasi array langsung tanpa membuat array salinan",
+              "menghapus node yang referensinya sudah diketahui tanpa perlu mencari node pendahulunya",
+              "menjaga tinggi pohon tetap logaritmik melalui rotasi otomatis saat insert/delete"
             ],
             "a": 0,
-            "explain": "Pengurutan divide-and-conquer dengan memilih pivot O(n log n)."
+            "explain": "Minimum Window Substring berperan untuk mencari rentang terpendek yang memuat seluruh karakter target memakai hitungan frekuensi."
           }
         ]
       },
@@ -6748,123 +6649,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dijkstra Algorithm] #1:",
+            "q": "Pada Struktur Data (Heap & Priority Queue), konsep atau sintaks yang berfungsi untuk pohon biner lengkap di mana nilai akar selalu merupakan elemen terkecil atau terbesar adalah",
             "options": [
-              "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Kompleksitas O(L)",
+              "Min-Heap & Max-Heap",
+              "push() & pop()",
+              "Operasi peek()"
             ],
-            "a": 0,
-            "explain": "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif."
+            "a": 1,
+            "explain": "Min-Heap & Max-Heap digunakan untuk pohon biner lengkap di mana nilai akar selalu merupakan elemen terkecil atau terbesar."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dijkstra Algorithm] #2:",
+            "q": "Pada Struktur Data (Heap & Priority Queue), konsep atau sintaks yang berfungsi untuk anak kiri di 2i+1, anak kanan di 2i+2, dan induk di Math.floor((i-1)/2) tanpa pointer adalah",
             "options": [
-              "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Operasi push & pop Stack",
+              "Deque (Double-Ended Queue)",
+              "Representasi Array Heap",
+              "Hash Table Lookup O(1)"
             ],
-            "a": 0,
-            "explain": "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif."
+            "a": 2,
+            "explain": "Representasi Array Heap digunakan untuk anak kiri di 2i+1, anak kanan di 2i+2, dan induk di Math.floor((i-1)/2) tanpa pointer."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dijkstra Algorithm] #3:",
+            "q": "Pada Struktur Data (Heap & Priority Queue), konsep atau sintaks yang berfungsi untuk menjaga properti heap lewat operasi bubble-up (siftUp) dan bubble-down (siftDown) adalah",
             "options": [
-              "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Anagram Frequency Map",
+              "set.has(val)",
+              "WeakMap",
+              "Insert & Extract-Min O(log n)"
             ],
-            "a": 0,
-            "explain": "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif."
+            "a": 3,
+            "explain": "Insert & Extract-Min O(log n) digunakan untuk menjaga properti heap lewat operasi bubble-up (siftUp) dan bubble-down (siftDown)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dijkstra Algorithm] #4:",
+            "q": "Pada Struktur Data (Heap & Priority Queue), konsep atau sintaks yang berfungsi untuk menemukan K item terbesar/tersering dalam O(n log k) menggunakan Min-Heap berukuran K adalah",
             "options": [
-              "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Top-K Elements",
+              "Urutan Insersi Map",
+              "In-Place Mutation",
+              "Hapus Node O(1)"
             ],
             "a": 0,
-            "explain": "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif."
+            "explain": "Top-K Elements digunakan untuk menemukan K item terbesar/tersering dalam O(n log k) menggunakan Min-Heap berukuran K."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dijkstra Algorithm] #5:",
+            "q": "Pada Struktur Data (Heap & Priority Queue), konsep atau sintaks yang berfungsi untuk antrean yang selalu memproses tugas berprioritas tertinggi lebih dulu, dipakai di Dijkstra adalah",
             "options": [
-              "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Pointer prev & next",
+              "Priority Queue",
+              "Skewed Tree O(n)",
+              "Rekursi vs Iteratif Stack"
             ],
-            "a": 0,
-            "explain": "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif."
+            "a": 1,
+            "explain": "Priority Queue digunakan untuk antrean yang selalu memproses tugas berprioritas tertinggi lebih dulu, dipakai di Dijkstra."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dijkstra Algorithm] #6:",
+            "q": "Apa fungsi utama dari `Min-Heap & Max-Heap` dalam topik Heap & Priority Queue (Struktur Data)?",
             "options": [
-              "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "matriks V×V dengan cek sisi O(1) namun boros memori O(V²) pada graf besar",
+              "pohon biner lengkap di mana nilai akar selalu merupakan elemen terkecil atau terbesar",
+              "menghitung jumlah pulau atau klaster simpul yang saling terhubung pada graf",
+              "solusi optimal masalah besar dapat dibangun dari solusi optimal sub-masalahnya"
             ],
-            "a": 0,
-            "explain": "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif."
+            "a": 1,
+            "explain": "Min-Heap & Max-Heap berperan untuk pohon biner lengkap di mana nilai akar selalu merupakan elemen terkecil atau terbesar."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dijkstra Algorithm] #7:",
+            "q": "Apa fungsi utama dari `Representasi Array Heap` dalam topik Heap & Priority Queue (Struktur Data)?",
             "options": [
-              "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "mengurutkan simpul DAG agar setiap dependensi diproses sebelum modul yang membutuhkannya",
+              "ciri masalah di mana sub-masalah identik dihitung berulang kali pada rekursi naif",
+              "anak kiri di 2i+1, anak kanan di 2i+2, dan induk di Math.floor((i-1)/2) tanpa pointer",
+              "menyimpan hanya 1–2 variabel terakhir bila dp[i] hanya bergantung pada dp[i-1] dan dp[i-2]"
             ],
-            "a": 0,
-            "explain": "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif."
+            "a": 2,
+            "explain": "Representasi Array Heap berperan untuk anak kiri di 2i+1, anak kanan di 2i+2, dan induk di Math.floor((i-1)/2) tanpa pointer."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dijkstra Algorithm] #8:",
+            "q": "Apa fungsi utama dari `Insert & Extract-Min O(log n)` dalam topik Heap & Priority Queue (Struktur Data)?",
             "options": [
-              "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "rumus matematis yang menghubungkan dp[i] dengan nilai-nilai state sebelumnya",
+              "waktu cari/tambah hanya bergantung pada panjang kata L, bukan jumlah total kata N",
+              "menambah dan menghapus elemen di akhir array dalam waktu konstan O(1)",
+              "menjaga properti heap lewat operasi bubble-up (siftUp) dan bubble-down (siftDown)"
             ],
-            "a": 0,
-            "explain": "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif."
+            "a": 3,
+            "explain": "Insert & Extract-Min O(log n) berperan untuk menjaga properti heap lewat operasi bubble-up (siftUp) dan bubble-down (siftDown)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dijkstra Algorithm] #9:",
+            "q": "Apa fungsi utama dari `Top-K Elements` dalam topik Heap & Priority Queue (Struktur Data)?",
             "options": [
-              "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "menemukan K item terbesar/tersering dalam O(n log k) menggunakan Min-Heap berukuran K",
+              "menukar tambahan memori hash map O(n) demi memangkas waktu eksekusi dari O(n²) menjadi O(n)",
+              "menyisipkan data ke puncak tumpukan dan mengambil data dari puncak dalam O(1)",
+              "struktur antrean yang mengizinkan penambahan dan penghapusan dari kedua ujung"
             ],
             "a": 0,
-            "explain": "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif."
+            "explain": "Top-K Elements berperan untuk menemukan K item terbesar/tersering dalam O(n log k) menggunakan Min-Heap berukuran K."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dijkstra Algorithm] #10:",
+            "q": "Apa fungsi utama dari `Priority Queue` dalam topik Heap & Priority Queue (Struktur Data)?",
             "options": [
-              "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "antrean berbasis array melingkar agar operasi dequeue tetap O(1) tanpa menggeser elemen",
+              "antrean yang selalu memproses tugas berprioritas tertinggi lebih dulu, dipakai di Dijkstra",
+              "menghitung kemunculan tiap karakter guna memastikan dua kata tersusun dari huruf identik",
+              "memeriksa keberadaan anggota di dalam Set dalam waktu rata-rata O(1)"
             ],
-            "a": 0,
-            "explain": "Mencari jalur terpendek dari satu simpul asal ke semua simpul berbobot non-negatif."
+            "a": 1,
+            "explain": "Priority Queue berperan untuk antrean yang selalu memproses tugas berprioritas tertinggi lebih dulu, dipakai di Dijkstra."
           }
         ]
       },
@@ -6875,123 +6776,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Algoritma Advance [Trie (Prefix Tree)] #1:",
+            "q": "Pada Struktur Data (Graph Adjacency), konsep atau sintaks yang berfungsi untuk komponen pembentuk graf untuk memodelkan jejaring sosial, peta jalan, dan dependensi adalah",
             "options": [
-              "Pohon pencarian string efisien untuk auto-complete dan spell-checker",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Vertex (Simpul) & Edge (Sisi)",
+              "Frequency Counter Pattern",
+              "map.set() & map.get()",
+              "Shallow vs Deep Copy"
             ],
             "a": 0,
-            "explain": "Pohon pencarian string efisien untuk auto-complete dan spell-checker."
+            "explain": "Vertex (Simpul) & Edge (Sisi) digunakan untuk komponen pembentuk graf untuk memodelkan jejaring sosial, peta jalan, dan dependensi."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Trie (Prefix Tree)] #2:",
+            "q": "Pada Struktur Data (Graph Adjacency), konsep atau sintaks yang berfungsi untuk representasi graf hemat memori O(V+E) yang paling ideal untuk graf jarang (sparse graph) adalah",
             "options": [
-              "Pohon pencarian string efisien untuk auto-complete dan spell-checker",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Lookup O(1) vs Linear O(n)",
+              "Adjacency List",
+              "Reverse Linked List",
+              "Pencarian BST Seimbang O(log n)"
             ],
-            "a": 0,
-            "explain": "Pohon pencarian string efisien untuk auto-complete dan spell-checker."
+            "a": 1,
+            "explain": "Adjacency List digunakan untuk representasi graf hemat memori O(V+E) yang paling ideal untuk graf jarang (sparse graph)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Trie (Prefix Tree)] #3:",
+            "q": "Pada Struktur Data (Graph Adjacency), konsep atau sintaks yang berfungsi untuk matriks V×V dengan cek sisi O(1) namun boros memori O(V²) pada graf besar adalah",
             "options": [
-              "Pohon pencarian string efisien untuk auto-complete dan spell-checker",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Invarian BST",
+              "Post-Order (Kiri-Kanan-Akar)",
+              "Adjacency Matrix",
+              "Binary Search on Answer"
             ],
-            "a": 0,
-            "explain": "Pohon pencarian string efisien untuk auto-complete dan spell-checker."
+            "a": 2,
+            "explain": "Adjacency Matrix digunakan untuk matriks V×V dengan cek sisi O(1) namun boros memori O(V²) pada graf besar."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Trie (Prefix Tree)] #4:",
+            "q": "Pada Struktur Data (Graph Adjacency), konsep atau sintaks yang berfungsi untuk membedakan hubungan satu arah (mis. follow/dependensi) dari hubungan dua arah simetris adalah",
             "options": [
-              "Pohon pencarian string efisien untuk auto-complete dan spell-checker",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Lower Bound / First Occurrence",
+              "Opposite Direction Pointers",
+              "Longest Substring Without Repeating",
+              "Directed vs Undirected Graph"
             ],
-            "a": 0,
-            "explain": "Pohon pencarian string efisien untuk auto-complete dan spell-checker."
+            "a": 3,
+            "explain": "Directed vs Undirected Graph digunakan untuk membedakan hubungan satu arah (mis. follow/dependensi) dari hubungan dua arah simetris."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Trie (Prefix Tree)] #5:",
+            "q": "Pada Struktur Data (Graph Adjacency), konsep atau sintaks yang berfungsi untuk graf di mana tiap sisi memiliki bobot jarak, biaya, atau latensi adalah",
             "options": [
-              "Pohon pencarian string efisien untuk auto-complete dan spell-checker",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Weighted Graph",
+              "Dynamic-Size Window",
+              "Top-K Elements",
+              "BFS (Breadth-First Search)"
             ],
             "a": 0,
-            "explain": "Pohon pencarian string efisien untuk auto-complete dan spell-checker."
+            "explain": "Weighted Graph digunakan untuk graf di mana tiap sisi memiliki bobot jarak, biaya, atau latensi."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Trie (Prefix Tree)] #6:",
+            "q": "Apa fungsi utama dari `Vertex (Simpul) & Edge (Sisi)` dalam topik Graph Adjacency (Struktur Data)?",
             "options": [
-              "Pohon pencarian string efisien untuk auto-complete dan spell-checker",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "komponen pembentuk graf untuk memodelkan jejaring sosial, peta jalan, dan dependensi",
+              "penerapan utama Trie untuk menemukan seluruh kata berawalan prefiks tertentu",
+              "loop bersarang dua tingkat yang mulai melambat drastis saat N mencapai puluhan ribu",
+              "elemen terakhir yang masuk (Last In) adalah elemen pertama yang keluar (First Out)"
             ],
             "a": 0,
-            "explain": "Pohon pencarian string efisien untuk auto-complete dan spell-checker."
+            "explain": "Vertex (Simpul) & Edge (Sisi) berperan untuk komponen pembentuk graf untuk memodelkan jejaring sosial, peta jalan, dan dependensi."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Trie (Prefix Tree)] #7:",
+            "q": "Apa fungsi utama dari `Adjacency List` dalam topik Graph Adjacency (Struktur Data)?",
             "options": [
-              "Pohon pencarian string efisien untuk auto-complete dan spell-checker",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "membuat salinan dangkal (shallow copy) array secara deklaratif dan ringkas",
+              "representasi graf hemat memori O(V+E) yang paling ideal untuk graf jarang (sparse graph)",
+              "menambah elemen di belakang antrean dan mengeluarkan elemen dari depan antrean",
+              "memeriksa kesamaan string dari depan dan belakang secara efisien memakai dua pointer O(n)"
             ],
-            "a": 0,
-            "explain": "Pohon pencarian string efisien untuk auto-complete dan spell-checker."
+            "a": 1,
+            "explain": "Adjacency List berperan untuk representasi graf hemat memori O(V+E) yang paling ideal untuk graf jarang (sparse graph)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Trie (Prefix Tree)] #8:",
+            "q": "Apa fungsi utama dari `Adjacency Matrix` dalam topik Graph Adjacency (Struktur Data)?",
             "options": [
-              "Pohon pencarian string efisien untuk auto-complete dan spell-checker",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "mengambil kode numerik UTF-16 karakter untuk perhitungan frekuensi huruf atau sandi",
+              "mengganti loop bersarang O(n²) menjadi O(n) dengan menyimpan hitungan di objek hash",
+              "matriks V×V dengan cek sisi O(1) namun boros memori O(V²) pada graf besar",
+              "menyimpan dan mengambil nilai berpasangan secara aman tanpa bentrok properti prototype"
             ],
-            "a": 0,
-            "explain": "Pohon pencarian string efisien untuk auto-complete dan spell-checker."
+            "a": 2,
+            "explain": "Adjacency Matrix berperan untuk matriks V×V dengan cek sisi O(1) namun boros memori O(V²) pada graf besar."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Trie (Prefix Tree)] #9:",
+            "q": "Apa fungsi utama dari `Directed vs Undirected Graph` dalam topik Graph Adjacency (Struktur Data)?",
             "options": [
-              "Pohon pencarian string efisien untuk auto-complete dan spell-checker",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "koleksi pasangan key-value terurut yang menerima tipe kunci apa pun termasuk objek dan angka",
+              "mengganti Array.includes() di dalam loop dengan Set.has() agar waktu turun dari O(n²) ke O(n)",
+              "membalik arah seluruh pointer next secara in-place memakai tiga pointer prev, curr, next",
+              "membedakan hubungan satu arah (mis. follow/dependensi) dari hubungan dua arah simetris"
             ],
-            "a": 0,
-            "explain": "Pohon pencarian string efisien untuk auto-complete dan spell-checker."
+            "a": 3,
+            "explain": "Directed vs Undirected Graph berperan untuk membedakan hubungan satu arah (mis. follow/dependensi) dari hubungan dua arah simetris."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Trie (Prefix Tree)] #10:",
+            "q": "Apa fungsi utama dari `Weighted Graph` dalam topik Graph Adjacency (Struktur Data)?",
             "options": [
-              "Pohon pencarian string efisien untuk auto-complete dan spell-checker",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "graf di mana tiap sisi memiliki bobot jarak, biaya, atau latensi",
+              "kelemahan Linked List karena tidak mendukung lompat langsung via indeks seperti array[i]",
+              "nilai seluruh subtree kiri lebih kecil dari node induk, dan subtree kanan lebih besar",
+              "mengunjungi anak sebelum induk — cocok untuk menghapus pohon atau evaluasi ekspresi"
             ],
             "a": 0,
-            "explain": "Pohon pencarian string efisien untuk auto-complete dan spell-checker."
+            "explain": "Weighted Graph berperan untuk graf di mana tiap sisi memiliki bobot jarak, biaya, atau latensi."
           }
         ]
       },
@@ -7002,123 +6903,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dynamic Programming: Tabulation] #1:",
+            "q": "Pada Struktur Data (Graph Traversal BFS DFS), konsep atau sintaks yang berfungsi untuk menemukan jalur terpendek pada graf tak berbobot dengan menjelajah lapis demi lapis via Queue adalah",
             "options": [
-              "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "In-Order (Kiri-Akar-Kanan)",
+              "Kompleksitas O(log n)",
+              "Bubble / Insertion Sort O(n²)",
+              "BFS (Breadth-First Search)"
             ],
-            "a": 0,
-            "explain": "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi."
+            "a": 3,
+            "explain": "BFS (Breadth-First Search) digunakan untuk menemukan jalur terpendek pada graf tak berbobot dengan menjelajah lapis demi lapis via Queue."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dynamic Programming: Tabulation] #2:",
+            "q": "Pada Struktur Data (Graph Traversal BFS DFS), konsep atau sintaks yang berfungsi untuk menelusuri cabang sedalam mungkin via Stack/rekursi — cocok untuk deteksi siklus dan komponen adalah",
             "options": [
-              "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "DFS (Depth-First Search)",
+              "Comparator (a, b) => a - b",
+              "Fixed-Size Window",
+              "Insert & Extract-Min O(log n)"
             ],
             "a": 0,
-            "explain": "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi."
+            "explain": "DFS (Depth-First Search) digunakan untuk menelusuri cabang sedalam mungkin via Stack/rekursi — cocok untuk deteksi siklus dan komponen."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dynamic Programming: Tabulation] #3:",
+            "q": "Pada Struktur Data (Graph Traversal BFS DFS), konsep atau sintaks yang berfungsi untuk mencegah loop tak berujung saat menjelajahi graf yang mengandung siklus adalah",
             "options": [
-              "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Representasi Array Heap",
+              "Visited Set Wajib",
+              "Directed vs Undirected Graph",
+              "Algoritma Dijkstra"
             ],
-            "a": 0,
-            "explain": "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi."
+            "a": 1,
+            "explain": "Visited Set Wajib digunakan untuk mencegah loop tak berujung saat menjelajahi graf yang mengandung siklus."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dynamic Programming: Tabulation] #4:",
+            "q": "Pada Struktur Data (Graph Traversal BFS DFS), konsep atau sintaks yang berfungsi untuk mengurutkan simpul DAG agar setiap dependensi diproses sebelum modul yang membutuhkannya adalah",
             "options": [
-              "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Connected Components",
+              "Optimal Substructure",
+              "Topological Sort (Kahn/DFS)",
+              "0/1 Knapsack"
             ],
-            "a": 0,
-            "explain": "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi."
+            "a": 2,
+            "explain": "Topological Sort (Kahn/DFS) digunakan untuk mengurutkan simpul DAG agar setiap dependensi diproses sebelum modul yang membutuhkannya."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dynamic Programming: Tabulation] #5:",
+            "q": "Pada Struktur Data (Graph Traversal BFS DFS), konsep atau sintaks yang berfungsi untuk menghitung jumlah pulau atau klaster simpul yang saling terhubung pada graf adalah",
             "options": [
-              "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Space Optimization O(1)",
+              "Compressed Trie (Radix Tree)",
+              "shift() & unshift()",
+              "Connected Components"
             ],
-            "a": 0,
-            "explain": "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi."
+            "a": 3,
+            "explain": "Connected Components digunakan untuk menghitung jumlah pulau atau klaster simpul yang saling terhubung pada graf."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dynamic Programming: Tabulation] #6:",
+            "q": "Apa fungsi utama dari `BFS (Breadth-First Search)` dalam topik Graph Traversal BFS DFS (Struktur Data)?",
             "options": [
-              "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "menangani kolisi hash dengan menyimpan daftar elemen pada bucket indeks yang sama",
+              "menggabungkan atau mencari irisan dua koleksi data unik secara bersih",
+              "membedakan Stack (tumpukan terakhir masuk) dari Queue (antrean pertama masuk)",
+              "menemukan jalur terpendek pada graf tak berbobot dengan menjelajah lapis demi lapis via Queue"
             ],
-            "a": 0,
-            "explain": "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi."
+            "a": 3,
+            "explain": "BFS (Breadth-First Search) berperan untuk menemukan jalur terpendek pada graf tak berbobot dengan menjelajah lapis demi lapis via Queue."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dynamic Programming: Tabulation] #7:",
+            "q": "Apa fungsi utama dari `DFS (Depth-First Search)` dalam topik Graph Traversal BFS DFS (Struktur Data)?",
             "options": [
-              "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "menelusuri cabang sedalam mungkin via Stack/rekursi — cocok untuk deteksi siklus dan komponen",
+              "memakai Array bila butuh akses indeks/duplikat dan Set bila butuh keanggotaan unik O(1)",
+              "menyisipkan elemen di depan daftar jauh lebih cepat dibanding unshift() pada Array",
+              "node bantu di kedua ujung agar kode insert/delete bebas dari percabangan null rumit"
             ],
             "a": 0,
-            "explain": "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi."
+            "explain": "DFS (Depth-First Search) berperan untuk menelusuri cabang sedalam mungkin via Stack/rekursi — cocok untuk deteksi siklus dan komponen."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dynamic Programming: Tabulation] #8:",
+            "q": "Apa fungsi utama dari `Visited Set Wajib` dalam topik Graph Traversal BFS DFS (Struktur Data)?",
             "options": [
-              "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "biaya tambahan satu pointer ekstra per node dibanding Singly Linked List",
+              "mencegah loop tak berujung saat menjelajahi graf yang mengandung siklus",
+              "menghasilkan seluruh nilai Binary Search Tree dalam urutan menaik (sorted)",
+              "hanya butuh paling banyak ~20 langkah perbandingan untuk mencari di antara 1 juta elemen"
             ],
-            "a": 0,
-            "explain": "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi."
+            "a": 1,
+            "explain": "Visited Set Wajib berperan untuk mencegah loop tak berujung saat menjelajahi graf yang mengandung siklus."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dynamic Programming: Tabulation] #9:",
+            "q": "Apa fungsi utama dari `Topological Sort (Kahn/DFS)` dalam topik Graph Traversal BFS DFS (Struktur Data)?",
             "options": [
-              "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "menghitung indeks tengah secara aman dari overflow batas integer",
+              "fungsi pembanding wajib saat mengurutkan angka di JS agar 10 tidak ditaruh sebelum 2",
+              "mengurutkan simpul DAG agar setiap dependensi diproses sebelum modul yang membutuhkannya",
+              "menggeser jendela berukuran k dengan menambah elemen baru dan mengurangi elemen terlama O(n)"
             ],
-            "a": 0,
-            "explain": "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi."
+            "a": 2,
+            "explain": "Topological Sort (Kahn/DFS) berperan untuk mengurutkan simpul DAG agar setiap dependensi diproses sebelum modul yang membutuhkannya."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Dynamic Programming: Tabulation] #10:",
+            "q": "Apa fungsi utama dari `Connected Components` dalam topik Graph Traversal BFS DFS (Struktur Data)?",
             "options": [
-              "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "menggeser pointer sisi terpendek secara greedy untuk memaksimalkan luas wadah",
+              "anak kiri di 2i+1, anak kanan di 2i+2, dan induk di Math.floor((i-1)/2) tanpa pointer",
+              "membedakan hubungan satu arah (mis. follow/dependensi) dari hubungan dua arah simetris",
+              "menghitung jumlah pulau atau klaster simpul yang saling terhubung pada graf"
             ],
-            "a": 0,
-            "explain": "Pendekatan bottom-up mengisi tabel iteratif tanpa overhead rekursi."
+            "a": 3,
+            "explain": "Connected Components berperan untuk menghitung jumlah pulau atau klaster simpul yang saling terhubung pada graf."
           }
         ]
       },
@@ -7129,123 +7030,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Algoritma Advance [Disjoint Set Union (DSU)] #1:",
+            "q": "Pada Struktur Data (Dijkstra Shortest Path), konsep atau sintaks yang berfungsi untuk mencari jalur terpendek dari satu sumber ke semua simpul pada graf berbobot non-negatif adalah",
             "options": [
-              "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Adjacency List",
+              "Topological Sort (Kahn/DFS)",
+              "Algoritma Dijkstra",
+              "Overlapping Subproblems"
             ],
-            "a": 0,
-            "explain": "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus."
+            "a": 2,
+            "explain": "Algoritma Dijkstra digunakan untuk mencari jalur terpendek dari satu sumber ke semua simpul pada graf berbobot non-negatif."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Disjoint Set Union (DSU)] #2:",
+            "q": "Pada Struktur Data (Dijkstra Shortest Path), konsep atau sintaks yang berfungsi untuk memperbarui jarak terpendek tetangga bila jalur melalui simpul saat ini lebih murah adalah",
             "options": [
-              "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "A* Search Heuristic",
+              "Recurrence Relation (Transition)",
+              "Kompleksitas O(L)",
+              "Edge Relaxation"
             ],
-            "a": 0,
-            "explain": "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus."
+            "a": 3,
+            "explain": "Edge Relaxation digunakan untuk memperbarui jarak terpendek tetangga bila jalur melalui simpul saat ini lebih murah."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Disjoint Set Union (DSU)] #3:",
+            "q": "Pada Struktur Data (Dijkstra Shortest Path), konsep atau sintaks yang berfungsi untuk efisiensi Dijkstra saat dipadukan dengan Min-Heap / Priority Queue adalah",
             "options": [
-              "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Kompleksitas O((V+E) log V)",
+              "Flag isEndOfWord",
+              "Time vs Space Trade-off",
+              "Operasi push & pop Stack"
             ],
             "a": 0,
-            "explain": "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus."
+            "explain": "Kompleksitas O((V+E) log V) digunakan untuk efisiensi Dijkstra saat dipadukan dengan Min-Heap / Priority Queue."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Disjoint Set Union (DSU)] #4:",
+            "q": "Pada Struktur Data (Dijkstra Shortest Path), konsep atau sintaks yang berfungsi untuk alasan Dijkstra gagal pada bobot negatif sehingga perlu Bellman-Ford untuk kasus tersebut adalah",
             "options": [
-              "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Prinsip LIFO",
+              "Batasan Bobot Negatif",
+              "Circular Queue",
+              "Anagram Frequency Map"
             ],
-            "a": 0,
-            "explain": "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus."
+            "a": 1,
+            "explain": "Batasan Bobot Negatif digunakan untuk alasan Dijkstra gagal pada bobot negatif sehingga perlu Bellman-Ford untuk kasus tersebut."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Disjoint Set Union (DSU)] #5:",
+            "q": "Pada Struktur Data (Dijkstra Shortest Path), konsep atau sintaks yang berfungsi untuk pengembangan Dijkstra dengan fungsi heuristik jarak agar pencarian rute peta jauh lebih cepat adalah",
             "options": [
-              "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Palindrome Check",
+              "new Set(arr)",
+              "A* Search Heuristic",
+              "Urutan Insersi Map"
             ],
-            "a": 0,
-            "explain": "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus."
+            "a": 2,
+            "explain": "A* Search Heuristic digunakan untuk pengembangan Dijkstra dengan fungsi heuristik jarak agar pencarian rute peta jauh lebih cepat."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Disjoint Set Union (DSU)] #6:",
+            "q": "Apa fungsi utama dari `Algoritma Dijkstra` dalam topik Dijkstra Shortest Path (Struktur Data)?",
             "options": [
-              "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "menjaga tinggi pohon tetap logaritmik melalui rotasi otomatis saat insert/delete",
+              "prasyarat mutlak agar pencarian biner dapat membuang setengah rentang pencarian",
+              "mencari jalur terpendek dari satu sumber ke semua simpul pada graf berbobot non-negatif",
+              "algoritma hibrida stabil yang digunakan mesin JS modern untuk mengurutkan array"
             ],
-            "a": 0,
-            "explain": "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus."
+            "a": 2,
+            "explain": "Algoritma Dijkstra berperan untuk mencari jalur terpendek dari satu sumber ke semua simpul pada graf berbobot non-negatif."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Disjoint Set Union (DSU)] #7:",
+            "q": "Apa fungsi utama dari `Edge Relaxation` dalam topik Dijkstra Shortest Path (Struktur Data)?",
             "options": [
-              "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "algoritma in-place sangat cepat secara rata-rata O(n log n) memakai partisi pivot",
+              "menemukan pasangan angka berjumlah target dalam O(n) waktu dan O(1) memori",
+              "pohon biner lengkap di mana nilai akar selalu merupakan elemen terkecil atau terbesar",
+              "memperbarui jarak terpendek tetangga bila jalur melalui simpul saat ini lebih murah"
             ],
-            "a": 0,
-            "explain": "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus."
+            "a": 3,
+            "explain": "Edge Relaxation berperan untuk memperbarui jarak terpendek tetangga bila jalur melalui simpul saat ini lebih murah."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Disjoint Set Union (DSU)] #8:",
+            "q": "Apa fungsi utama dari `Kompleksitas O((V+E) log V)` dalam topik Dijkstra Shortest Path (Struktur Data)?",
             "options": [
-              "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "efisiensi Dijkstra saat dipadukan dengan Min-Heap / Priority Queue",
+              "mencari rentang terpendek yang memuat seluruh karakter target memakai hitungan frekuensi",
+              "representasi graf hemat memori O(V+E) yang paling ideal untuk graf jarang (sparse graph)",
+              "mengurutkan simpul DAG agar setiap dependensi diproses sebelum modul yang membutuhkannya"
             ],
             "a": 0,
-            "explain": "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus."
+            "explain": "Kompleksitas O((V+E) log V) berperan untuk efisiensi Dijkstra saat dipadukan dengan Min-Heap / Priority Queue."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Disjoint Set Union (DSU)] #9:",
+            "q": "Apa fungsi utama dari `Batasan Bobot Negatif` dalam topik Dijkstra Shortest Path (Struktur Data)?",
             "options": [
-              "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "mencegah loop tak berujung saat menjelajahi graf yang mengandung siklus",
+              "alasan Dijkstra gagal pada bobot negatif sehingga perlu Bellman-Ford untuk kasus tersebut",
+              "pengembangan Dijkstra dengan fungsi heuristik jarak agar pencarian rute peta jauh lebih cepat",
+              "rumus matematis yang menghubungkan dp[i] dengan nilai-nilai state sebelumnya"
             ],
-            "a": 0,
-            "explain": "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus."
+            "a": 1,
+            "explain": "Batasan Bobot Negatif berperan untuk alasan Dijkstra gagal pada bobot negatif sehingga perlu Bellman-Ford untuk kasus tersebut."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Disjoint Set Union (DSU)] #10:",
+            "q": "Apa fungsi utama dari `A* Search Heuristic` dalam topik Dijkstra Shortest Path (Struktur Data)?",
             "options": [
-              "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "mengisi tabel array DP secara iteratif dari kasus dasar menuju target tanpa risiko stack overflow",
+              "penanda pada simpul Trie bahwa jalur dari akar hingga simpul tersebut membentuk kata utuh",
+              "pengembangan Dijkstra dengan fungsi heuristik jarak agar pencarian rute peta jauh lebih cepat",
+              "menukar tambahan memori hash map O(n) demi memangkas waktu eksekusi dari O(n²) menjadi O(n)"
             ],
-            "a": 0,
-            "explain": "Struktur data melacak partisi himpunan saling lepas untuk deteksi siklus."
+            "a": 2,
+            "explain": "A* Search Heuristic berperan untuk pengembangan Dijkstra dengan fungsi heuristik jarak agar pencarian rute peta jauh lebih cepat."
           }
         ]
       },
@@ -7256,123 +7157,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Algoritma Advance [Topological Sort] #1:",
+            "q": "Pada Struktur Data (Dynamic Programming Memoization), konsep atau sintaks yang berfungsi untuk ciri masalah di mana sub-masalah identik dihitung berulang kali pada rekursi naif adalah",
             "options": [
-              "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "O(n) vs O(n log n)",
+              "Overlapping Subproblems",
+              "Spread [...arr]",
+              "Enqueue & Dequeue"
             ],
-            "a": 0,
-            "explain": "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task."
+            "a": 1,
+            "explain": "Overlapping Subproblems digunakan untuk ciri masalah di mana sub-masalah identik dihitung berulang kali pada rekursi naif."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Topological Sort] #2:",
+            "q": "Pada Struktur Data (Dynamic Programming Memoization), konsep atau sintaks yang berfungsi untuk solusi optimal masalah besar dapat dibangun dari solusi optimal sub-masalahnya adalah",
             "options": [
-              "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Prinsip FIFO",
+              "charCodeAt()",
+              "Optimal Substructure",
+              "Frequency Counter Pattern"
             ],
-            "a": 0,
-            "explain": "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task."
+            "a": 2,
+            "explain": "Optimal Substructure digunakan untuk solusi optimal masalah besar dapat dibangun dari solusi optimal sub-masalahnya."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Topological Sort] #3:",
+            "q": "Pada Struktur Data (Dynamic Programming Memoization), konsep atau sintaks yang berfungsi untuk menyimpan hasil pemanggilan rekursif ke Map/cache agar tiap state hanya dihitung sekali adalah",
             "options": [
-              "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Object.entries()",
+              "new Map()",
+              "Lookup O(1) vs Linear O(n)",
+              "Top-Down Memoization"
             ],
-            "a": 0,
-            "explain": "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task."
+            "a": 3,
+            "explain": "Top-Down Memoization digunakan untuk menyimpan hasil pemanggilan rekursif ke Map/cache agar tiap state hanya dihitung sekali."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Topological Sort] #4:",
+            "q": "Pada Struktur Data (Dynamic Programming Memoization), konsep atau sintaks yang berfungsi untuk penurunan drastis waktu eksekusi berkat caching hasil sub-masalah sebelumnya adalah",
             "options": [
-              "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Fibonacci O(2ⁿ) → O(n)",
+              "LIFO vs FIFO",
+              "Sequential Access O(n)",
+              "Invarian BST"
             ],
             "a": 0,
-            "explain": "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task."
+            "explain": "Fibonacci O(2ⁿ) → O(n) digunakan untuk penurunan drastis waktu eksekusi berkat caching hasil sub-masalah sebelumnya."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Topological Sort] #5:",
+            "q": "Pada Struktur Data (Dynamic Programming Memoization), konsep atau sintaks yang berfungsi untuk menentukan parameter minimal yang secara unik membedakan setiap sub-masalah di cache adalah",
             "options": [
-              "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Sentinel Dummy Head/Tail",
+              "State Key Definition",
+              "Pre-Order (Akar-Kiri-Kanan)",
+              "Lower Bound / First Occurrence"
             ],
-            "a": 0,
-            "explain": "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task."
+            "a": 1,
+            "explain": "State Key Definition digunakan untuk menentukan parameter minimal yang secara unik membedakan setiap sub-masalah di cache."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Topological Sort] #6:",
+            "q": "Apa fungsi utama dari `Overlapping Subproblems` dalam topik Dynamic Programming Memoization (Struktur Data)?",
             "options": [
-              "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "antrean yang selalu memproses tugas berprioritas tertinggi lebih dulu, dipakai di Dijkstra",
+              "ciri masalah di mana sub-masalah identik dihitung berulang kali pada rekursi naif",
+              "menelusuri cabang sedalam mungkin via Stack/rekursi — cocok untuk deteksi siklus dan komponen",
+              "alasan Dijkstra gagal pada bobot negatif sehingga perlu Bellman-Ford untuk kasus tersebut"
             ],
-            "a": 0,
-            "explain": "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task."
+            "a": 1,
+            "explain": "Overlapping Subproblems berperan untuk ciri masalah di mana sub-masalah identik dihitung berulang kali pada rekursi naif."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Topological Sort] #7:",
+            "q": "Apa fungsi utama dari `Optimal Substructure` dalam topik Dynamic Programming Memoization (Struktur Data)?",
             "options": [
-              "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "efisiensi Dijkstra saat dipadukan dengan Min-Heap / Priority Queue",
+              "menentukan parameter minimal yang secara unik membedakan setiap sub-masalah di cache",
+              "solusi optimal masalah besar dapat dibangun dari solusi optimal sub-masalahnya",
+              "penerapan utama Trie untuk menemukan seluruh kata berawalan prefiks tertentu"
             ],
-            "a": 0,
-            "explain": "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task."
+            "a": 2,
+            "explain": "Optimal Substructure berperan untuk solusi optimal masalah besar dapat dibangun dari solusi optimal sub-masalahnya."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Topological Sort] #8:",
+            "q": "Apa fungsi utama dari `Top-Down Memoization` dalam topik Dynamic Programming Memoization (Struktur Data)?",
             "options": [
-              "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "pohon karakter di mana simpul berbagi prefiks awal kata untuk pencarian cepat O(L)",
+              "penelusuran sekali jalan (linear) vs pengurutan optimal (Merge/Quick Sort)",
+              "membuat salinan dangkal (shallow copy) array secara deklaratif dan ringkas",
+              "menyimpan hasil pemanggilan rekursif ke Map/cache agar tiap state hanya dihitung sekali"
             ],
-            "a": 0,
-            "explain": "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task."
+            "a": 3,
+            "explain": "Top-Down Memoization berperan untuk menyimpan hasil pemanggilan rekursif ke Map/cache agar tiap state hanya dihitung sekali."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Topological Sort] #9:",
+            "q": "Apa fungsi utama dari `Fibonacci O(2ⁿ) → O(n)` dalam topik Dynamic Programming Memoization (Struktur Data)?",
             "options": [
-              "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "penurunan drastis waktu eksekusi berkat caching hasil sub-masalah sebelumnya",
+              "mengonversi objek iterable (seperti Set atau NodeList) menjadi array sejati",
+              "elemen pertama yang masuk (First In) diproses pertama kali (First Out)",
+              "mengambil kode numerik UTF-16 karakter untuk perhitungan frekuensi huruf atau sandi"
             ],
             "a": 0,
-            "explain": "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task."
+            "explain": "Fibonacci O(2ⁿ) → O(n) berperan untuk penurunan drastis waktu eksekusi berkat caching hasil sub-masalah sebelumnya."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Topological Sort] #10:",
+            "q": "Apa fungsi utama dari `State Key Definition` dalam topik Dynamic Programming Memoization (Struktur Data)?",
             "options": [
-              "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "memecah string menjadi array substring lalu menggabungkannya kembali",
+              "menentukan parameter minimal yang secara unik membedakan setiap sub-masalah di cache",
+              "mengubah pasangan kunci-nilai objek menjadi array tuple [key, value]",
+              "koleksi pasangan key-value terurut yang menerima tipe kunci apa pun termasuk objek dan angka"
             ],
-            "a": 0,
-            "explain": "Pengurutan linier simpul DAG (Directed Acyclic Graph) untuk ketergantungan task."
+            "a": 1,
+            "explain": "State Key Definition berperan untuk menentukan parameter minimal yang secara unik membedakan setiap sub-masalah di cache."
           }
         ]
       },
@@ -7383,123 +7284,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Algoritma Advance [Minimum Spanning Tree (Kruskal/Prim)] #1:",
+            "q": "Pada Struktur Data (Dynamic Programming Tabulation), konsep atau sintaks yang berfungsi untuk mengisi tabel array DP secara iteratif dari kasus dasar menuju target tanpa risiko stack overflow adalah",
             "options": [
-              "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Bottom-Up Tabulation",
+              "set.size",
+              "Pemilihan Array vs Set",
+              "Insert di Head O(1)"
             ],
             "a": 0,
-            "explain": "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin."
+            "explain": "Bottom-Up Tabulation digunakan untuk mengisi tabel array DP secara iteratif dari kasus dasar menuju target tanpa risiko stack overflow."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Minimum Spanning Tree (Kruskal/Prim)] #2:",
+            "q": "Pada Struktur Data (Dynamic Programming Tabulation), konsep atau sintaks yang berfungsi untuk rumus matematis yang menghubungkan dp[i] dengan nilai-nilai state sebelumnya adalah",
             "options": [
-              "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Head & Tail Pointer",
+              "Recurrence Relation (Transition)",
+              "Overhead Memori prev",
+              "In-Order (Kiri-Akar-Kanan)"
             ],
-            "a": 0,
-            "explain": "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin."
+            "a": 1,
+            "explain": "Recurrence Relation (Transition) digunakan untuk rumus matematis yang menghubungkan dp[i] dengan nilai-nilai state sebelumnya."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Minimum Spanning Tree (Kruskal/Prim)] #3:",
+            "q": "Pada Struktur Data (Dynamic Programming Tabulation), konsep atau sintaks yang berfungsi untuk menyimpan hanya 1–2 variabel terakhir bila dp[i] hanya bergantung pada dp[i-1] dan dp[i-2] adalah",
             "options": [
-              "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Root, Leaf & Height",
+              "mid = low + Math.floor((high - low) / 2)",
+              "Space Optimization O(1)",
+              "Comparator (a, b) => a - b"
             ],
-            "a": 0,
-            "explain": "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin."
+            "a": 2,
+            "explain": "Space Optimization O(1) digunakan untuk menyimpan hanya 1–2 variabel terakhir bila dp[i] hanya bergantung pada dp[i-1] dan dp[i-2]."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Minimum Spanning Tree (Kruskal/Prim)] #4:",
+            "q": "Pada Struktur Data (Dynamic Programming Tabulation), konsep atau sintaks yang berfungsi untuk masalah klasik memilih item bernilai maksimum di bawah batas kapasitas bobot adalah",
             "options": [
-              "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Timsort (Array.prototype.sort)",
+              "Container With Most Water",
+              "Representasi Array Heap",
+              "0/1 Knapsack"
             ],
-            "a": 0,
-            "explain": "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin."
+            "a": 3,
+            "explain": "0/1 Knapsack digunakan untuk masalah klasik memilih item bernilai maksimum di bawah batas kapasitas bobot."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Minimum Spanning Tree (Kruskal/Prim)] #5:",
+            "q": "Pada Struktur Data (Dynamic Programming Tabulation), konsep atau sintaks yang berfungsi untuk menghitung jumlah koin tersedikit untuk mencapai nilai target memakai tabel 1D DP adalah",
             "options": [
-              "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Coin Change Minimum",
+              "Min-Heap & Max-Heap",
+              "Adjacency Matrix",
+              "Connected Components"
             ],
             "a": 0,
-            "explain": "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin."
+            "explain": "Coin Change Minimum digunakan untuk menghitung jumlah koin tersedikit untuk mencapai nilai target memakai tabel 1D DP."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Minimum Spanning Tree (Kruskal/Prim)] #6:",
+            "q": "Apa fungsi utama dari `Bottom-Up Tabulation` dalam topik Dynamic Programming Tabulation (Struktur Data)?",
             "options": [
-              "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "mengisi tabel array DP secara iteratif dari kasus dasar menuju target tanpa risiko stack overflow",
+              "waktu eksekusi tetap sama tidak peduli seberapa besar ukuran input N (mis. akses indeks array)",
+              "slice() menyalin sebagian array tanpa mutasi, sedangkan splice() mengubah array asli",
+              "masalah klasik yang diselesaikan optimal dalam O(n) menggunakan struktur Stack"
             ],
             "a": 0,
-            "explain": "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin."
+            "explain": "Bottom-Up Tabulation berperan untuk mengisi tabel array DP secara iteratif dari kasus dasar menuju target tanpa risiko stack overflow."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Minimum Spanning Tree (Kruskal/Prim)] #7:",
+            "q": "Apa fungsi utama dari `Recurrence Relation (Transition)` dalam topik Dynamic Programming Tabulation (Struktur Data)?",
             "options": [
-              "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "penerapan nyata Stack untuk melacak pemanggilan fungsi dan riwayat batal editor",
+              "rumus matematis yang menghubungkan dp[i] dengan nilai-nilai state sebelumnya",
+              "sifat string di JavaScript di mana setiap modifikasi menghasilkan string baru di memori",
+              "menangani kolisi hash dengan menyimpan daftar elemen pada bucket indeks yang sama"
             ],
-            "a": 0,
-            "explain": "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin."
+            "a": 1,
+            "explain": "Recurrence Relation (Transition) berperan untuk rumus matematis yang menghubungkan dp[i] dengan nilai-nilai state sebelumnya."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Minimum Spanning Tree (Kruskal/Prim)] #8:",
+            "q": "Apa fungsi utama dari `Space Optimization O(1)` dalam topik Dynamic Programming Tabulation (Struktur Data)?",
             "options": [
-              "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "kondisi ketika dua kunci berbeda menghasilkan indeks hash yang sama di tabel",
+              "properti jumlah elemen unik di dalam Set (berbeda dengan .length pada Array)",
+              "menyimpan hanya 1–2 variabel terakhir bila dp[i] hanya bergantung pada dp[i-1] dan dp[i-2]",
+              "memakai Array bila butuh akses indeks/duplikat dan Set bila butuh keanggotaan unik O(1)"
             ],
-            "a": 0,
-            "explain": "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin."
+            "a": 2,
+            "explain": "Space Optimization O(1) berperan untuk menyimpan hanya 1–2 variabel terakhir bila dp[i] hanya bergantung pada dp[i-1] dan dp[i-2]."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Minimum Spanning Tree (Kruskal/Prim)] #9:",
+            "q": "Apa fungsi utama dari `0/1 Knapsack` dalam topik Dynamic Programming Tabulation (Struktur Data)?",
             "options": [
-              "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "memilih Map saat kunci dinamis/sering ditambah-hapus, dan Object untuk struktur JSON statis",
+              "penunjuk node pertama dan terakhir agar operasi tambah di awal/akhir tetap O(1)",
+              "biaya tambahan satu pointer ekstra per node dibanding Singly Linked List",
+              "masalah klasik memilih item bernilai maksimum di bawah batas kapasitas bobot"
             ],
-            "a": 0,
-            "explain": "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin."
+            "a": 3,
+            "explain": "0/1 Knapsack berperan untuk masalah klasik memilih item bernilai maksimum di bawah batas kapasitas bobot."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Minimum Spanning Tree (Kruskal/Prim)] #10:",
+            "q": "Apa fungsi utama dari `Coin Change Minimum` dalam topik Dynamic Programming Tabulation (Struktur Data)?",
             "options": [
-              "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "menghitung jumlah koin tersedikit untuk mencapai nilai target memakai tabel 1D DP",
+              "kombinasi klasik Map untuk akses O(1) dan Doubly Linked List untuk eviksi item terlama O(1)",
+              "istilah akar puncak pohon, simpul daun tanpa anak, dan kedalaman maksimum pohon",
+              "menghitung indeks tengah secara aman dari overflow batas integer"
             ],
             "a": 0,
-            "explain": "Menghubungkan semua simpul graf dengan total bobot sisi seminimal mungkin."
+            "explain": "Coin Change Minimum berperan untuk menghitung jumlah koin tersedikit untuk mencapai nilai target memakai tabel 1D DP."
           }
         ]
       },
@@ -7510,123 +7411,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Algoritma Advance [LRU Cache] #1:",
+            "q": "Pada Struktur Data (Trie Prefix Tree), konsep atau sintaks yang berfungsi untuk pohon karakter di mana simpul berbagi prefiks awal kata untuk pencarian cepat O(L) adalah",
             "options": [
-              "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Rekursi vs Iteratif Stack",
+              "Quick Sort",
+              "Two Sum pada Array Terurut",
+              "Struktur Trie"
             ],
-            "a": 0,
-            "explain": "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List."
+            "a": 3,
+            "explain": "Struktur Trie digunakan untuk pohon karakter di mana simpul berbagi prefiks awal kata untuk pencarian cepat O(L)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [LRU Cache] #2:",
+            "q": "Pada Struktur Data (Trie Prefix Tree), konsep atau sintaks yang berfungsi untuk penerapan utama Trie untuk menemukan seluruh kata berawalan prefiks tertentu adalah",
             "options": [
-              "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Autocomplete & Search Suggest",
+              "Deduplikasi In-Place",
+              "Minimum Window Substring",
+              "Adjacency List"
             ],
             "a": 0,
-            "explain": "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List."
+            "explain": "Autocomplete & Search Suggest digunakan untuk penerapan utama Trie untuk menemukan seluruh kata berawalan prefiks tertentu."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [LRU Cache] #3:",
+            "q": "Pada Struktur Data (Trie Prefix Tree), konsep atau sintaks yang berfungsi untuk penanda pada simpul Trie bahwa jalur dari akar hingga simpul tersebut membentuk kata utuh adalah",
             "options": [
-              "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Vertex (Simpul) & Edge (Sisi)",
+              "Flag isEndOfWord",
+              "Visited Set Wajib",
+              "A* Search Heuristic"
             ],
-            "a": 0,
-            "explain": "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List."
+            "a": 1,
+            "explain": "Flag isEndOfWord digunakan untuk penanda pada simpul Trie bahwa jalur dari akar hingga simpul tersebut membentuk kata utuh."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [LRU Cache] #4:",
+            "q": "Pada Struktur Data (Trie Prefix Tree), konsep atau sintaks yang berfungsi untuk waktu cari/tambah hanya bergantung pada panjang kata L, bukan jumlah total kata N adalah",
             "options": [
-              "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Batasan Bobot Negatif",
+              "Bottom-Up Tabulation",
+              "Kompleksitas O(L)",
+              "Flag isEndOfWord"
             ],
-            "a": 0,
-            "explain": "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List."
+            "a": 2,
+            "explain": "Kompleksitas O(L) digunakan untuk waktu cari/tambah hanya bergantung pada panjang kata L, bukan jumlah total kata N."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [LRU Cache] #5:",
+            "q": "Pada Struktur Data (Trie Prefix Tree), konsep atau sintaks yang berfungsi untuk menggabungkan simpul beranak tunggal untuk menghemat memori — dipakai di router HTTP cepat adalah",
             "options": [
-              "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Autocomplete & Search Suggest",
+              "O(n²) Quadratic",
+              "Prinsip LIFO",
+              "Compressed Trie (Radix Tree)"
             ],
-            "a": 0,
-            "explain": "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List."
+            "a": 3,
+            "explain": "Compressed Trie (Radix Tree) digunakan untuk menggabungkan simpul beranak tunggal untuk menghemat memori — dipakai di router HTTP cepat."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [LRU Cache] #6:",
+            "q": "Apa fungsi utama dari `Struktur Trie` dalam topik Trie Prefix Tree (Struktur Data)?",
             "options": [
-              "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "memeriksa keberadaan anggota di dalam Set dalam waktu rata-rata O(1)",
+              "peta berkunci objek yang tidak menghalangi Garbage Collector membersihkan kunci tak terpakai",
+              "elemen dasar Linked List yang menyimpan data dan pointer menuju node berikutnya",
+              "pohon karakter di mana simpul berbagi prefiks awal kata untuk pencarian cepat O(L)"
             ],
-            "a": 0,
-            "explain": "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List."
+            "a": 3,
+            "explain": "Struktur Trie berperan untuk pohon karakter di mana simpul berbagi prefiks awal kata untuk pencarian cepat O(L)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [LRU Cache] #7:",
+            "q": "Apa fungsi utama dari `Autocomplete & Search Suggest` dalam topik Trie Prefix Tree (Struktur Data)?",
             "options": [
-              "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "penerapan utama Trie untuk menemukan seluruh kata berawalan prefiks tertentu",
+              "menghemat ruang memori O(1) dengan memodifikasi array langsung tanpa membuat array salinan",
+              "menghapus node yang referensinya sudah diketahui tanpa perlu mencari node pendahulunya",
+              "menjaga tinggi pohon tetap logaritmik melalui rotasi otomatis saat insert/delete"
             ],
             "a": 0,
-            "explain": "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List."
+            "explain": "Autocomplete & Search Suggest berperan untuk penerapan utama Trie untuk menemukan seluruh kata berawalan prefiks tertentu."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [LRU Cache] #8:",
+            "q": "Apa fungsi utama dari `Flag isEndOfWord` dalam topik Trie Prefix Tree (Struktur Data)?",
             "options": [
-              "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "kondisi terburuk BST ketika data terurut dimasukkan tanpa penyeimbangan (menjadi seperti Linked List)",
+              "penanda pada simpul Trie bahwa jalur dari akar hingga simpul tersebut membentuk kata utuh",
+              "implementasi DFS memakai call stack rekursi atau stack eksplisit untuk menghindari stack overflow",
+              "algoritma in-place sangat cepat secara rata-rata O(n log n) memakai partisi pivot"
             ],
-            "a": 0,
-            "explain": "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List."
+            "a": 1,
+            "explain": "Flag isEndOfWord berperan untuk penanda pada simpul Trie bahwa jalur dari akar hingga simpul tersebut membentuk kata utuh."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [LRU Cache] #9:",
+            "q": "Apa fungsi utama dari `Kompleksitas O(L)` dalam topik Trie Prefix Tree (Struktur Data)?",
             "options": [
-              "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "algoritma divide-and-conquer stabil yang membagi array lalu menggabungkannya terurut",
+              "menghapus elemen duplikat pada array terurut memakai pointer baca dan pointer tulis",
+              "waktu cari/tambah hanya bergantung pada panjang kata L, bukan jumlah total kata N",
+              "mencari rentang terpendek yang memuat seluruh karakter target memakai hitungan frekuensi"
             ],
-            "a": 0,
-            "explain": "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List."
+            "a": 2,
+            "explain": "Kompleksitas O(L) berperan untuk waktu cari/tambah hanya bergantung pada panjang kata L, bukan jumlah total kata N."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [LRU Cache] #10:",
+            "q": "Apa fungsi utama dari `Compressed Trie (Radix Tree)` dalam topik Trie Prefix Tree (Struktur Data)?",
             "options": [
-              "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "menggunakan ulang total jendela sebelumnya alih-alih menjumlahkan ulang seluruh isi jendela",
+              "komponen pembentuk graf untuk memodelkan jejaring sosial, peta jalan, dan dependensi",
+              "mencegah loop tak berujung saat menjelajahi graf yang mengandung siklus",
+              "menggabungkan simpul beranak tunggal untuk menghemat memori — dipakai di router HTTP cepat"
             ],
-            "a": 0,
-            "explain": "Struktur cache Least Recently Used menggabungkan Hash Map dan Doubly Linked List."
+            "a": 3,
+            "explain": "Compressed Trie (Radix Tree) berperan untuk menggabungkan simpul beranak tunggal untuk menghemat memori — dipakai di router HTTP cepat."
           }
         ]
       },
@@ -7637,123 +7538,123 @@ const CONTENT_JS = [
         "exercises": [
           {
             "type": "mc",
-            "q": "Algoritma Advance [Amortized Time Complexity] #1:",
+            "q": "Pada Struktur Data (Big O Complexity Analysis), konsep atau sintaks yang berfungsi untuk waktu eksekusi tetap sama tidak peduli seberapa besar ukuran input N (mis. akses indeks array) adalah",
             "options": [
-              "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "BFS (Breadth-First Search)",
+              "Kompleksitas O((V+E) log V)",
+              "O(1) Constant Time",
+              "State Key Definition"
             ],
-            "a": 0,
-            "explain": "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array."
+            "a": 2,
+            "explain": "O(1) Constant Time digunakan untuk waktu eksekusi tetap sama tidak peduli seberapa besar ukuran input N (mis. akses indeks array)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Amortized Time Complexity] #2:",
+            "q": "Pada Struktur Data (Big O Complexity Analysis), konsep atau sintaks yang berfungsi untuk input terpotong separuh di tiap langkah (Binary Search, operasi BST seimbang) adalah",
             "options": [
-              "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Fibonacci O(2ⁿ) → O(n)",
+              "Struktur Trie",
+              "O(n) vs O(n log n)",
+              "O(log n) Logarithmic"
             ],
-            "a": 0,
-            "explain": "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array."
+            "a": 3,
+            "explain": "O(log n) Logarithmic digunakan untuk input terpotong separuh di tiap langkah (Binary Search, operasi BST seimbang)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Amortized Time Complexity] #3:",
+            "q": "Pada Struktur Data (Big O Complexity Analysis), konsep atau sintaks yang berfungsi untuk penelusuran sekali jalan (linear) vs pengurutan optimal (Merge/Quick Sort) adalah",
             "options": [
-              "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "O(n) vs O(n log n)",
+              "O(log n) Logarithmic",
+              "Array.from()",
+              "Prinsip FIFO"
             ],
             "a": 0,
-            "explain": "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array."
+            "explain": "O(n) vs O(n log n) digunakan untuk penelusuran sekali jalan (linear) vs pengurutan optimal (Merge/Quick Sort)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Amortized Time Complexity] #4:",
+            "q": "Pada Struktur Data (Big O Complexity Analysis), konsep atau sintaks yang berfungsi untuk loop bersarang dua tingkat yang mulai melambat drastis saat N mencapai puluhan ribu adalah",
             "options": [
-              "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Validasi Kurung Seimbang",
+              "O(n²) Quadratic",
+              "split() & join()",
+              "Object.entries()"
             ],
-            "a": 0,
-            "explain": "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array."
+            "a": 1,
+            "explain": "O(n²) Quadratic digunakan untuk loop bersarang dua tingkat yang mulai melambat drastis saat N mencapai puluhan ribu."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Amortized Time Complexity] #5:",
+            "q": "Pada Struktur Data (Big O Complexity Analysis), konsep atau sintaks yang berfungsi untuk menukar tambahan memori hash map O(n) demi memangkas waktu eksekusi dari O(n²) menjadi O(n) adalah",
             "options": [
-              "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "Separate Chaining",
+              "Operasi Himpunan (Union/Intersection)",
+              "Time vs Space Trade-off",
+              "LIFO vs FIFO"
             ],
-            "a": 0,
-            "explain": "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array."
+            "a": 2,
+            "explain": "Time vs Space Trade-off digunakan untuk menukar tambahan memori hash map O(n) demi memangkas waktu eksekusi dari O(n²) menjadi O(n)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Amortized Time Complexity] #6:",
+            "q": "Apa fungsi utama dari `O(1) Constant Time` dalam topik Big O Complexity Analysis (Struktur Data)?",
             "options": [
-              "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "mengunjungi anak sebelum induk — cocok untuk menghapus pohon atau evaluasi ekspresi",
+              "menerapkan pencarian biner pada rentang nilai hasil yang bersifat monotonik",
+              "waktu eksekusi tetap sama tidak peduli seberapa besar ukuran input N (mis. akses indeks array)",
+              "mendeteksi siklus (cycle) atau mencari titik tengah Linked List dalam ruang O(1)"
             ],
-            "a": 0,
-            "explain": "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array."
+            "a": 2,
+            "explain": "O(1) Constant Time berperan untuk waktu eksekusi tetap sama tidak peduli seberapa besar ukuran input N (mis. akses indeks array)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Amortized Time Complexity] #7:",
+            "q": "Apa fungsi utama dari `O(log n) Logarithmic` dalam topik Big O Complexity Analysis (Struktur Data)?",
             "options": [
-              "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "menempatkan pointer kiri dan kanan di kedua ujung array terurut lalu bergerak mendekat",
+              "masalah klasik yang diselesaikan O(n) memadukan Sliding Window dengan Map/Set",
+              "antrean yang selalu memproses tugas berprioritas tertinggi lebih dulu, dipakai di Dijkstra",
+              "input terpotong separuh di tiap langkah (Binary Search, operasi BST seimbang)"
             ],
-            "a": 0,
-            "explain": "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array."
+            "a": 3,
+            "explain": "O(log n) Logarithmic berperan untuk input terpotong separuh di tiap langkah (Binary Search, operasi BST seimbang)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Amortized Time Complexity] #8:",
+            "q": "Apa fungsi utama dari `O(n) vs O(n log n)` dalam topik Big O Complexity Analysis (Struktur Data)?",
             "options": [
-              "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "penelusuran sekali jalan (linear) vs pengurutan optimal (Merge/Quick Sort)",
+              "menemukan K item terbesar/tersering dalam O(n log k) menggunakan Min-Heap berukuran K",
+              "menemukan jalur terpendek pada graf tak berbobot dengan menjelajah lapis demi lapis via Queue",
+              "efisiensi Dijkstra saat dipadukan dengan Min-Heap / Priority Queue"
             ],
             "a": 0,
-            "explain": "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array."
+            "explain": "O(n) vs O(n log n) berperan untuk penelusuran sekali jalan (linear) vs pengurutan optimal (Merge/Quick Sort)."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Amortized Time Complexity] #9:",
+            "q": "Apa fungsi utama dari `O(n²) Quadratic` dalam topik Big O Complexity Analysis (Struktur Data)?",
             "options": [
-              "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "memperbarui jarak terpendek tetangga bila jalur melalui simpul saat ini lebih murah",
+              "loop bersarang dua tingkat yang mulai melambat drastis saat N mencapai puluhan ribu",
+              "penurunan drastis waktu eksekusi berkat caching hasil sub-masalah sebelumnya",
+              "pohon karakter di mana simpul berbagi prefiks awal kata untuk pencarian cepat O(L)"
             ],
-            "a": 0,
-            "explain": "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array."
+            "a": 1,
+            "explain": "O(n²) Quadratic berperan untuk loop bersarang dua tingkat yang mulai melambat drastis saat N mencapai puluhan ribu."
           },
           {
             "type": "mc",
-            "q": "Algoritma Advance [Amortized Time Complexity] #10:",
+            "q": "Apa fungsi utama dari `Time vs Space Trade-off` dalam topik Big O Complexity Analysis (Struktur Data)?",
             "options": [
-              "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array",
-              "Rendering piksel",
-              "Koneksi bluetooth",
-              "Buka file lokal"
+              "menghitung jumlah koin tersedikit untuk mencapai nilai target memakai tabel 1D DP",
+              "input terpotong separuh di tiap langkah (Binary Search, operasi BST seimbang)",
+              "menukar tambahan memori hash map O(n) demi memangkas waktu eksekusi dari O(n²) menjadi O(n)",
+              "mengonversi objek iterable (seperti Set atau NodeList) menjadi array sejati"
             ],
-            "a": 0,
-            "explain": "Analisis rata-rata performa operasi berulang seperti perbesaran kapasitas dynamic array."
+            "a": 2,
+            "explain": "Time vs Space Trade-off berperan untuk menukar tambahan memori hash map O(n) demi memangkas waktu eksekusi dari O(n²) menjadi O(n)."
           }
         ]
       },

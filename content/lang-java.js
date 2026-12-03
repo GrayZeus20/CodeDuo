@@ -2676,7 +2676,7 @@ const CONTENT_JAVA = [
               "array"
             ],
             "a": 0,
-            "explain": "Bertahap."
+            "explain": "Jawaban yang tepat adalah Bertahap sesuai konsep Arsitektur Java di Java."
           }
         ]
       },

@@ -235,1023 +235,969 @@ const CONTENT_SQL = [
               "LIMIT",
               "limit"
             ],
-            "explain": "LIMIT 10."
+            "explain": "Jawaban yang tepat adalah LIMIT 10 sesuai konsep WHERE & ORDER BY di SQL."
           }
         ]
       },
       {
         "id": "sql-3",
         "level": "Dasar",
-        "title": "SQL Lesson 3",
+        "title": "Operator Perbandingan & Logika",
         "exercises": [
           {
             "type": "mc",
-            "q": "Dasar SQL [Kondisi WHERE] #1:",
+            "q": "Pada SQL (Operator Perbandingan & Logika), konsep atau sintaks yang berfungsi untuk menggabungkan beberapa syarat filter baris di dalam klausa WHERE adalah",
             "options": [
-              "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Hash Join vs Nested Loop",
+              "AND, OR, NOT",
+              "BEGIN, COMMIT & ROLLBACK",
+              "GIN Index pada JSONB"
             ],
-            "a": 0,
-            "explain": "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE."
+            "a": 1,
+            "explain": "AND, OR, NOT digunakan untuk menggabungkan beberapa syarat filter baris di dalam klausa WHERE."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Kondisi WHERE] #2:",
+            "q": "Pada SQL (Operator Perbandingan & Logika), konsep atau sintaks yang berfungsi untuk menyaring nilai dalam rentang inklusif angka atau tanggal secara ringkas adalah",
             "options": [
-              "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Operator -> dan ->>",
+              "Row-Level Security (RLS)",
+              "BETWEEN ... AND ...",
+              "AND, OR, NOT"
             ],
-            "a": 0,
-            "explain": "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE."
+            "a": 2,
+            "explain": "BETWEEN ... AND ... digunakan untuk menyaring nilai dalam rentang inklusif angka atau tanggal secara ringkas."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Kondisi WHERE] #3:",
+            "q": "Pada SQL (Operator Perbandingan & Logika), konsep atau sintaks yang berfungsi untuk mencocokkan nilai kolom terhadap daftar beberapa kandidat sekaligus adalah",
             "options": [
-              "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Backup Sebelum Migrasi Destruktif",
+              "LIMIT & OFFSET",
+              "COUNT(DISTINCT kolom)",
+              "IN (...)"
             ],
-            "a": 0,
-            "explain": "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE."
+            "a": 3,
+            "explain": "IN (...) digunakan untuk mencocokkan nilai kolom terhadap daftar beberapa kandidat sekaligus."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Kondisi WHERE] #4:",
+            "q": "Pada SQL (Operator Perbandingan & Logika), konsep atau sintaks yang berfungsi untuk mencari pola substring pada teks dengan % (banyak karakter) dan _ (satu karakter) adalah",
             "options": [
-              "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "LIKE & Wildcard (%)",
+              "MIN() & MAX()",
+              "Aturan Kolom SELECT",
+              "DELETE FROM ... WHERE"
             ],
             "a": 0,
-            "explain": "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE."
+            "explain": "LIKE & Wildcard (%) digunakan untuk mencari pola substring pada teks dengan % (banyak karakter) dan _ (satu karakter)."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Kondisi WHERE] #5:",
+            "q": "Pada SQL (Operator Perbandingan & Logika), konsep atau sintaks yang berfungsi untuk memeriksa kolom kosong karena perbandingan = NULL selalu bernilai UNKNOWN adalah",
             "options": [
-              "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "UPDATE ... SET ... WHERE",
+              "IS NULL / IS NOT NULL",
+              "COALESCE(a, b)",
+              "Urutan Evaluasi CASE"
             ],
-            "a": 0,
-            "explain": "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE."
+            "a": 1,
+            "explain": "IS NULL / IS NOT NULL digunakan untuk memeriksa kolom kosong karena perbandingan = NULL selalu bernilai UNKNOWN."
           },
           {
-            "type": "mc",
-            "q": "Dasar SQL [Kondisi WHERE] #6:",
-            "options": [
-              "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menggabungkan beberapa syarat filter baris di dalam klausa WHERE:",
+            "code": "SELECT * FROM users WHERE aktif = 1 ___ umur >= 18;",
+            "accept": [
+              "AND"
             ],
-            "a": 0,
-            "explain": "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE."
+            "explain": "Gunakan AND untuk menggabungkan beberapa syarat filter baris di dalam klausa WHERE."
           },
           {
-            "type": "mc",
-            "q": "Dasar SQL [Kondisi WHERE] #7:",
-            "options": [
-              "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menyaring nilai dalam rentang inklusif angka atau tanggal secara ringkas:",
+            "code": "WHERE harga ___ 10000 AND 50000;",
+            "accept": [
+              "BETWEEN"
             ],
-            "a": 0,
-            "explain": "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE."
+            "explain": "Gunakan BETWEEN untuk menyaring nilai dalam rentang inklusif angka atau tanggal secara ringkas."
           },
           {
-            "type": "mc",
-            "q": "Dasar SQL [Kondisi WHERE] #8:",
-            "options": [
-              "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mencocokkan nilai kolom terhadap daftar beberapa kandidat sekaligus:",
+            "code": "WHERE kota ___ ('Jakarta', 'Bandung');",
+            "accept": [
+              "IN"
             ],
-            "a": 0,
-            "explain": "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE."
+            "explain": "Gunakan IN untuk mencocokkan nilai kolom terhadap daftar beberapa kandidat sekaligus."
           },
           {
-            "type": "mc",
-            "q": "Dasar SQL [Kondisi WHERE] #9:",
-            "options": [
-              "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mencari pola substring pada teks dengan % (banyak karakter) dan _ (satu karakter):",
+            "code": "WHERE nama ___ 'Budi%';",
+            "accept": [
+              "LIKE"
             ],
-            "a": 0,
-            "explain": "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE."
+            "explain": "Gunakan LIKE untuk mencari pola substring pada teks dengan % (banyak karakter) dan _ (satu karakter)."
           },
           {
-            "type": "mc",
-            "q": "Dasar SQL [Kondisi WHERE] #10:",
-            "options": [
-              "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat memeriksa kolom kosong karena perbandingan = NULL selalu bernilai UNKNOWN:",
+            "code": "WHERE deleted_at ___ NULL;",
+            "accept": [
+              "IS"
             ],
-            "a": 0,
-            "explain": "Operator perbandingan =, !=, >, <, >=, <= pada klausa WHERE."
+            "explain": "Gunakan IS untuk memeriksa kolom kosong karena perbandingan = NULL selalu bernilai UNKNOWN."
           }
         ]
       },
       {
         "id": "sql-4",
         "level": "Dasar",
-        "title": "SQL Lesson 4",
+        "title": "Pengurutan & Pembatasan Baris",
         "exercises": [
           {
             "type": "mc",
-            "q": "Dasar SQL [Logika AND & OR] #1:",
+            "q": "Pada SQL (Pengurutan & Pembatasan Baris), konsep atau sintaks yang berfungsi untuk mengurutkan hasil query dari nilai terbesar atau terbaru ke terkecil adalah",
             "options": [
-              "Menggabungkan beberapa kriteria filter data sekaligus",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "ORDER BY ... DESC",
+              "IS NULL / IS NOT NULL",
+              "SUM() & AVG()",
+              "Multi-Column GROUP BY"
             ],
             "a": 0,
-            "explain": "Menggabungkan beberapa kriteria filter data sekaligus."
+            "explain": "ORDER BY ... DESC digunakan untuk mengurutkan hasil query dari nilai terbesar atau terbaru ke terkecil."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Logika AND & OR] #2:",
+            "q": "Pada SQL (Pengurutan & Pembatasan Baris), konsep atau sintaks yang berfungsi untuk mengambil potongan halaman data (pagination) dalam jumlah baris tertentu adalah",
             "options": [
-              "Menggabungkan beberapa kriteria filter data sekaligus",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "WHERE vs HAVING",
+              "LIMIT & OFFSET",
+              "ON CONFLICT / UPSERT",
+              "CONCAT() / ||"
             ],
-            "a": 0,
-            "explain": "Menggabungkan beberapa kriteria filter data sekaligus."
+            "a": 1,
+            "explain": "LIMIT & OFFSET digunakan untuk mengambil potongan halaman data (pagination) dalam jumlah baris tertentu."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Logika AND & OR] #3:",
+            "q": "Pada SQL (Pengurutan & Pembatasan Baris), konsep atau sintaks yang berfungsi untuk menghilangkan baris duplikat pada kombinasi kolom hasil query adalah",
             "options": [
-              "Menggabungkan beberapa kriteria filter data sekaligus",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "LOWER() & UPPER()",
+              "NULLIF(a, b)",
+              "SELECT DISTINCT",
+              "Join Condition ON vs WHERE"
             ],
-            "a": 0,
-            "explain": "Menggabungkan beberapa kriteria filter data sekaligus."
+            "a": 2,
+            "explain": "SELECT DISTINCT digunakan untuk menghilangkan baris duplikat pada kombinasi kolom hasil query."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Logika AND & OR] #4:",
+            "q": "Pada SQL (Pengurutan & Pembatasan Baris), konsep atau sintaks yang berfungsi untuk mengurutkan berdasarkan kolom utama lalu kolom kedua sebagai pemecah seri adalah",
             "options": [
-              "Menggabungkan beberapa kriteria filter data sekaligus",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Qualified Column (u.id)",
+              "SELF JOIN",
+              "EXISTS / NOT EXISTS",
+              "Multi-Column ORDER BY"
             ],
-            "a": 0,
-            "explain": "Menggabungkan beberapa kriteria filter data sekaligus."
+            "a": 3,
+            "explain": "Multi-Column ORDER BY digunakan untuk mengurutkan berdasarkan kolom utama lalu kolom kedua sebagai pemecah seri."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Logika AND & OR] #5:",
+            "q": "Pada SQL (Pengurutan & Pembatasan Baris), konsep atau sintaks yang berfungsi untuk mengatur posisi nilai kosong agar tampil di awal atau akhir urutan hasil adalah",
             "options": [
-              "Menggabungkan beberapa kriteria filter data sekaligus",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "NULLS LAST / FIRST",
+              "WHERE id IN (SELECT ...)",
+              "WITH RECURSIVE",
+              "CREATE TABLE"
             ],
             "a": 0,
-            "explain": "Menggabungkan beberapa kriteria filter data sekaligus."
+            "explain": "NULLS LAST / FIRST digunakan untuk mengatur posisi nilai kosong agar tampil di awal atau akhir urutan hasil."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mengurutkan hasil query dari nilai terbesar atau terbaru ke terkecil:",
+            "code": "SELECT * FROM produk ORDER BY harga ___;",
+            "accept": [
+              "DESC"
+            ],
+            "explain": "Gunakan DESC untuk mengurutkan hasil query dari nilai terbesar atau terbaru ke terkecil."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mengambil potongan halaman data (pagination) dalam jumlah baris tertentu:",
+            "code": "SELECT * FROM produk ___ 10 OFFSET 20;",
+            "accept": [
+              "LIMIT"
+            ],
+            "explain": "Gunakan LIMIT untuk mengambil potongan halaman data (pagination) dalam jumlah baris tertentu."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menghilangkan baris duplikat pada kombinasi kolom hasil query:",
+            "code": "SELECT ___ kategori FROM produk;",
+            "accept": [
+              "DISTINCT"
+            ],
+            "explain": "Gunakan DISTINCT untuk menghilangkan baris duplikat pada kombinasi kolom hasil query."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Logika AND & OR] #6:",
+            "q": "Apa fungsi utama dari `Multi-Column ORDER BY` dalam topik Pengurutan & Pembatasan Baris (SQL)?",
             "options": [
-              "Menggabungkan beberapa kriteria filter data sekaligus",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "menghitung jumlah total baris hasil query termasuk baris yang memiliki kolom NULL",
+              "WHERE menyaring baris mentah sebelum pengelompokan; HAVING menyaring agregat kelompok",
+              "memperbarui baris bila kunci unik sudah ada alih-alih gagal dengan duplicate key error",
+              "mengurutkan berdasarkan kolom utama lalu kolom kedua sebagai pemecah seri"
             ],
-            "a": 0,
-            "explain": "Menggabungkan beberapa kriteria filter data sekaligus."
+            "a": 3,
+            "explain": "Multi-Column ORDER BY berperan untuk mengurutkan berdasarkan kolom utama lalu kolom kedua sebagai pemecah seri."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Logika AND & OR] #7:",
+            "q": "Apa fungsi utama dari `NULLS LAST / FIRST` dalam topik Pengurutan & Pembatasan Baris (SQL)?",
             "options": [
-              "Menggabungkan beberapa kriteria filter data sekaligus",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "mengatur posisi nilai kosong agar tampil di awal atau akhir urutan hasil",
+              "mengembalikan kolom baris yang baru disisipkan (seperti ID auto-increment) di PostgreSQL/SQLite",
+              "menyeragamkan kapitalisasi teks untuk pencarian atau tampilan konsisten",
+              "mengembalikan NULL bila kedua nilai sama — berguna mencegah error pembagian dengan nol"
             ],
             "a": 0,
-            "explain": "Menggabungkan beberapa kriteria filter data sekaligus."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Logika AND & OR] #8:",
-            "options": [
-              "Menggabungkan beberapa kriteria filter data sekaligus",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Menggabungkan beberapa kriteria filter data sekaligus."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Logika AND & OR] #9:",
-            "options": [
-              "Menggabungkan beberapa kriteria filter data sekaligus",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Menggabungkan beberapa kriteria filter data sekaligus."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Logika AND & OR] #10:",
-            "options": [
-              "Menggabungkan beberapa kriteria filter data sekaligus",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Menggabungkan beberapa kriteria filter data sekaligus."
+            "explain": "NULLS LAST / FIRST berperan untuk mengatur posisi nilai kosong agar tampil di awal atau akhir urutan hasil."
           }
         ]
       },
       {
         "id": "sql-5",
         "level": "Dasar",
-        "title": "SQL Lesson 5",
+        "title": "Fungsi Agregasi Dasar",
         "exercises": [
           {
             "type": "mc",
-            "q": "Dasar SQL [Operator IN] #1:",
+            "q": "Pada SQL (Fungsi Agregasi Dasar), konsep atau sintaks yang berfungsi untuk menghitung jumlah total baris hasil query termasuk baris yang memiliki kolom NULL adalah",
             "options": [
-              "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "CASE WHEN ... THEN ... ELSE ... END",
+              "Multi-Table JOIN",
+              "CROSS JOIN",
+              "COUNT(*)"
             ],
-            "a": 0,
-            "explain": "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai."
+            "a": 3,
+            "explain": "COUNT(*) digunakan untuk menghitung jumlah total baris hasil query termasuk baris yang memiliki kolom NULL."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Operator IN] #2:",
+            "q": "Pada SQL (Fungsi Agregasi Dasar), konsep atau sintaks yang berfungsi untuk menjumlahkan total nilai dan menghitung rata-rata kolom numerik adalah",
             "options": [
-              "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "SUM() & AVG()",
+              "FULL OUTER JOIN",
+              "Scalar Subquery",
+              "CTE vs Subquery"
             ],
             "a": 0,
-            "explain": "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai."
+            "explain": "SUM() & AVG() digunakan untuk menjumlahkan total nilai dan menghitung rata-rata kolom numerik."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Operator IN] #3:",
+            "q": "Pada SQL (Fungsi Agregasi Dasar), konsep atau sintaks yang berfungsi untuk menemukan nilai terkecil dan terbesar dari sebuah kolom angka atau tanggal adalah",
             "options": [
-              "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Multiple CTEs",
+              "MIN() & MAX()",
+              "EXCEPT / MINUS",
+              "CREATE VIEW"
             ],
-            "a": 0,
-            "explain": "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai."
+            "a": 1,
+            "explain": "MIN() & MAX() digunakan untuk menemukan nilai terkecil dan terbesar dari sebuah kolom angka atau tanggal."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Operator IN] #4:",
+            "q": "Pada SQL (Fungsi Agregasi Dasar), konsep atau sintaks yang berfungsi untuk menghitung banyaknya nilai unik tak berulang di dalam suatu kolom adalah",
             "options": [
-              "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "CHECK & DEFAULT Constraint",
+              "ROW_NUMBER()",
+              "COUNT(DISTINCT kolom)",
+              "ROWS BETWEEN 6 PRECEDING AND CURRENT ROW"
             ],
-            "a": 0,
-            "explain": "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai."
+            "a": 2,
+            "explain": "COUNT(DISTINCT kolom) digunakan untuk menghitung banyaknya nilai unik tak berulang di dalam suatu kolom."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Operator IN] #5:",
+            "q": "Pada SQL (Fungsi Agregasi Dasar), konsep atau sintaks yang berfungsi untuk memberi nama kolom hasil perhitungan yang mudah dibaca aplikasi adalah",
             "options": [
-              "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "FIRST_VALUE() & LAST_VALUE()",
+              "Estimasi Rows vs Actual Rows",
+              "SELECT ... FOR UPDATE",
+              "Alias Agregasi (AS)"
             ],
-            "a": 0,
-            "explain": "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai."
+            "a": 3,
+            "explain": "Alias Agregasi (AS) digunakan untuk memberi nama kolom hasil perhitungan yang mudah dibaca aplikasi."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menghitung jumlah total baris hasil query termasuk baris yang memiliki kolom NULL:",
+            "code": "SELECT ___(*) FROM pesanan;",
+            "accept": [
+              "COUNT"
+            ],
+            "explain": "Gunakan COUNT untuk menghitung jumlah total baris hasil query termasuk baris yang memiliki kolom NULL."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menjumlahkan total nilai dan menghitung rata-rata kolom numerik:",
+            "code": "SELECT ___(total) FROM transaksi;",
+            "accept": [
+              "SUM"
+            ],
+            "explain": "Gunakan SUM untuk menjumlahkan total nilai dan menghitung rata-rata kolom numerik."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Operator IN] #6:",
+            "q": "Apa fungsi utama dari `MIN() & MAX()` dalam topik Fungsi Agregasi Dasar (SQL)?",
             "options": [
-              "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "menandai baris terhapus dengan timestamp agar data masih bisa dipulihkan dan diaudit",
+              "menemukan nilai terkecil dan terbesar dari sebuah kolom angka atau tanggal",
+              "membuat percabangan nilai kondisional langsung di dalam query SELECT",
+              "merangkai tiga tabel atau lebih (mis. orders → order_items → products) dalam satu query"
             ],
-            "a": 0,
-            "explain": "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai."
+            "a": 1,
+            "explain": "MIN() & MAX() berperan untuk menemukan nilai terkecil dan terbesar dari sebuah kolom angka atau tanggal."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Operator IN] #7:",
+            "q": "Apa fungsi utama dari `COUNT(DISTINCT kolom)` dalam topik Fungsi Agregasi Dasar (SQL)?",
             "options": [
-              "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "menyingkat nama tabel pada query JOIN agar lebih ringkas dan menghindari ambiguitas kolom",
+              "menggabungkan seluruh baris dari kedua tabel baik yang berpasangan maupun tidak",
+              "menghitung banyaknya nilai unik tak berulang di dalam suatu kolom",
+              "subquery yang mengembalikan tepat satu baris dan satu kolom untuk dibandingkan dengan = atau >"
             ],
-            "a": 0,
-            "explain": "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai."
+            "a": 2,
+            "explain": "COUNT(DISTINCT kolom) berperan untuk menghitung banyaknya nilai unik tak berulang di dalam suatu kolom."
           },
           {
-            "type": "mc",
-            "q": "Dasar SQL [Operator IN] #8:",
-            "options": [
-              "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat memberi nama kolom hasil perhitungan yang mudah dibaca aplikasi:",
+            "code": "SELECT AVG(nilai) ___ rata_rata FROM ujian;",
+            "accept": [
+              "AS"
             ],
-            "a": 0,
-            "explain": "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Operator IN] #9:",
-            "options": [
-              "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Operator IN] #10:",
-            "options": [
-              "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Memeriksa apakah nilai kolom ada di dalam daftar kumpulan nilai."
+            "explain": "Gunakan AS untuk memberi nama kolom hasil perhitungan yang mudah dibaca aplikasi."
           }
         ]
       },
       {
         "id": "sql-6",
         "level": "Dasar",
-        "title": "SQL Lesson 6",
+        "title": "GROUP BY & HAVING",
         "exercises": [
           {
             "type": "mc",
-            "q": "Dasar SQL [Pencarian LIKE] #1:",
+            "q": "Pada SQL (GROUP BY & HAVING), konsep atau sintaks yang berfungsi untuk mengelompokkan baris bernilai sama agar fungsi agregasi dihitung per kelompok adalah",
             "options": [
-              "Pencarian pola teks dengan wildcard % dan _",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "UNION",
+              "PRIMARY KEY & FOREIGN KEY",
+              "GROUP BY",
+              "OVER (PARTITION BY ...)"
             ],
-            "a": 0,
-            "explain": "Pencarian pola teks dengan wildcard % dan _."
+            "a": 2,
+            "explain": "GROUP BY digunakan untuk mengelompokkan baris bernilai sama agar fungsi agregasi dihitung per kelompok."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Pencarian LIKE] #2:",
+            "q": "Pada SQL (GROUP BY & HAVING), konsep atau sintaks yang berfungsi untuk menyaring hasil kelompok setelah agregasi GROUP BY (berbeda dengan WHERE sebelum grup) adalah",
             "options": [
-              "Pencarian pola teks dengan wildcard % dan _",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Updatable View",
+              "LEAD(kolom, 1)",
+              "Hash Join vs Nested Loop",
+              "HAVING"
             ],
-            "a": 0,
-            "explain": "Pencarian pola teks dengan wildcard % dan _."
+            "a": 3,
+            "explain": "HAVING digunakan untuk menyaring hasil kelompok setelah agregasi GROUP BY (berbeda dengan WHERE sebelum grup)."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Pencarian LIKE] #3:",
+            "q": "Pada SQL (GROUP BY & HAVING), konsep atau sintaks yang berfungsi untuk WHERE menyaring baris mentah sebelum pengelompokan; HAVING menyaring agregat kelompok adalah",
             "options": [
-              "Pencarian pola teks dengan wildcard % dan _",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "WHERE vs HAVING",
+              "Index Scan & Index Only Scan",
+              "Keyset Pagination (Seek Method)",
+              "Operator -> dan ->>"
             ],
             "a": 0,
-            "explain": "Pencarian pola teks dengan wildcard % dan _."
+            "explain": "WHERE vs HAVING digunakan untuk WHERE menyaring baris mentah sebelum pengelompokan; HAVING menyaring agregat kelompok."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Pencarian LIKE] #4:",
+            "q": "Pada SQL (GROUP BY & HAVING), konsep atau sintaks yang berfungsi untuk membuat agregasi berdasarkan kombinasi dua dimensi seperti tahun dan kategori adalah",
             "options": [
-              "Pencarian pola teks dengan wildcard % dan _",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "JSONB (PostgreSQL)",
+              "Multi-Column GROUP BY",
+              "Principle of Least Privilege DB",
+              "Backup Sebelum Migrasi Destruktif"
             ],
-            "a": 0,
-            "explain": "Pencarian pola teks dengan wildcard % dan _."
+            "a": 1,
+            "explain": "Multi-Column GROUP BY digunakan untuk membuat agregasi berdasarkan kombinasi dua dimensi seperti tahun dan kategori."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Pencarian LIKE] #5:",
+            "q": "Pada SQL (GROUP BY & HAVING), konsep atau sintaks yang berfungsi untuk setiap kolom non-agregat di SELECT wajib tercantum pada klausa GROUP BY adalah",
             "options": [
-              "Pencarian pola teks dengan wildcard % dan _",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Idempotent Migration",
+              "ORDER BY ... DESC",
+              "Aturan Kolom SELECT",
+              "MIN() & MAX()"
             ],
-            "a": 0,
-            "explain": "Pencarian pola teks dengan wildcard % dan _."
+            "a": 2,
+            "explain": "Aturan Kolom SELECT digunakan untuk setiap kolom non-agregat di SELECT wajib tercantum pada klausa GROUP BY."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mengelompokkan baris bernilai sama agar fungsi agregasi dihitung per kelompok:",
+            "code": "SELECT kota, COUNT(*) FROM users ___ BY kota;",
+            "accept": [
+              "GROUP"
+            ],
+            "explain": "Gunakan GROUP untuk mengelompokkan baris bernilai sama agar fungsi agregasi dihitung per kelompok."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menyaring hasil kelompok setelah agregasi GROUP BY (berbeda dengan WHERE sebelum grup):",
+            "code": "GROUP BY kota ___ COUNT(*) > 5;",
+            "accept": [
+              "HAVING"
+            ],
+            "explain": "Gunakan HAVING untuk menyaring hasil kelompok setelah agregasi GROUP BY (berbeda dengan WHERE sebelum grup)."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Pencarian LIKE] #6:",
+            "q": "Apa fungsi utama dari `WHERE vs HAVING` dalam topik GROUP BY & HAVING (SQL)?",
             "options": [
-              "Pencarian pola teks dengan wildcard % dan _",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "WHERE menyaring baris mentah sebelum pengelompokan; HAVING menyaring agregat kelompok",
+              "memakai hasil subquery sebagai tabel sementara untuk diolah pada query luar",
+              "menggabungkan hasil dua query sekaligus menghapus baris duplikat secara otomatis",
+              "menjamin identitas unik tiap baris dan integritas rujukan antar tabel relasional"
             ],
             "a": 0,
-            "explain": "Pencarian pola teks dengan wildcard % dan _."
+            "explain": "WHERE vs HAVING berperan untuk WHERE menyaring baris mentah sebelum pengelompokan; HAVING menyaring agregat kelompok."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Pencarian LIKE] #7:",
+            "q": "Apa fungsi utama dari `Multi-Column GROUP BY` dalam topik GROUP BY & HAVING (SQL)?",
             "options": [
-              "Pencarian pola teks dengan wildcard % dan _",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "menghapus tabel beserta seluruh isinya secara aman tanpa error bila tabel belum ada",
+              "membuat agregasi berdasarkan kombinasi dua dimensi seperti tahun dan kategori",
+              "view sederhana dari satu tabel tanpa agregasi yang masih dapat menerima operasi UPDATE",
+              "mengintip nilai dari baris berikutnya dalam urutan partisi tanpa perlu SELF JOIN"
             ],
-            "a": 0,
-            "explain": "Pencarian pola teks dengan wildcard % dan _."
+            "a": 1,
+            "explain": "Multi-Column GROUP BY berperan untuk membuat agregasi berdasarkan kombinasi dua dimensi seperti tahun dan kategori."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Pencarian LIKE] #8:",
+            "q": "Apa fungsi utama dari `Aturan Kolom SELECT` dalam topik GROUP BY & HAVING (SQL)?",
             "options": [
-              "Pencarian pola teks dengan wildcard % dan _",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "mengambil nilai dari baris sebelumnya dalam partisi — ideal untuk menghitung pertumbuhan harian",
+              "menggunakan struktur B-Tree indeks untuk melompat langsung ke baris target jauh lebih cepat",
+              "setiap kolom non-agregat di SELECT wajib tercantum pada klausa GROUP BY",
+              "mengganti OFFSET besar yang lambat dengan WHERE id > last_id LIMIT 20"
             ],
-            "a": 0,
-            "explain": "Pencarian pola teks dengan wildcard % dan _."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Pencarian LIKE] #9:",
-            "options": [
-              "Pencarian pola teks dengan wildcard % dan _",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Pencarian pola teks dengan wildcard % dan _."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Pencarian LIKE] #10:",
-            "options": [
-              "Pencarian pola teks dengan wildcard % dan _",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Pencarian pola teks dengan wildcard % dan _."
+            "a": 2,
+            "explain": "Aturan Kolom SELECT berperan untuk setiap kolom non-agregat di SELECT wajib tercantum pada klausa GROUP BY."
           }
         ]
       },
       {
         "id": "sql-7",
         "level": "Dasar",
-        "title": "SQL Lesson 7",
+        "title": "Memasukkan Data (INSERT)",
         "exercises": [
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi COUNT] #1:",
+            "q": "Pada SQL (Memasukkan Data (INSERT)), konsep atau sintaks yang berfungsi untuk menambahkan satu atau beberapa baris data baru ke dalam tabel adalah",
             "options": [
-              "Menghitung jumlah baris data yang memenuhi kondisi",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "SARGable Query",
+              "INSERT INTO ... VALUES",
+              "MVCC (Multi-Version Concurrency Control)",
+              "Bahaya String Concatenation"
             ],
-            "a": 0,
-            "explain": "Menghitung jumlah baris data yang memenuhi kondisi."
+            "a": 1,
+            "explain": "INSERT INTO ... VALUES digunakan untuk menambahkan satu atau beberapa baris data baru ke dalam tabel."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi COUNT] #2:",
+            "q": "Pada SQL (Memasukkan Data (INSERT)), konsep atau sintaks yang berfungsi untuk memasukkan banyak baris sekaligus dalam satu pernyataan agar hemat round-trip database adalah",
             "options": [
-              "Menghitung jumlah baris data yang memenuhi kondisi",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Parameterized Query ($1 / ?)",
+              "CREATE INDEX CONCURRENTLY",
+              "Multi-Row INSERT",
+              "IS NULL / IS NOT NULL"
             ],
-            "a": 0,
-            "explain": "Menghitung jumlah baris data yang memenuhi kondisi."
+            "a": 2,
+            "explain": "Multi-Row INSERT digunakan untuk memasukkan banyak baris sekaligus dalam satu pernyataan agar hemat round-trip database."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi COUNT] #3:",
+            "q": "Pada SQL (Memasukkan Data (INSERT)), konsep atau sintaks yang berfungsi untuk menyalin baris hasil query dari satu tabel langsung ke tabel tujuan adalah",
             "options": [
-              "Menghitung jumlah baris data yang memenuhi kondisi",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "LIKE & Wildcard (%)",
+              "COUNT(*)",
+              "WHERE vs HAVING",
+              "INSERT INTO ... SELECT"
             ],
-            "a": 0,
-            "explain": "Menghitung jumlah baris data yang memenuhi kondisi."
+            "a": 3,
+            "explain": "INSERT INTO ... SELECT digunakan untuk menyalin baris hasil query dari satu tabel langsung ke tabel tujuan."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi COUNT] #4:",
+            "q": "Pada SQL (Memasukkan Data (INSERT)), konsep atau sintaks yang berfungsi untuk mengembalikan kolom baris yang baru disisipkan (seperti ID auto-increment) di PostgreSQL/SQLite adalah",
             "options": [
-              "Menghitung jumlah baris data yang memenuhi kondisi",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "RETURNING id",
+              "HAVING",
+              "LOWER() & UPPER()",
+              "NULLIF(a, b)"
             ],
             "a": 0,
-            "explain": "Menghitung jumlah baris data yang memenuhi kondisi."
+            "explain": "RETURNING id digunakan untuk mengembalikan kolom baris yang baru disisipkan (seperti ID auto-increment) di PostgreSQL/SQLite."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi COUNT] #5:",
+            "q": "Pada SQL (Memasukkan Data (INSERT)), konsep atau sintaks yang berfungsi untuk memperbarui baris bila kunci unik sudah ada alih-alih gagal dengan duplicate key error adalah",
             "options": [
-              "Menghitung jumlah baris data yang memenuhi kondisi",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "TRUNCATE TABLE",
+              "ON CONFLICT / UPSERT",
+              "Conditional Aggregation",
+              "Qualified Column (u.id)"
             ],
-            "a": 0,
-            "explain": "Menghitung jumlah baris data yang memenuhi kondisi."
+            "a": 1,
+            "explain": "ON CONFLICT / UPSERT digunakan untuk memperbarui baris bila kunci unik sudah ada alih-alih gagal dengan duplicate key error."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menambahkan satu atau beberapa baris data baru ke dalam tabel:",
+            "code": "___ INTO users (nama, email) VALUES ('Ana', 'a@mail.com');",
+            "accept": [
+              "INSERT"
+            ],
+            "explain": "Gunakan INSERT untuk menambahkan satu atau beberapa baris data baru ke dalam tabel."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi COUNT] #6:",
+            "q": "Apa fungsi utama dari `Multi-Row INSERT` dalam topik Memasukkan Data (INSERT) (SQL)?",
             "options": [
-              "Menghitung jumlah baris data yang memenuhi kondisi",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "membatasi akses kolom sensitif (seperti password_hash) dengan memberi izin hanya ke View",
+              "menggabungkan ROW_NUMBER() di CTE lalu WHERE rn <= 3 untuk mengambil 3 item teratas per kategori",
+              "memasukkan banyak baris sekaligus dalam satu pernyataan agar hemat round-trip database",
+              "membaca seluruh baris tabel satu per satu — lambat pada tabel jutaan baris bila kurang indeks"
             ],
-            "a": 0,
-            "explain": "Menghitung jumlah baris data yang memenuhi kondisi."
+            "a": 2,
+            "explain": "Multi-Row INSERT berperan untuk memasukkan banyak baris sekaligus dalam satu pernyataan agar hemat round-trip database."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi COUNT] #7:",
+            "q": "Apa fungsi utama dari `INSERT INTO ... SELECT` dalam topik Memasukkan Data (INSERT) (SQL)?",
             "options": [
-              "Menghitung jumlah baris data yang memenuhi kondisi",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "menjalankan query dan menampilkan rencana eksekusi aktual beserta waktu nyata tiap node",
+              "menulis filter seperti tgl >= '2026-01-01' alih-alih YEAR(tgl) = 2026 agar indeks tetap terpakai",
+              "memungkinkan pembacaan tidak memblokir penulisan dengan menyimpan versi snapshot baris",
+              "menyalin baris hasil query dari satu tabel langsung ke tabel tujuan"
             ],
-            "a": 0,
-            "explain": "Menghitung jumlah baris data yang memenuhi kondisi."
+            "a": 3,
+            "explain": "INSERT INTO ... SELECT berperan untuk menyalin baris hasil query dari satu tabel langsung ke tabel tujuan."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi COUNT] #8:",
+            "q": "Apa fungsi utama dari `RETURNING id` dalam topik Memasukkan Data (INSERT) (SQL)?",
             "options": [
-              "Menghitung jumlah baris data yang memenuhi kondisi",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "mengembalikan kolom baris yang baru disisipkan (seperti ID auto-increment) di PostgreSQL/SQLite",
+              "mengatur keseimbangan antara konsistensi baca dan tingkat paralelisme transaksi",
+              "memisahkan template SQL dari data input user agar karakter kutip tidak dieksekusi sebagai kode",
+              "membangun indeks pada tabel produksi besar tanpa mengunci operasi tulis aplikasi"
             ],
             "a": 0,
-            "explain": "Menghitung jumlah baris data yang memenuhi kondisi."
+            "explain": "RETURNING id berperan untuk mengembalikan kolom baris yang baru disisipkan (seperti ID auto-increment) di PostgreSQL/SQLite."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi COUNT] #9:",
+            "q": "Apa fungsi utama dari `ON CONFLICT / UPSERT` dalam topik Memasukkan Data (INSERT) (SQL)?",
             "options": [
-              "Menghitung jumlah baris data yang memenuhi kondisi",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "menambah kolom baru dulu, migrasi data bertahap, baru menghapus kolom lama tanpa downtime",
+              "memperbarui baris bila kunci unik sudah ada alih-alih gagal dengan duplicate key error",
+              "mencari pola substring pada teks dengan % (banyak karakter) dan _ (satu karakter)",
+              "menghitung jumlah total baris hasil query termasuk baris yang memiliki kolom NULL"
             ],
-            "a": 0,
-            "explain": "Menghitung jumlah baris data yang memenuhi kondisi."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi COUNT] #10:",
-            "options": [
-              "Menghitung jumlah baris data yang memenuhi kondisi",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Menghitung jumlah baris data yang memenuhi kondisi."
+            "a": 1,
+            "explain": "ON CONFLICT / UPSERT berperan untuk memperbarui baris bila kunci unik sudah ada alih-alih gagal dengan duplicate key error."
           }
         ]
       },
       {
         "id": "sql-8",
         "level": "Dasar",
-        "title": "SQL Lesson 8",
+        "title": "Mengubah & Menghapus (UPDATE & DELETE)",
         "exercises": [
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi SUM & AVG] #1:",
+            "q": "Pada SQL (Mengubah & Menghapus (UPDATE & DELETE)), konsep atau sintaks yang berfungsi untuk memperbarui nilai kolom pada baris spesifik yang memenuhi kondisi WHERE adalah",
             "options": [
-              "Menghitung total penjumlahan dan rata-rata kolom numerik",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "UPDATE ... SET ... WHERE",
+              "Multi-Column ORDER BY",
+              "GROUP BY",
+              "INSERT INTO ... SELECT"
             ],
             "a": 0,
-            "explain": "Menghitung total penjumlahan dan rata-rata kolom numerik."
+            "explain": "UPDATE ... SET ... WHERE digunakan untuk memperbarui nilai kolom pada baris spesifik yang memenuhi kondisi WHERE."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi SUM & AVG] #2:",
+            "q": "Pada SQL (Mengubah & Menghapus (UPDATE & DELETE)), konsep atau sintaks yang berfungsi untuk menghapus baris tertentu dari tabel tanpa merusak struktur tabelnya adalah",
             "options": [
-              "Menghitung total penjumlahan dan rata-rata kolom numerik",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Multi-Row INSERT",
+              "DELETE FROM ... WHERE",
+              "Soft Delete (deleted_at)",
+              "CASE WHEN ... THEN ... ELSE ... END"
             ],
-            "a": 0,
-            "explain": "Menghitung total penjumlahan dan rata-rata kolom numerik."
+            "a": 1,
+            "explain": "DELETE FROM ... WHERE digunakan untuk menghapus baris tertentu dari tabel tanpa merusak struktur tabelnya."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi SUM & AVG] #3:",
+            "q": "Pada SQL (Mengubah & Menghapus (UPDATE & DELETE)), konsep atau sintaks yang berfungsi untuk menjalankan UPDATE atau DELETE tanpa WHERE akan mengubah atau menghapus seluruh isi tabel adalah",
             "options": [
-              "Menghitung total penjumlahan dan rata-rata kolom numerik",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "DATE_TRUNC / EXTRACT",
+              "Table Alias (p / u)",
+              "Bahaya Lupa WHERE",
+              "FULL OUTER JOIN"
             ],
-            "a": 0,
-            "explain": "Menghitung total penjumlahan dan rata-rata kolom numerik."
+            "a": 2,
+            "explain": "Bahaya Lupa WHERE digunakan untuk menjalankan UPDATE atau DELETE tanpa WHERE akan mengubah atau menghapus seluruh isi tabel."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi SUM & AVG] #4:",
+            "q": "Pada SQL (Mengubah & Menghapus (UPDATE & DELETE)), konsep atau sintaks yang berfungsi untuk menandai baris terhapus dengan timestamp agar data masih bisa dipulihkan dan diaudit adalah",
             "options": [
-              "Menghitung total penjumlahan dan rata-rata kolom numerik",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "RIGHT JOIN",
+              "Recursive CTE (WITH RECURSIVE)",
+              "Multiple CTEs",
+              "Soft Delete (deleted_at)"
             ],
-            "a": 0,
-            "explain": "Menghitung total penjumlahan dan rata-rata kolom numerik."
+            "a": 3,
+            "explain": "Soft Delete (deleted_at) digunakan untuk menandai baris terhapus dengan timestamp agar data masih bisa dipulihkan dan diaudit."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi SUM & AVG] #5:",
+            "q": "Pada SQL (Mengubah & Menghapus (UPDATE & DELETE)), konsep atau sintaks yang berfungsi untuk mengosongkan seluruh isi tabel jauh lebih cepat dari DELETE dan mereset counter auto-increment adalah",
             "options": [
-              "Menghitung total penjumlahan dan rata-rata kolom numerik",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "TRUNCATE TABLE",
+              "WITH cte_name AS (...)",
+              "INTERSECT",
+              "CHECK & DEFAULT Constraint"
             ],
             "a": 0,
-            "explain": "Menghitung total penjumlahan dan rata-rata kolom numerik."
+            "explain": "TRUNCATE TABLE digunakan untuk mengosongkan seluruh isi tabel jauh lebih cepat dari DELETE dan mereset counter auto-increment."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat memperbarui nilai kolom pada baris spesifik yang memenuhi kondisi WHERE:",
+            "code": "___ users SET aktif = 0 WHERE id = 5;",
+            "accept": [
+              "UPDATE"
+            ],
+            "explain": "Gunakan UPDATE untuk memperbarui nilai kolom pada baris spesifik yang memenuhi kondisi WHERE."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menghapus baris tertentu dari tabel tanpa merusak struktur tabelnya:",
+            "code": "___ FROM sesi WHERE kadaluarsa < NOW();",
+            "accept": [
+              "DELETE"
+            ],
+            "explain": "Gunakan DELETE untuk menghapus baris tertentu dari tabel tanpa merusak struktur tabelnya."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi SUM & AVG] #6:",
+            "q": "Apa fungsi utama dari `Bahaya Lupa WHERE` dalam topik Mengubah & Menghapus (UPDATE & DELETE) (SQL)?",
             "options": [
-              "Menghitung total penjumlahan dan rata-rata kolom numerik",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "menyaring nilai dalam rentang inklusif angka atau tanggal secara ringkas",
+              "mengurutkan berdasarkan kolom utama lalu kolom kedua sebagai pemecah seri",
+              "menjalankan UPDATE atau DELETE tanpa WHERE akan mengubah atau menghapus seluruh isi tabel",
+              "mengelompokkan baris bernilai sama agar fungsi agregasi dihitung per kelompok"
             ],
-            "a": 0,
-            "explain": "Menghitung total penjumlahan dan rata-rata kolom numerik."
+            "a": 2,
+            "explain": "Bahaya Lupa WHERE berperan untuk menjalankan UPDATE atau DELETE tanpa WHERE akan mengubah atau menghapus seluruh isi tabel."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi SUM & AVG] #7:",
+            "q": "Apa fungsi utama dari `Soft Delete (deleted_at)` dalam topik Mengubah & Menghapus (UPDATE & DELETE) (SQL)?",
             "options": [
-              "Menghitung total penjumlahan dan rata-rata kolom numerik",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "memberi nama kolom hasil perhitungan yang mudah dibaca aplikasi",
+              "memasukkan banyak baris sekaligus dalam satu pernyataan agar hemat round-trip database",
+              "membuat percabangan nilai kondisional langsung di dalam query SELECT",
+              "menandai baris terhapus dengan timestamp agar data masih bisa dipulihkan dan diaudit"
             ],
-            "a": 0,
-            "explain": "Menghitung total penjumlahan dan rata-rata kolom numerik."
+            "a": 3,
+            "explain": "Soft Delete (deleted_at) berperan untuk menandai baris terhapus dengan timestamp agar data masih bisa dipulihkan dan diaudit."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi SUM & AVG] #8:",
+            "q": "Apa fungsi utama dari `TRUNCATE TABLE` dalam topik Mengubah & Menghapus (UPDATE & DELETE) (SQL)?",
             "options": [
-              "Menghitung total penjumlahan dan rata-rata kolom numerik",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "mengosongkan seluruh isi tabel jauh lebih cepat dari DELETE dan mereset counter auto-increment",
+              "menjalankan UPDATE atau DELETE tanpa WHERE akan mengubah atau menghapus seluruh isi tabel",
+              "memotong atau mengekstrak bagian tahun, bulan, atau hari untuk laporan berkala",
+              "menyingkat nama tabel pada query JOIN agar lebih ringkas dan menghindari ambiguitas kolom"
             ],
             "a": 0,
-            "explain": "Menghitung total penjumlahan dan rata-rata kolom numerik."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi SUM & AVG] #9:",
-            "options": [
-              "Menghitung total penjumlahan dan rata-rata kolom numerik",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Menghitung total penjumlahan dan rata-rata kolom numerik."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Fungsi Agregasi SUM & AVG] #10:",
-            "options": [
-              "Menghitung total penjumlahan dan rata-rata kolom numerik",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Menghitung total penjumlahan dan rata-rata kolom numerik."
+            "explain": "TRUNCATE TABLE berperan untuk mengosongkan seluruh isi tabel jauh lebih cepat dari DELETE dan mereset counter auto-increment."
           }
         ]
       },
       {
         "id": "sql-9",
         "level": "Dasar",
-        "title": "SQL Lesson 9",
+        "title": "Fungsi String & Tanggal SQL",
         "exercises": [
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi MIN & MAX] #1:",
+            "q": "Pada SQL (Fungsi String & Tanggal SQL), konsep atau sintaks yang berfungsi untuk menyeragamkan kapitalisasi teks untuk pencarian atau tampilan konsisten adalah",
             "options": [
-              "Mencari nilai terendah dan tertinggi pada sebuah kolom",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Urutan Evaluasi CASE",
+              "Anti-Join (LEFT JOIN + IS NULL)",
+              "Alias Wajib pada SELF JOIN",
+              "LOWER() & UPPER()"
             ],
-            "a": 0,
-            "explain": "Mencari nilai terendah dan tertinggi pada sebuah kolom."
+            "a": 3,
+            "explain": "LOWER() & UPPER() digunakan untuk menyeragamkan kapitalisasi teks untuk pencarian atau tampilan konsisten."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi MIN & MAX] #2:",
+            "q": "Pada SQL (Fungsi String & Tanggal SQL), konsep atau sintaks yang berfungsi untuk menggabungkan dua atau lebih kolom teks menjadi satu string utuh adalah",
             "options": [
-              "Mencari nilai terendah dan tertinggi pada sebuah kolom",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "CONCAT() / ||",
+              "Membandingkan Baris Berpasangan",
+              "Derived Table (FROM (SELECT ...))",
+              "UNION"
             ],
             "a": 0,
-            "explain": "Mencari nilai terendah dan tertinggi pada sebuah kolom."
+            "explain": "CONCAT() / || digunakan untuk menggabungkan dua atau lebih kolom teks menjadi satu string utuh."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi MIN & MAX] #3:",
+            "q": "Pada SQL (Fungsi String & Tanggal SQL), konsep atau sintaks yang berfungsi untuk mengembalikan nilai non-NULL pertama dari daftar argumen sebagai nilai cadangan adalah",
             "options": [
-              "Mencari nilai terendah dan tertinggi pada sebuah kolom",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "UNION ALL",
+              "COALESCE(a, b)",
+              "DROP TABLE IF EXISTS",
+              "Updatable View"
             ],
-            "a": 0,
-            "explain": "Mencari nilai terendah dan tertinggi pada sebuah kolom."
+            "a": 1,
+            "explain": "COALESCE(a, b) digunakan untuk mengembalikan nilai non-NULL pertama dari daftar argumen sebagai nilai cadangan."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi MIN & MAX] #4:",
+            "q": "Pada SQL (Fungsi String & Tanggal SQL), konsep atau sintaks yang berfungsi untuk mengambil tanggal atau timestamp waktu server database saat query dieksekusi adalah",
             "options": [
-              "Mencari nilai terendah dan tertinggi pada sebuah kolom",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "REFRESH MATERIALIZED VIEW",
+              "LAG(kolom, 1)",
+              "CURRENT_DATE / NOW()",
+              "Index Scan & Index Only Scan"
             ],
-            "a": 0,
-            "explain": "Mencari nilai terendah dan tertinggi pada sebuah kolom."
+            "a": 2,
+            "explain": "CURRENT_DATE / NOW() digunakan untuk mengambil tanggal atau timestamp waktu server database saat query dieksekusi."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi MIN & MAX] #5:",
+            "q": "Pada SQL (Fungsi String & Tanggal SQL), konsep atau sintaks yang berfungsi untuk memotong atau mengekstrak bagian tahun, bulan, atau hari untuk laporan berkala adalah",
             "options": [
-              "Mencari nilai terendah dan tertinggi pada sebuah kolom",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Seq Scan (Full Table Scan)",
+              "Partial Index (WHERE ...)",
+              "JSONB (PostgreSQL)",
+              "DATE_TRUNC / EXTRACT"
             ],
-            "a": 0,
-            "explain": "Mencari nilai terendah dan tertinggi pada sebuah kolom."
+            "a": 3,
+            "explain": "DATE_TRUNC / EXTRACT digunakan untuk memotong atau mengekstrak bagian tahun, bulan, atau hari untuk laporan berkala."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi MIN & MAX] #6:",
+            "q": "Apa fungsi utama dari `LOWER() & UPPER()` dalam topik Fungsi String & Tanggal SQL (SQL)?",
             "options": [
-              "Mencari nilai terendah dan tertinggi pada sebuah kolom",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "mengambil potongan halaman data (pagination) dalam jumlah baris tertentu",
+              "menghitung banyaknya nilai unik tak berulang di dalam suatu kolom",
+              "menambahkan satu atau beberapa baris data baru ke dalam tabel",
+              "menyeragamkan kapitalisasi teks untuk pencarian atau tampilan konsisten"
             ],
-            "a": 0,
-            "explain": "Mencari nilai terendah dan tertinggi pada sebuah kolom."
+            "a": 3,
+            "explain": "LOWER() & UPPER() berperan untuk menyeragamkan kapitalisasi teks untuk pencarian atau tampilan konsisten."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi MIN & MAX] #7:",
+            "q": "Apa fungsi utama dari `CONCAT() / ||` dalam topik Fungsi String & Tanggal SQL (SQL)?",
             "options": [
-              "Mencari nilai terendah dan tertinggi pada sebuah kolom",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "menggabungkan dua atau lebih kolom teks menjadi satu string utuh",
+              "setiap kolom non-agregat di SELECT wajib tercantum pada klausa GROUP BY",
+              "menghapus baris tertentu dari tabel tanpa merusak struktur tabelnya",
+              "mengambil tanggal atau timestamp waktu server database saat query dieksekusi"
             ],
             "a": 0,
-            "explain": "Mencari nilai terendah dan tertinggi pada sebuah kolom."
+            "explain": "CONCAT() / || berperan untuk menggabungkan dua atau lebih kolom teks menjadi satu string utuh."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mengembalikan nilai non-NULL pertama dari daftar argumen sebagai nilai cadangan:",
+            "code": "SELECT ___(nickname, nama) FROM users;",
+            "accept": [
+              "COALESCE"
+            ],
+            "explain": "Gunakan COALESCE untuk mengembalikan nilai non-NULL pertama dari daftar argumen sebagai nilai cadangan."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi MIN & MAX] #8:",
+            "q": "Apa fungsi utama dari `CURRENT_DATE / NOW()` dalam topik Fungsi String & Tanggal SQL (SQL)?",
             "options": [
-              "Mencari nilai terendah dan tertinggi pada sebuah kolom",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "mempertahankan seluruh baris tabel kiri meski tidak punya pasangan di tabel kanan (diisi NULL)",
+              "memakai SELF JOIN untuk menemukan entri duplikat atau pasangan jadwal yang bertabrakan",
+              "mengambil tanggal atau timestamp waktu server database saat query dieksekusi",
+              "memakai hasil subquery sebagai tabel sementara untuk diolah pada query luar"
             ],
-            "a": 0,
-            "explain": "Mencari nilai terendah dan tertinggi pada sebuah kolom."
+            "a": 2,
+            "explain": "CURRENT_DATE / NOW() berperan untuk mengambil tanggal atau timestamp waktu server database saat query dieksekusi."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Fungsi MIN & MAX] #9:",
+            "q": "Apa fungsi utama dari `DATE_TRUNC / EXTRACT` dalam topik Fungsi String & Tanggal SQL (SQL)?",
             "options": [
-              "Mencari nilai terendah dan tertinggi pada sebuah kolom",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "subquery yang merujuk kolom dari query luar sehingga dievaluasi per baris kandidat",
+              "menggabungkan hasil dua query secara vertikal tanpa biaya penghapusan duplikat (lebih cepat)",
+              "menghapus tabel beserta seluruh isinya secara aman tanpa error bila tabel belum ada",
+              "memotong atau mengekstrak bagian tahun, bulan, atau hari untuk laporan berkala"
             ],
-            "a": 0,
-            "explain": "Mencari nilai terendah dan tertinggi pada sebuah kolom."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Fungsi MIN & MAX] #10:",
-            "options": [
-              "Mencari nilai terendah dan tertinggi pada sebuah kolom",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Mencari nilai terendah dan tertinggi pada sebuah kolom."
+            "a": 3,
+            "explain": "DATE_TRUNC / EXTRACT berperan untuk memotong atau mengekstrak bagian tahun, bulan, atau hari untuk laporan berkala."
           }
         ]
       },
       {
         "id": "sql-10",
         "level": "Dasar",
-        "title": "SQL Lesson 10",
+        "title": "CASE WHEN & Logika Kondisional",
         "exercises": [
           {
             "type": "mc",
-            "q": "Dasar SQL [Nilai NULL] #1:",
+            "q": "Pada SQL (CASE WHEN & Logika Kondisional), konsep atau sintaks yang berfungsi untuk membuat percabangan nilai kondisional langsung di dalam query SELECT adalah",
             "options": [
-              "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "CREATE TABLE",
+              "Abstraksi Keamanan View",
+              "CASE WHEN ... THEN ... ELSE ... END",
+              "Top-N per Group"
             ],
-            "a": 0,
-            "explain": "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL."
+            "a": 2,
+            "explain": "CASE WHEN ... THEN ... ELSE ... END digunakan untuk membuat percabangan nilai kondisional langsung di dalam query SELECT."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Nilai NULL] #2:",
+            "q": "Pada SQL (CASE WHEN & Logika Kondisional), konsep atau sintaks yang berfungsi untuk menggabungkan SUM(CASE WHEN ...) untuk membuat ringkasan pivot beberapa kategori dalam satu query adalah",
             "options": [
-              "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Running Total (SUM OVER ORDER BY)",
+              "EXPLAIN ANALYZE",
+              "SARGable Query",
+              "Conditional Aggregation"
             ],
-            "a": 0,
-            "explain": "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL."
+            "a": 3,
+            "explain": "Conditional Aggregation digunakan untuk menggabungkan SUM(CASE WHEN ...) untuk membuat ringkasan pivot beberapa kategori dalam satu query."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Nilai NULL] #3:",
+            "q": "Pada SQL (CASE WHEN & Logika Kondisional), konsep atau sintaks yang berfungsi untuk mengembalikan NULL bila kedua nilai sama — berguna mencegah error pembagian dengan nol adalah",
             "options": [
-              "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "NULLIF(a, b)",
+              "Covering Index (INCLUDE)",
+              "Isolation Levels (READ COMMITTED / SERIALIZABLE)",
+              "Parameterized Query ($1 / ?)"
             ],
             "a": 0,
-            "explain": "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL."
+            "explain": "NULLIF(a, b) digunakan untuk mengembalikan NULL bila kedua nilai sama — berguna mencegah error pembagian dengan nol."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Nilai NULL] #4:",
+            "q": "Pada SQL (CASE WHEN & Logika Kondisional), konsep atau sintaks yang berfungsi untuk mengonversi nilai dari satu tipe data ke tipe lain secara eksplisit (mis. teks ke integer) adalah",
             "options": [
-              "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "Kapan JSONB vs Kolom Relasional",
+              "CAST / ::type",
+              "Expand-and-Contract Pattern",
+              "LIKE & Wildcard (%)"
             ],
-            "a": 0,
-            "explain": "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL."
+            "a": 1,
+            "explain": "CAST / ::type digunakan untuk mengonversi nilai dari satu tipe data ke tipe lain secara eksplisit (mis. teks ke integer)."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Nilai NULL] #5:",
+            "q": "Pada SQL (CASE WHEN & Logika Kondisional), konsep atau sintaks yang berfungsi untuk berhenti pada kondisi WHEN pertama yang bernilai benar dari atas ke bawah adalah",
             "options": [
-              "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "IN (...)",
+              "NULLS LAST / FIRST",
+              "Urutan Evaluasi CASE",
+              "HAVING"
             ],
-            "a": 0,
-            "explain": "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL."
+            "a": 2,
+            "explain": "Urutan Evaluasi CASE digunakan untuk berhenti pada kondisi WHEN pertama yang bernilai benar dari atas ke bawah."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat membuat percabangan nilai kondisional langsung di dalam query SELECT:",
+            "code": "SELECT ___ WHEN skor >= 80 THEN 'Lulus' ELSE 'Ulang' END;",
+            "accept": [
+              "CASE"
+            ],
+            "explain": "Gunakan CASE untuk membuat percabangan nilai kondisional langsung di dalam query SELECT."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Nilai NULL] #6:",
+            "q": "Apa fungsi utama dari `Conditional Aggregation` dalam topik CASE WHEN & Logika Kondisional (SQL)?",
             "options": [
-              "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "menggabungkan sebuah tabel dengan dirinya sendiri memakai dua alias berbeda (mis. karyawan & manajer)",
+              "memeriksa keberadaan baris terkait secara efisien karena berhenti segera saat 1 kecocokan ditemukan",
+              "optimasi planner SQL modern yang menggabungkan CTE agar tetap memanfaatkan indeks tabel",
+              "menggabungkan SUM(CASE WHEN ...) untuk membuat ringkasan pivot beberapa kategori dalam satu query"
             ],
-            "a": 0,
-            "explain": "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL."
+            "a": 3,
+            "explain": "Conditional Aggregation berperan untuk menggabungkan SUM(CASE WHEN ...) untuk membuat ringkasan pivot beberapa kategori dalam satu query."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Nilai NULL] #7:",
+            "q": "Apa fungsi utama dari `NULLIF(a, b)` dalam topik CASE WHEN & Logika Kondisional (SQL)?",
             "options": [
-              "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "mengembalikan NULL bila kedua nilai sama — berguna mencegah error pembagian dengan nol",
+              "menjalankan iterasi hierarki struktur organisasi atau deret tanggal langsung di SQL",
+              "mendefinisikan struktur tabel baru beserta kolom, tipe data, dan constraint",
+              "membatasi akses kolom sensitif (seperti password_hash) dengan memberi izin hanya ke View"
             ],
             "a": 0,
-            "explain": "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL."
+            "explain": "NULLIF(a, b) berperan untuk mengembalikan NULL bila kedua nilai sama — berguna mencegah error pembagian dengan nol."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Nilai NULL] #8:",
+            "q": "Apa fungsi utama dari `CAST / ::type` dalam topik CASE WHEN & Logika Kondisional (SQL)?",
             "options": [
-              "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "menyimpan hasil query berat secara fisik di disk agar baca laporan instan (perlu REFRESH berkala)",
+              "mengonversi nilai dari satu tipe data ke tipe lain secara eksplisit (mis. teks ke integer)",
+              "menghitung akumulasi kumulatif dari baris pertama hingga baris saat ini",
+              "menjalankan query dan menampilkan rencana eksekusi aktual beserta waktu nyata tiap node"
             ],
-            "a": 0,
-            "explain": "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL."
+            "a": 1,
+            "explain": "CAST / ::type berperan untuk mengonversi nilai dari satu tipe data ke tipe lain secara eksplisit (mis. teks ke integer)."
           },
           {
             "type": "mc",
-            "q": "Dasar SQL [Nilai NULL] #9:",
+            "q": "Apa fungsi utama dari `Urutan Evaluasi CASE` dalam topik CASE WHEN & Logika Kondisional (SQL)?",
             "options": [
-              "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
+              "membagi baris terurut ke dalam 4 kelompok kuartil berukuran hampir merata",
+              "menyertakan kolom tambahan di indeks agar query tuntas lewat Index Only Scan tanpa buka tabel",
+              "berhenti pada kondisi WHEN pertama yang bernilai benar dari atas ke bawah",
+              "mengatur keseimbangan antara konsistensi baca dan tingkat paralelisme transaksi"
             ],
-            "a": 0,
-            "explain": "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL."
-          },
-          {
-            "type": "mc",
-            "q": "Dasar SQL [Nilai NULL] #10:",
-            "options": [
-              "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL",
-              "Membuat layout CSS",
-              "Format JSON API",
-              "Loop JavaScript"
-            ],
-            "a": 0,
-            "explain": "Memeriksa kolom kosong menggunakan IS NULL atau IS NOT NULL."
+            "a": 2,
+            "explain": "Urutan Evaluasi CASE berperan untuk berhenti pada kondisi WHEN pertama yang bernilai benar dari atas ke bawah."
           }
         ]
       },
@@ -1447,7 +1393,7 @@ const CONTENT_SQL = [
               "BY",
               "by"
             ],
-            "explain": "GROUP BY."
+            "explain": "Jawaban yang tepat adalah GROUP BY sesuai konsep Agregat & GROUP BY di SQL."
           },
           {
             "type": "arrange",
@@ -1479,1023 +1425,999 @@ const CONTENT_SQL = [
               "HAVING",
               "having"
             ],
-            "explain": "HAVING."
+            "explain": "Jawaban yang tepat adalah HAVING sesuai konsep Agregat & GROUP BY di SQL."
           }
         ]
       },
       {
         "id": "sql-13",
         "level": "Menengah",
-        "title": "SQL Lesson 13",
+        "title": "INNER JOIN & Relasi Tabel",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Menengah [Subqueries] #1:",
+            "q": "Pada SQL (INNER JOIN & Relasi Tabel), konsep atau sintaks yang berfungsi untuk menggabungkan hanya baris yang memiliki pasangan kunci cocok di kedua tabel adalah",
             "options": [
-              "Query bersarang di dalam klausa WHERE, FROM, atau SELECT",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Qualified Column (u.id)",
+              "SELF JOIN",
+              "EXISTS / NOT EXISTS",
+              "INNER JOIN ... ON"
             ],
-            "a": 0,
-            "explain": "Query bersarang di dalam klausa WHERE, FROM, atau SELECT."
+            "a": 3,
+            "explain": "INNER JOIN ... ON digunakan untuk menggabungkan hanya baris yang memiliki pasangan kunci cocok di kedua tabel."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Subqueries] #2:",
+            "q": "Pada SQL (INNER JOIN & Relasi Tabel), konsep atau sintaks yang berfungsi untuk menyingkat nama tabel pada query JOIN agar lebih ringkas dan menghindari ambiguitas kolom adalah",
             "options": [
-              "Query bersarang di dalam klausa WHERE, FROM, atau SELECT",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Table Alias (p / u)",
+              "WHERE id IN (SELECT ...)",
+              "WITH RECURSIVE",
+              "CREATE TABLE"
             ],
             "a": 0,
-            "explain": "Query bersarang di dalam klausa WHERE, FROM, atau SELECT."
+            "explain": "Table Alias (p / u) digunakan untuk menyingkat nama tabel pada query JOIN agar lebih ringkas dan menghindari ambiguitas kolom."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Subqueries] #3:",
+            "q": "Pada SQL (INNER JOIN & Relasi Tabel), konsep atau sintaks yang berfungsi untuk merangkai tiga tabel atau lebih (mis. orders → order_items → products) dalam satu query adalah",
             "options": [
-              "Query bersarang di dalam klausa WHERE, FROM, atau SELECT",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Syarat Jumlah & Tipe Kolom",
+              "Multi-Table JOIN",
+              "Materialized View",
+              "Running Total (SUM OVER ORDER BY)"
             ],
-            "a": 0,
-            "explain": "Query bersarang di dalam klausa WHERE, FROM, atau SELECT."
+            "a": 1,
+            "explain": "Multi-Table JOIN digunakan untuk merangkai tiga tabel atau lebih (mis. orders → order_items → products) dalam satu query."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Subqueries] #4:",
+            "q": "Pada SQL (INNER JOIN & Relasi Tabel), konsep atau sintaks yang berfungsi untuk menyebutkan prefiks alias tabel saat kedua tabel memiliki nama kolom identik seperti id adalah",
             "options": [
-              "Query bersarang di dalam klausa WHERE, FROM, atau SELECT",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "RANK() vs DENSE_RANK()",
+              "NTILE(4)",
+              "Qualified Column (u.id)",
+              "Covering Index (INCLUDE)"
             ],
-            "a": 0,
-            "explain": "Query bersarang di dalam klausa WHERE, FROM, atau SELECT."
+            "a": 2,
+            "explain": "Qualified Column (u.id) digunakan untuk menyebutkan prefiks alias tabel saat kedua tabel memiliki nama kolom identik seperti id."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Subqueries] #5:",
+            "q": "Pada SQL (INNER JOIN & Relasi Tabel), konsep atau sintaks yang berfungsi untuk meletakkan syarat penghubung antar tabel di ON dan syarat penyaringan bisnis di WHERE adalah",
             "options": [
-              "Query bersarang di dalam klausa WHERE, FROM, atau SELECT",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Composite Index (a, b)",
+              "Deadlock",
+              "Kapan JSONB vs Kolom Relasional",
+              "Join Condition ON vs WHERE"
             ],
-            "a": 0,
-            "explain": "Query bersarang di dalam klausa WHERE, FROM, atau SELECT."
+            "a": 3,
+            "explain": "Join Condition ON vs WHERE digunakan untuk meletakkan syarat penghubung antar tabel di ON dan syarat penyaringan bisnis di WHERE."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menggabungkan hanya baris yang memiliki pasangan kunci cocok di kedua tabel:",
+            "code": "SELECT * FROM pesanan ___ JOIN users ON pesanan.user_id = users.id;",
+            "accept": [
+              "INNER"
+            ],
+            "explain": "Gunakan INNER untuk menggabungkan hanya baris yang memiliki pasangan kunci cocok di kedua tabel."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Subqueries] #6:",
+            "q": "Apa fungsi utama dari `Table Alias (p / u)` dalam topik INNER JOIN & Relasi Tabel (SQL)?",
             "options": [
-              "Query bersarang di dalam klausa WHERE, FROM, atau SELECT",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menyingkat nama tabel pada query JOIN agar lebih ringkas dan menghindari ambiguitas kolom",
+              "mengembalikan kolom baris yang baru disisipkan (seperti ID auto-increment) di PostgreSQL/SQLite",
+              "menyeragamkan kapitalisasi teks untuk pencarian atau tampilan konsisten",
+              "mengembalikan NULL bila kedua nilai sama — berguna mencegah error pembagian dengan nol"
             ],
             "a": 0,
-            "explain": "Query bersarang di dalam klausa WHERE, FROM, atau SELECT."
+            "explain": "Table Alias (p / u) berperan untuk menyingkat nama tabel pada query JOIN agar lebih ringkas dan menghindari ambiguitas kolom."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Subqueries] #7:",
+            "q": "Apa fungsi utama dari `Multi-Table JOIN` dalam topik INNER JOIN & Relasi Tabel (SQL)?",
             "options": [
-              "Query bersarang di dalam klausa WHERE, FROM, atau SELECT",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menggabungkan SUM(CASE WHEN ...) untuk membuat ringkasan pivot beberapa kategori dalam satu query",
+              "merangkai tiga tabel atau lebih (mis. orders → order_items → products) dalam satu query",
+              "menyebutkan prefiks alias tabel saat kedua tabel memiliki nama kolom identik seperti id",
+              "menggabungkan sebuah tabel dengan dirinya sendiri memakai dua alias berbeda (mis. karyawan & manajer)"
             ],
-            "a": 0,
-            "explain": "Query bersarang di dalam klausa WHERE, FROM, atau SELECT."
+            "a": 1,
+            "explain": "Multi-Table JOIN berperan untuk merangkai tiga tabel atau lebih (mis. orders → order_items → products) dalam satu query."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Subqueries] #8:",
+            "q": "Apa fungsi utama dari `Qualified Column (u.id)` dalam topik INNER JOIN & Relasi Tabel (SQL)?",
             "options": [
-              "Query bersarang di dalam klausa WHERE, FROM, atau SELECT",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menghasilkan perkalian Cartesian seluruh kombinasi pasangan baris dari dua tabel",
+              "menyaring baris berdasarkan himpunan hasil yang dikembalikan query bagian dalam",
+              "menyebutkan prefiks alias tabel saat kedua tabel memiliki nama kolom identik seperti id",
+              "menjalankan iterasi hierarki struktur organisasi atau deret tanggal langsung di SQL"
             ],
-            "a": 0,
-            "explain": "Query bersarang di dalam klausa WHERE, FROM, atau SELECT."
+            "a": 2,
+            "explain": "Qualified Column (u.id) berperan untuk menyebutkan prefiks alias tabel saat kedua tabel memiliki nama kolom identik seperti id."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Subqueries] #9:",
+            "q": "Apa fungsi utama dari `Join Condition ON vs WHERE` dalam topik INNER JOIN & Relasi Tabel (SQL)?",
             "options": [
-              "Query bersarang di dalam klausa WHERE, FROM, atau SELECT",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "CTE dapat direferensikan berulang kali dan membuat struktur query jauh lebih terawat",
+              "semua query yang digabung dengan operator himpunan wajib memiliki jumlah dan tipe kolom kompatibel",
+              "menyimpan hasil query berat secara fisik di disk agar baca laporan instan (perlu REFRESH berkala)",
+              "meletakkan syarat penghubung antar tabel di ON dan syarat penyaringan bisnis di WHERE"
             ],
-            "a": 0,
-            "explain": "Query bersarang di dalam klausa WHERE, FROM, atau SELECT."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Menengah [Subqueries] #10:",
-            "options": [
-              "Query bersarang di dalam klausa WHERE, FROM, atau SELECT",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
-            ],
-            "a": 0,
-            "explain": "Query bersarang di dalam klausa WHERE, FROM, atau SELECT."
+            "a": 3,
+            "explain": "Join Condition ON vs WHERE berperan untuk meletakkan syarat penghubung antar tabel di ON dan syarat penyaringan bisnis di WHERE."
           }
         ]
       },
       {
         "id": "sql-14",
         "level": "Menengah",
-        "title": "SQL Lesson 14",
+        "title": "LEFT, RIGHT & FULL OUTER JOIN",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Menengah [Alias Tabel & Kolom] #1:",
+            "q": "Pada SQL (LEFT, RIGHT & FULL OUTER JOIN), konsep atau sintaks yang berfungsi untuk mempertahankan seluruh baris tabel kiri meski tidak punya pasangan di tabel kanan (diisi NULL) adalah",
             "options": [
-              "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "CHECK & DEFAULT Constraint",
+              "ROW_NUMBER()",
+              "LEFT JOIN",
+              "ROWS BETWEEN 6 PRECEDING AND CURRENT ROW"
             ],
-            "a": 0,
-            "explain": "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi."
+            "a": 2,
+            "explain": "LEFT JOIN digunakan untuk mempertahankan seluruh baris tabel kiri meski tidak punya pasangan di tabel kanan (diisi NULL)."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Alias Tabel & Kolom] #2:",
+            "q": "Pada SQL (LEFT, RIGHT & FULL OUTER JOIN), konsep atau sintaks yang berfungsi untuk menemukan baris di tabel kiri yang sama sekali tidak memiliki relasi di tabel kanan adalah",
             "options": [
-              "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "FIRST_VALUE() & LAST_VALUE()",
+              "Estimasi Rows vs Actual Rows",
+              "SELECT ... FOR UPDATE",
+              "Anti-Join (LEFT JOIN + IS NULL)"
             ],
-            "a": 0,
-            "explain": "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi."
+            "a": 3,
+            "explain": "Anti-Join (LEFT JOIN + IS NULL) digunakan untuk menemukan baris di tabel kiri yang sama sekali tidak memiliki relasi di tabel kanan."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Alias Tabel & Kolom] #3:",
+            "q": "Pada SQL (LEFT, RIGHT & FULL OUTER JOIN), konsep atau sintaks yang berfungsi untuk mempertahankan seluruh baris tabel kanan beserta pasangan yang cocok dari tabel kiri adalah",
             "options": [
-              "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "RIGHT JOIN",
+              "BEGIN, COMMIT & ROLLBACK",
+              "GIN Index pada JSONB",
+              "Audit Logging Perubahan"
             ],
             "a": 0,
-            "explain": "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi."
+            "explain": "RIGHT JOIN digunakan untuk mempertahankan seluruh baris tabel kanan beserta pasangan yang cocok dari tabel kiri."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Alias Tabel & Kolom] #4:",
+            "q": "Pada SQL (LEFT, RIGHT & FULL OUTER JOIN), konsep atau sintaks yang berfungsi untuk menggabungkan seluruh baris dari kedua tabel baik yang berpasangan maupun tidak adalah",
             "options": [
-              "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Row-Level Security (RLS)",
+              "FULL OUTER JOIN",
+              "AND, OR, NOT",
+              "SELECT DISTINCT"
             ],
-            "a": 0,
-            "explain": "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi."
+            "a": 1,
+            "explain": "FULL OUTER JOIN digunakan untuk menggabungkan seluruh baris dari kedua tabel baik yang berpasangan maupun tidak."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Alias Tabel & Kolom] #5:",
+            "q": "Pada SQL (LEFT, RIGHT & FULL OUTER JOIN), konsep atau sintaks yang berfungsi untuk menghasilkan perkalian Cartesian seluruh kombinasi pasangan baris dari dua tabel adalah",
             "options": [
-              "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "LIMIT & OFFSET",
+              "COUNT(DISTINCT kolom)",
+              "CROSS JOIN",
+              "INSERT INTO ... VALUES"
             ],
-            "a": 0,
-            "explain": "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi."
+            "a": 2,
+            "explain": "CROSS JOIN digunakan untuk menghasilkan perkalian Cartesian seluruh kombinasi pasangan baris dari dua tabel."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mempertahankan seluruh baris tabel kiri meski tidak punya pasangan di tabel kanan (diisi NULL):",
+            "code": "SELECT u.nama FROM users u ___ JOIN orders o ON u.id = o.user_id;",
+            "accept": [
+              "LEFT"
+            ],
+            "explain": "Gunakan LEFT untuk mempertahankan seluruh baris tabel kiri meski tidak punya pasangan di tabel kanan (diisi NULL)."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Alias Tabel & Kolom] #6:",
+            "q": "Apa fungsi utama dari `Anti-Join (LEFT JOIN + IS NULL)` dalam topik LEFT, RIGHT & FULL OUTER JOIN (SQL)?",
             "options": [
-              "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menelusuri kedalaman hierarki tak terbatas secara bersih di SQL modern",
+              "merangkai beberapa blok CTE berurutan dipisahkan koma untuk memecah laporan bertahap",
+              "mengembalikan baris dari query pertama yang tidak muncul pada query kedua",
+              "menemukan baris di tabel kiri yang sama sekali tidak memiliki relasi di tabel kanan"
             ],
-            "a": 0,
-            "explain": "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi."
+            "a": 3,
+            "explain": "Anti-Join (LEFT JOIN + IS NULL) berperan untuk menemukan baris di tabel kiri yang sama sekali tidak memiliki relasi di tabel kanan."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Alias Tabel & Kolom] #7:",
+            "q": "Apa fungsi utama dari `RIGHT JOIN` dalam topik LEFT, RIGHT & FULL OUTER JOIN (SQL)?",
             "options": [
-              "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "mempertahankan seluruh baris tabel kanan beserta pasangan yang cocok dari tabel kiri",
+              "mengembalikan hanya baris yang muncul di kedua hasil query sekaligus",
+              "menegakkan aturan nilai kolom (mis. harga >= 0) dan nilai bawaan di level database",
+              "memberi nomor urut unik berurutan 1, 2, 3 pada tiap baris di dalam partisi"
             ],
             "a": 0,
-            "explain": "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi."
+            "explain": "RIGHT JOIN berperan untuk mempertahankan seluruh baris tabel kanan beserta pasangan yang cocok dari tabel kiri."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Alias Tabel & Kolom] #8:",
+            "q": "Apa fungsi utama dari `FULL OUTER JOIN` dalam topik LEFT, RIGHT & FULL OUTER JOIN (SQL)?",
             "options": [
-              "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menghitung agregasi atau peringkat per kelompok tanpa menciutkan jumlah baris hasil",
+              "menggabungkan seluruh baris dari kedua tabel baik yang berpasangan maupun tidak",
+              "mengambil nilai awal dan akhir dalam bingkai (frame) jendela aktif",
+              "ketimpangan besar menandakan statistik tabel usang dan perlu menjalankan perintah ANALYZE"
             ],
-            "a": 0,
-            "explain": "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi."
+            "a": 1,
+            "explain": "FULL OUTER JOIN berperan untuk menggabungkan seluruh baris dari kedua tabel baik yang berpasangan maupun tidak."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Alias Tabel & Kolom] #9:",
+            "q": "Apa fungsi utama dari `CROSS JOIN` dalam topik LEFT, RIGHT & FULL OUTER JOIN (SQL)?",
             "options": [
-              "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "strategi planner menggabungkan tabel besar (Hash Join) vs tabel kecil terindeks (Nested Loop)",
+              "mengelompokkan beberapa perubahan SQL agar atomik — berhasil semua atau batal semua",
+              "menghasilkan perkalian Cartesian seluruh kombinasi pasangan baris dari dua tabel",
+              "mempercepat pencarian kunci dan nilai bersarang di dalam kolom JSONB secara drastis"
             ],
-            "a": 0,
-            "explain": "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Menengah [Alias Tabel & Kolom] #10:",
-            "options": [
-              "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
-            ],
-            "a": 0,
-            "explain": "Menggunakan AS untuk menamai ulang tabel atau kolom agar lebih singkat dan rapi."
+            "a": 2,
+            "explain": "CROSS JOIN berperan untuk menghasilkan perkalian Cartesian seluruh kombinasi pasangan baris dari dua tabel."
           }
         ]
       },
       {
         "id": "sql-15",
         "level": "Menengah",
-        "title": "SQL Lesson 15",
+        "title": "SELF JOIN & Data Hierarki",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Menengah [Ekspresi CASE WHEN] #1:",
+            "q": "Pada SQL (SELF JOIN & Data Hierarki), konsep atau sintaks yang berfungsi untuk menggabungkan sebuah tabel dengan dirinya sendiri memakai dua alias berbeda (mis. karyawan & manajer) adalah",
             "options": [
-              "Percabangan logika kondisional if-else di dalam pernyataan SQL",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "JSONB (PostgreSQL)",
+              "SELF JOIN",
+              "Principle of Least Privilege DB",
+              "Backup Sebelum Migrasi Destruktif"
             ],
-            "a": 0,
-            "explain": "Percabangan logika kondisional if-else di dalam pernyataan SQL."
+            "a": 1,
+            "explain": "SELF JOIN digunakan untuk menggabungkan sebuah tabel dengan dirinya sendiri memakai dua alias berbeda (mis. karyawan & manajer)."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Ekspresi CASE WHEN] #2:",
+            "q": "Pada SQL (SELF JOIN & Data Hierarki), konsep atau sintaks yang berfungsi untuk menyimpan pohon kategori bertingkat di satu tabel dengan referensi ke kolom id sendiri adalah",
             "options": [
-              "Percabangan logika kondisional if-else di dalam pernyataan SQL",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Idempotent Migration",
+              "ORDER BY ... DESC",
+              "Adjacency List (parent_id)",
+              "MIN() & MAX()"
             ],
-            "a": 0,
-            "explain": "Percabangan logika kondisional if-else di dalam pernyataan SQL."
+            "a": 2,
+            "explain": "Adjacency List (parent_id) digunakan untuk menyimpan pohon kategori bertingkat di satu tabel dengan referensi ke kolom id sendiri."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Ekspresi CASE WHEN] #3:",
+            "q": "Pada SQL (SELF JOIN & Data Hierarki), konsep atau sintaks yang berfungsi untuk memakai SELF JOIN untuk menemukan entri duplikat atau pasangan jadwal yang bertabrakan adalah",
             "options": [
-              "Percabangan logika kondisional if-else di dalam pernyataan SQL",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "SUM() & AVG()",
+              "Multi-Column GROUP BY",
+              "UPDATE ... SET ... WHERE",
+              "Membandingkan Baris Berpasangan"
             ],
-            "a": 0,
-            "explain": "Percabangan logika kondisional if-else di dalam pernyataan SQL."
+            "a": 3,
+            "explain": "Membandingkan Baris Berpasangan digunakan untuk memakai SELF JOIN untuk menemukan entri duplikat atau pasangan jadwal yang bertabrakan."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Ekspresi CASE WHEN] #4:",
+            "q": "Pada SQL (SELF JOIN & Data Hierarki), konsep atau sintaks yang berfungsi untuk menghindari galat ambiguitas dengan memberi alias eksplisit seperti e1 dan e2 adalah",
             "options": [
-              "Percabangan logika kondisional if-else di dalam pernyataan SQL",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Alias Wajib pada SELF JOIN",
+              "ON CONFLICT / UPSERT",
+              "CONCAT() / ||",
+              "CAST / ::type"
             ],
             "a": 0,
-            "explain": "Percabangan logika kondisional if-else di dalam pernyataan SQL."
+            "explain": "Alias Wajib pada SELF JOIN digunakan untuk menghindari galat ambiguitas dengan memberi alias eksplisit seperti e1 dan e2."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Ekspresi CASE WHEN] #5:",
+            "q": "Pada SQL (SELF JOIN & Data Hierarki), konsep atau sintaks yang berfungsi untuk menelusuri kedalaman hierarki tak terbatas secara bersih di SQL modern adalah",
             "options": [
-              "Percabangan logika kondisional if-else di dalam pernyataan SQL",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "NULLIF(a, b)",
+              "Recursive CTE (WITH RECURSIVE)",
+              "Join Condition ON vs WHERE",
+              "Adjacency List (parent_id)"
             ],
-            "a": 0,
-            "explain": "Percabangan logika kondisional if-else di dalam pernyataan SQL."
+            "a": 1,
+            "explain": "Recursive CTE (WITH RECURSIVE) digunakan untuk menelusuri kedalaman hierarki tak terbatas secara bersih di SQL modern."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Ekspresi CASE WHEN] #6:",
+            "q": "Apa fungsi utama dari `SELF JOIN` dalam topik SELF JOIN & Data Hierarki (SQL)?",
             "options": [
-              "Percabangan logika kondisional if-else di dalam pernyataan SQL",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menghapus tabel beserta seluruh isinya secara aman tanpa error bila tabel belum ada",
+              "menggabungkan sebuah tabel dengan dirinya sendiri memakai dua alias berbeda (mis. karyawan & manajer)",
+              "view sederhana dari satu tabel tanpa agregasi yang masih dapat menerima operasi UPDATE",
+              "mengintip nilai dari baris berikutnya dalam urutan partisi tanpa perlu SELF JOIN"
             ],
-            "a": 0,
-            "explain": "Percabangan logika kondisional if-else di dalam pernyataan SQL."
+            "a": 1,
+            "explain": "SELF JOIN berperan untuk menggabungkan sebuah tabel dengan dirinya sendiri memakai dua alias berbeda (mis. karyawan & manajer)."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Ekspresi CASE WHEN] #7:",
+            "q": "Apa fungsi utama dari `Adjacency List (parent_id)` dalam topik SELF JOIN & Data Hierarki (SQL)?",
             "options": [
-              "Percabangan logika kondisional if-else di dalam pernyataan SQL",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "mengambil nilai dari baris sebelumnya dalam partisi — ideal untuk menghitung pertumbuhan harian",
+              "menggunakan struktur B-Tree indeks untuk melompat langsung ke baris target jauh lebih cepat",
+              "menyimpan pohon kategori bertingkat di satu tabel dengan referensi ke kolom id sendiri",
+              "mengganti OFFSET besar yang lambat dengan WHERE id > last_id LIMIT 20"
             ],
-            "a": 0,
-            "explain": "Percabangan logika kondisional if-else di dalam pernyataan SQL."
+            "a": 2,
+            "explain": "Adjacency List (parent_id) berperan untuk menyimpan pohon kategori bertingkat di satu tabel dengan referensi ke kolom id sendiri."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Ekspresi CASE WHEN] #8:",
+            "q": "Apa fungsi utama dari `Membandingkan Baris Berpasangan` dalam topik SELF JOIN & Data Hierarki (SQL)?",
             "options": [
-              "Percabangan logika kondisional if-else di dalam pernyataan SQL",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "mengindeks hanya sebagian baris penting (mis. status = 'pending') agar ukuran indeks sangat kecil",
+              "menyimpan data JSON dalam format biner terurai yang mendukung indeks GIN cepat",
+              "memberi akun aplikasi hanya izin SELECT/INSERT/UPDATE/DELETE, bukan hak DROP atau superuser",
+              "memakai SELF JOIN untuk menemukan entri duplikat atau pasangan jadwal yang bertabrakan"
             ],
-            "a": 0,
-            "explain": "Percabangan logika kondisional if-else di dalam pernyataan SQL."
+            "a": 3,
+            "explain": "Membandingkan Baris Berpasangan berperan untuk memakai SELF JOIN untuk menemukan entri duplikat atau pasangan jadwal yang bertabrakan."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Ekspresi CASE WHEN] #9:",
+            "q": "Apa fungsi utama dari `Alias Wajib pada SELF JOIN` dalam topik SELF JOIN & Data Hierarki (SQL)?",
             "options": [
-              "Percabangan logika kondisional if-else di dalam pernyataan SQL",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menghindari galat ambiguitas dengan memberi alias eksplisit seperti e1 dan e2",
+              "menggabungkan input mentah langsung ke string SQL membuka celah kebocoran seluruh database",
+              "menulis skrip migrasi aman (IF NOT EXISTS) agar tidak merusak saat dijalankan ulang",
+              "mengurutkan hasil query dari nilai terbesar atau terbaru ke terkecil"
             ],
             "a": 0,
-            "explain": "Percabangan logika kondisional if-else di dalam pernyataan SQL."
+            "explain": "Alias Wajib pada SELF JOIN berperan untuk menghindari galat ambiguitas dengan memberi alias eksplisit seperti e1 dan e2."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Ekspresi CASE WHEN] #10:",
+            "q": "Apa fungsi utama dari `Recursive CTE (WITH RECURSIVE)` dalam topik SELF JOIN & Data Hierarki (SQL)?",
             "options": [
-              "Percabangan logika kondisional if-else di dalam pernyataan SQL",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "memeriksa kolom kosong karena perbandingan = NULL selalu bernilai UNKNOWN",
+              "menelusuri kedalaman hierarki tak terbatas secara bersih di SQL modern",
+              "menjumlahkan total nilai dan menghitung rata-rata kolom numerik",
+              "membuat agregasi berdasarkan kombinasi dua dimensi seperti tahun dan kategori"
             ],
-            "a": 0,
-            "explain": "Percabangan logika kondisional if-else di dalam pernyataan SQL."
+            "a": 1,
+            "explain": "Recursive CTE (WITH RECURSIVE) berperan untuk menelusuri kedalaman hierarki tak terbatas secara bersih di SQL modern."
           }
         ]
       },
       {
         "id": "sql-16",
         "level": "Menengah",
-        "title": "SQL Lesson 16",
+        "title": "Subquery (Query Bersarang)",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Menengah [Operator UNION vs UNION ALL] #1:",
+            "q": "Pada SQL (Subquery (Query Bersarang)), konsep atau sintaks yang berfungsi untuk subquery yang mengembalikan tepat satu baris dan satu kolom untuk dibandingkan dengan = atau > adalah",
             "options": [
-              "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Scalar Subquery",
+              "HAVING",
+              "RETURNING id",
+              "LOWER() & UPPER()"
             ],
             "a": 0,
-            "explain": "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)."
+            "explain": "Scalar Subquery digunakan untuk subquery yang mengembalikan tepat satu baris dan satu kolom untuk dibandingkan dengan = atau >."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operator UNION vs UNION ALL] #2:",
+            "q": "Pada SQL (Subquery (Query Bersarang)), konsep atau sintaks yang berfungsi untuk menyaring baris berdasarkan himpunan hasil yang dikembalikan query bagian dalam adalah",
             "options": [
-              "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "TRUNCATE TABLE",
+              "WHERE id IN (SELECT ...)",
+              "Conditional Aggregation",
+              "Qualified Column (u.id)"
             ],
-            "a": 0,
-            "explain": "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)."
+            "a": 1,
+            "explain": "WHERE id IN (SELECT ...) digunakan untuk menyaring baris berdasarkan himpunan hasil yang dikembalikan query bagian dalam."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operator UNION vs UNION ALL] #3:",
+            "q": "Pada SQL (Subquery (Query Bersarang)), konsep atau sintaks yang berfungsi untuk memeriksa keberadaan baris terkait secara efisien karena berhenti segera saat 1 kecocokan ditemukan adalah",
             "options": [
-              "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Multi-Table JOIN",
+              "CROSS JOIN",
+              "EXISTS / NOT EXISTS",
+              "WHERE id IN (SELECT ...)"
             ],
-            "a": 0,
-            "explain": "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)."
+            "a": 2,
+            "explain": "EXISTS / NOT EXISTS digunakan untuk memeriksa keberadaan baris terkait secara efisien karena berhenti segera saat 1 kecocokan ditemukan."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operator UNION vs UNION ALL] #4:",
+            "q": "Pada SQL (Subquery (Query Bersarang)), konsep atau sintaks yang berfungsi untuk subquery yang merujuk kolom dari query luar sehingga dievaluasi per baris kandidat adalah",
             "options": [
-              "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Scalar Subquery",
+              "CTE vs Subquery",
+              "Syarat Jumlah & Tipe Kolom",
+              "Correlated Subquery"
             ],
-            "a": 0,
-            "explain": "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)."
+            "a": 3,
+            "explain": "Correlated Subquery digunakan untuk subquery yang merujuk kolom dari query luar sehingga dievaluasi per baris kandidat."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operator UNION vs UNION ALL] #5:",
+            "q": "Pada SQL (Subquery (Query Bersarang)), konsep atau sintaks yang berfungsi untuk memakai hasil subquery sebagai tabel sementara untuk diolah pada query luar adalah",
             "options": [
-              "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Derived Table (FROM (SELECT ...))",
+              "EXCEPT / MINUS",
+              "CREATE VIEW",
+              "RANK() vs DENSE_RANK()"
             ],
             "a": 0,
-            "explain": "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)."
+            "explain": "Derived Table (FROM (SELECT ...)) digunakan untuk memakai hasil subquery sebagai tabel sementara untuk diolah pada query luar."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operator UNION vs UNION ALL] #6:",
+            "q": "Apa fungsi utama dari `Scalar Subquery` dalam topik Subquery (Query Bersarang) (SQL)?",
             "options": [
-              "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "subquery yang mengembalikan tepat satu baris dan satu kolom untuk dibandingkan dengan = atau >",
+              "mengatur keseimbangan antara konsistensi baca dan tingkat paralelisme transaksi",
+              "memisahkan template SQL dari data input user agar karakter kutip tidak dieksekusi sebagai kode",
+              "membangun indeks pada tabel produksi besar tanpa mengunci operasi tulis aplikasi"
             ],
             "a": 0,
-            "explain": "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)."
+            "explain": "Scalar Subquery berperan untuk subquery yang mengembalikan tepat satu baris dan satu kolom untuk dibandingkan dengan = atau >."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operator UNION vs UNION ALL] #7:",
+            "q": "Apa fungsi utama dari `WHERE id IN (SELECT ...)` dalam topik Subquery (Query Bersarang) (SQL)?",
             "options": [
-              "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menambah kolom baru dulu, migrasi data bertahap, baru menghapus kolom lama tanpa downtime",
+              "menyaring baris berdasarkan himpunan hasil yang dikembalikan query bagian dalam",
+              "mencari pola substring pada teks dengan % (banyak karakter) dan _ (satu karakter)",
+              "menghitung jumlah total baris hasil query termasuk baris yang memiliki kolom NULL"
             ],
-            "a": 0,
-            "explain": "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)."
+            "a": 1,
+            "explain": "WHERE id IN (SELECT ...) berperan untuk menyaring baris berdasarkan himpunan hasil yang dikembalikan query bagian dalam."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat memeriksa keberadaan baris terkait secara efisien karena berhenti segera saat 1 kecocokan ditemukan:",
+            "code": "WHERE ___ (SELECT 1 FROM orders o WHERE o.user_id = u.id);",
+            "accept": [
+              "EXISTS"
+            ],
+            "explain": "Gunakan EXISTS untuk memeriksa keberadaan baris terkait secara efisien karena berhenti segera saat 1 kecocokan ditemukan."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operator UNION vs UNION ALL] #8:",
+            "q": "Apa fungsi utama dari `Correlated Subquery` dalam topik Subquery (Query Bersarang) (SQL)?",
             "options": [
-              "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menyalin baris hasil query dari satu tabel langsung ke tabel tujuan",
+              "mengosongkan seluruh isi tabel jauh lebih cepat dari DELETE dan mereset counter auto-increment",
+              "menggabungkan SUM(CASE WHEN ...) untuk membuat ringkasan pivot beberapa kategori dalam satu query",
+              "subquery yang merujuk kolom dari query luar sehingga dievaluasi per baris kandidat"
             ],
-            "a": 0,
-            "explain": "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)."
+            "a": 3,
+            "explain": "Correlated Subquery berperan untuk subquery yang merujuk kolom dari query luar sehingga dievaluasi per baris kandidat."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operator UNION vs UNION ALL] #9:",
+            "q": "Apa fungsi utama dari `Derived Table (FROM (SELECT ...))` dalam topik Subquery (Query Bersarang) (SQL)?",
             "options": [
-              "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "memakai hasil subquery sebagai tabel sementara untuk diolah pada query luar",
+              "membuat percabangan nilai kondisional langsung di dalam query SELECT",
+              "merangkai tiga tabel atau lebih (mis. orders → order_items → products) dalam satu query",
+              "menghasilkan perkalian Cartesian seluruh kombinasi pasangan baris dari dua tabel"
             ],
             "a": 0,
-            "explain": "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Menengah [Operator UNION vs UNION ALL] #10:",
-            "options": [
-              "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
-            ],
-            "a": 0,
-            "explain": "Menggabungkan hasil dua query (UNION menghapus duplikat, UNION ALL mempertahankan semua)."
+            "explain": "Derived Table (FROM (SELECT ...)) berperan untuk memakai hasil subquery sebagai tabel sementara untuk diolah pada query luar."
           }
         ]
       },
       {
         "id": "sql-17",
         "level": "Menengah",
-        "title": "SQL Lesson 17",
+        "title": "CTE (Common Table Expression)",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Menengah [Operasi String SQL] #1:",
+            "q": "Pada SQL (CTE (Common Table Expression)), konsep atau sintaks yang berfungsi untuk mendefinisikan hasil sementara bernama di atas query agar logika kompleks mudah dibaca adalah",
             "options": [
-              "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "RIGHT JOIN",
+              "Recursive CTE (WITH RECURSIVE)",
+              "Multiple CTEs",
+              "WITH cte_name AS (...)"
             ],
-            "a": 0,
-            "explain": "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING."
+            "a": 3,
+            "explain": "WITH cte_name AS (...) digunakan untuk mendefinisikan hasil sementara bernama di atas query agar logika kompleks mudah dibaca."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operasi String SQL] #2:",
+            "q": "Pada SQL (CTE (Common Table Expression)), konsep atau sintaks yang berfungsi untuk merangkai beberapa blok CTE berurutan dipisahkan koma untuk memecah laporan bertahap adalah",
             "options": [
-              "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Multiple CTEs",
+              "WITH cte_name AS (...)",
+              "INTERSECT",
+              "CHECK & DEFAULT Constraint"
             ],
             "a": 0,
-            "explain": "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING."
+            "explain": "Multiple CTEs digunakan untuk merangkai beberapa blok CTE berurutan dipisahkan koma untuk memecah laporan bertahap."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operasi String SQL] #3:",
+            "q": "Pada SQL (CTE (Common Table Expression)), konsep atau sintaks yang berfungsi untuk CTE dapat direferensikan berulang kali dan membuat struktur query jauh lebih terawat adalah",
             "options": [
-              "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "PRIMARY KEY & FOREIGN KEY",
+              "CTE vs Subquery",
+              "OVER (PARTITION BY ...)",
+              "FIRST_VALUE() & LAST_VALUE()"
             ],
-            "a": 0,
-            "explain": "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING."
+            "a": 1,
+            "explain": "CTE vs Subquery digunakan untuk CTE dapat direferensikan berulang kali dan membuat struktur query jauh lebih terawat."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operasi String SQL] #4:",
+            "q": "Pada SQL (CTE (Common Table Expression)), konsep atau sintaks yang berfungsi untuk menjalankan iterasi hierarki struktur organisasi atau deret tanggal langsung di SQL adalah",
             "options": [
-              "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "LEAD(kolom, 1)",
+              "Hash Join vs Nested Loop",
+              "WITH RECURSIVE",
+              "BEGIN, COMMIT & ROLLBACK"
             ],
-            "a": 0,
-            "explain": "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING."
+            "a": 2,
+            "explain": "WITH RECURSIVE digunakan untuk menjalankan iterasi hierarki struktur organisasi atau deret tanggal langsung di SQL."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operasi String SQL] #5:",
+            "q": "Pada SQL (CTE (Common Table Expression)), konsep atau sintaks yang berfungsi untuk optimasi planner SQL modern yang menggabungkan CTE agar tetap memanfaatkan indeks tabel adalah",
             "options": [
-              "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Keyset Pagination (Seek Method)",
+              "Operator -> dan ->>",
+              "Row-Level Security (RLS)",
+              "Materialized vs Inlined CTE"
             ],
-            "a": 0,
-            "explain": "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING."
+            "a": 3,
+            "explain": "Materialized vs Inlined CTE digunakan untuk optimasi planner SQL modern yang menggabungkan CTE agar tetap memanfaatkan indeks tabel."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mendefinisikan hasil sementara bernama di atas query agar logika kompleks mudah dibaca:",
+            "code": "___ ringkasan AS (SELECT user_id, COUNT(*) c FROM orders GROUP BY user_id) SELECT * FROM ringkasan;",
+            "accept": [
+              "WITH"
+            ],
+            "explain": "Gunakan WITH untuk mendefinisikan hasil sementara bernama di atas query agar logika kompleks mudah dibaca."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operasi String SQL] #6:",
+            "q": "Apa fungsi utama dari `Multiple CTEs` dalam topik CTE (Common Table Expression) (SQL)?",
             "options": [
-              "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "merangkai beberapa blok CTE berurutan dipisahkan koma untuk memecah laporan bertahap",
+              "menjalankan UPDATE atau DELETE tanpa WHERE akan mengubah atau menghapus seluruh isi tabel",
+              "memotong atau mengekstrak bagian tahun, bulan, atau hari untuk laporan berkala",
+              "menyingkat nama tabel pada query JOIN agar lebih ringkas dan menghindari ambiguitas kolom"
             ],
             "a": 0,
-            "explain": "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING."
+            "explain": "Multiple CTEs berperan untuk merangkai beberapa blok CTE berurutan dipisahkan koma untuk memecah laporan bertahap."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operasi String SQL] #7:",
+            "q": "Apa fungsi utama dari `CTE vs Subquery` dalam topik CTE (Common Table Expression) (SQL)?",
             "options": [
-              "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menggabungkan hanya baris yang memiliki pasangan kunci cocok di kedua tabel",
+              "CTE dapat direferensikan berulang kali dan membuat struktur query jauh lebih terawat",
+              "mempertahankan seluruh baris tabel kanan beserta pasangan yang cocok dari tabel kiri",
+              "menelusuri kedalaman hierarki tak terbatas secara bersih di SQL modern"
             ],
-            "a": 0,
-            "explain": "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING."
+            "a": 1,
+            "explain": "CTE vs Subquery berperan untuk CTE dapat direferensikan berulang kali dan membuat struktur query jauh lebih terawat."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operasi String SQL] #8:",
+            "q": "Apa fungsi utama dari `WITH RECURSIVE` dalam topik CTE (Common Table Expression) (SQL)?",
             "options": [
-              "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menghindari galat ambiguitas dengan memberi alias eksplisit seperti e1 dan e2",
+              "mendefinisikan hasil sementara bernama di atas query agar logika kompleks mudah dibaca",
+              "menjalankan iterasi hierarki struktur organisasi atau deret tanggal langsung di SQL",
+              "mengembalikan hanya baris yang muncul di kedua hasil query sekaligus"
             ],
-            "a": 0,
-            "explain": "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING."
+            "a": 2,
+            "explain": "WITH RECURSIVE berperan untuk menjalankan iterasi hierarki struktur organisasi atau deret tanggal langsung di SQL."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Operasi String SQL] #9:",
+            "q": "Apa fungsi utama dari `Materialized vs Inlined CTE` dalam topik CTE (Common Table Expression) (SQL)?",
             "options": [
-              "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menggabungkan hasil dua query sekaligus menghapus baris duplikat secara otomatis",
+              "menjamin identitas unik tiap baris dan integritas rujukan antar tabel relasional",
+              "menghitung agregasi atau peringkat per kelompok tanpa menciutkan jumlah baris hasil",
+              "optimasi planner SQL modern yang menggabungkan CTE agar tetap memanfaatkan indeks tabel"
             ],
-            "a": 0,
-            "explain": "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Menengah [Operasi String SQL] #10:",
-            "options": [
-              "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
-            ],
-            "a": 0,
-            "explain": "Fungsi manipulasi teks seperti CONCAT, UPPER, LOWER, dan SUBSTRING."
+            "a": 3,
+            "explain": "Materialized vs Inlined CTE berperan untuk optimasi planner SQL modern yang menggabungkan CTE agar tetap memanfaatkan indeks tabel."
           }
         ]
       },
       {
         "id": "sql-18",
         "level": "Menengah",
-        "title": "SQL Lesson 18",
+        "title": "UNION, INTERSECT & EXCEPT",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Menengah [Fungsi Tanggal & Waktu] #1:",
+            "q": "Pada SQL (UNION, INTERSECT & EXCEPT), konsep atau sintaks yang berfungsi untuk menggabungkan hasil dua query secara vertikal tanpa biaya penghapusan duplikat (lebih cepat) adalah",
             "options": [
-              "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "REFRESH MATERIALIZED VIEW",
+              "LAG(kolom, 1)",
+              "UNION ALL",
+              "Index Scan & Index Only Scan"
             ],
-            "a": 0,
-            "explain": "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu."
+            "a": 2,
+            "explain": "UNION ALL digunakan untuk menggabungkan hasil dua query secara vertikal tanpa biaya penghapusan duplikat (lebih cepat)."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Fungsi Tanggal & Waktu] #2:",
+            "q": "Pada SQL (UNION, INTERSECT & EXCEPT), konsep atau sintaks yang berfungsi untuk menggabungkan hasil dua query sekaligus menghapus baris duplikat secara otomatis adalah",
             "options": [
-              "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Seq Scan (Full Table Scan)",
+              "Partial Index (WHERE ...)",
+              "JSONB (PostgreSQL)",
+              "UNION"
             ],
-            "a": 0,
-            "explain": "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu."
+            "a": 3,
+            "explain": "UNION digunakan untuk menggabungkan hasil dua query sekaligus menghapus baris duplikat secara otomatis."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Fungsi Tanggal & Waktu] #3:",
+            "q": "Pada SQL (UNION, INTERSECT & EXCEPT), konsep atau sintaks yang berfungsi untuk mengembalikan hanya baris yang muncul di kedua hasil query sekaligus adalah",
             "options": [
-              "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "INTERSECT",
+              "MVCC (Multi-Version Concurrency Control)",
+              "Bahaya String Concatenation",
+              "Idempotent Migration"
             ],
             "a": 0,
-            "explain": "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu."
+            "explain": "INTERSECT digunakan untuk mengembalikan hanya baris yang muncul di kedua hasil query sekaligus."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Fungsi Tanggal & Waktu] #4:",
+            "q": "Pada SQL (UNION, INTERSECT & EXCEPT), konsep atau sintaks yang berfungsi untuk mengembalikan baris dari query pertama yang tidak muncul pada query kedua adalah",
             "options": [
-              "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "CREATE INDEX CONCURRENTLY",
+              "EXCEPT / MINUS",
+              "IS NULL / IS NOT NULL",
+              "SUM() & AVG()"
             ],
-            "a": 0,
-            "explain": "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu."
+            "a": 1,
+            "explain": "EXCEPT / MINUS digunakan untuk mengembalikan baris dari query pertama yang tidak muncul pada query kedua."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Fungsi Tanggal & Waktu] #5:",
+            "q": "Pada SQL (UNION, INTERSECT & EXCEPT), konsep atau sintaks yang berfungsi untuk semua query yang digabung dengan operator himpunan wajib memiliki jumlah dan tipe kolom kompatibel adalah",
             "options": [
-              "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "COUNT(*)",
+              "WHERE vs HAVING",
+              "Syarat Jumlah & Tipe Kolom",
+              "ON CONFLICT / UPSERT"
             ],
-            "a": 0,
-            "explain": "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu."
+            "a": 2,
+            "explain": "Syarat Jumlah & Tipe Kolom digunakan untuk semua query yang digabung dengan operator himpunan wajib memiliki jumlah dan tipe kolom kompatibel."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menggabungkan hasil dua query secara vertikal tanpa biaya penghapusan duplikat (lebih cepat):",
+            "code": "SELECT email FROM siswa ___ ALL SELECT email FROM guru;",
+            "accept": [
+              "UNION"
+            ],
+            "explain": "Gunakan UNION untuk menggabungkan hasil dua query secara vertikal tanpa biaya penghapusan duplikat (lebih cepat)."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Fungsi Tanggal & Waktu] #6:",
+            "q": "Apa fungsi utama dari `UNION` dalam topik UNION, INTERSECT & EXCEPT (SQL)?",
             "options": [
-              "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "subquery yang merujuk kolom dari query luar sehingga dievaluasi per baris kandidat",
+              "menggabungkan hasil dua query secara vertikal tanpa biaya penghapusan duplikat (lebih cepat)",
+              "menghapus tabel beserta seluruh isinya secara aman tanpa error bila tabel belum ada",
+              "menggabungkan hasil dua query sekaligus menghapus baris duplikat secara otomatis"
             ],
-            "a": 0,
-            "explain": "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu."
+            "a": 3,
+            "explain": "UNION berperan untuk menggabungkan hasil dua query sekaligus menghapus baris duplikat secara otomatis."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Fungsi Tanggal & Waktu] #7:",
+            "q": "Apa fungsi utama dari `INTERSECT` dalam topik UNION, INTERSECT & EXCEPT (SQL)?",
             "options": [
-              "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "mengembalikan hanya baris yang muncul di kedua hasil query sekaligus",
+              "menambahkan kolom baru ke tabel yang sudah ada tanpa kehilangan data lama",
+              "memperbarui snapshot data Materialized View ketika data tabel sumber berubah",
+              "mengambil nilai dari baris sebelumnya dalam partisi — ideal untuk menghitung pertumbuhan harian"
             ],
             "a": 0,
-            "explain": "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu."
+            "explain": "INTERSECT berperan untuk mengembalikan hanya baris yang muncul di kedua hasil query sekaligus."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Fungsi Tanggal & Waktu] #8:",
+            "q": "Apa fungsi utama dari `EXCEPT / MINUS` dalam topik UNION, INTERSECT & EXCEPT (SQL)?",
             "options": [
-              "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menggabungkan ROW_NUMBER() di CTE lalu WHERE rn <= 3 untuk mengambil 3 item teratas per kategori",
+              "mengembalikan baris dari query pertama yang tidak muncul pada query kedua",
+              "membaca seluruh baris tabel satu per satu — lambat pada tabel jutaan baris bila kurang indeks",
+              "mengindeks hanya sebagian baris penting (mis. status = 'pending') agar ukuran indeks sangat kecil"
             ],
-            "a": 0,
-            "explain": "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu."
+            "a": 1,
+            "explain": "EXCEPT / MINUS berperan untuk mengembalikan baris dari query pertama yang tidak muncul pada query kedua."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Fungsi Tanggal & Waktu] #9:",
+            "q": "Apa fungsi utama dari `Syarat Jumlah & Tipe Kolom` dalam topik UNION, INTERSECT & EXCEPT (SQL)?",
             "options": [
-              "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menulis filter seperti tgl >= '2026-01-01' alih-alih YEAR(tgl) = 2026 agar indeks tetap terpakai",
+              "memungkinkan pembacaan tidak memblokir penulisan dengan menyimpan versi snapshot baris",
+              "semua query yang digabung dengan operator himpunan wajib memiliki jumlah dan tipe kolom kompatibel",
+              "menggabungkan input mentah langsung ke string SQL membuka celah kebocoran seluruh database"
             ],
-            "a": 0,
-            "explain": "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Menengah [Fungsi Tanggal & Waktu] #10:",
-            "options": [
-              "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
-            ],
-            "a": 0,
-            "explain": "Operasi NOW(), DATE(), EXTRACT() dan perbandingan interval waktu."
+            "a": 2,
+            "explain": "Syarat Jumlah & Tipe Kolom berperan untuk semua query yang digabung dengan operator himpunan wajib memiliki jumlah dan tipe kolom kompatibel."
           }
         ]
       },
       {
         "id": "sql-19",
         "level": "Menengah",
-        "title": "SQL Lesson 19",
+        "title": "DDL: CREATE, ALTER & DROP TABLE",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Menengah [Klausa DISTINCT] #1:",
+            "q": "Pada SQL (DDL: CREATE, ALTER & DROP TABLE), konsep atau sintaks yang berfungsi untuk mendefinisikan struktur tabel baru beserta kolom, tipe data, dan constraint adalah",
             "options": [
-              "Menghilangkan baris duplikat dari kolom yang dipilih",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Kapan JSONB vs Kolom Relasional",
+              "CREATE TABLE",
+              "Expand-and-Contract Pattern",
+              "LIKE & Wildcard (%)"
             ],
-            "a": 0,
-            "explain": "Menghilangkan baris duplikat dari kolom yang dipilih."
+            "a": 1,
+            "explain": "CREATE TABLE digunakan untuk mendefinisikan struktur tabel baru beserta kolom, tipe data, dan constraint."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Klausa DISTINCT] #2:",
+            "q": "Pada SQL (DDL: CREATE, ALTER & DROP TABLE), konsep atau sintaks yang berfungsi untuk menambahkan kolom baru ke tabel yang sudah ada tanpa kehilangan data lama adalah",
             "options": [
-              "Menghilangkan baris duplikat dari kolom yang dipilih",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "IN (...)",
+              "NULLS LAST / FIRST",
+              "ALTER TABLE ADD COLUMN",
+              "HAVING"
             ],
-            "a": 0,
-            "explain": "Menghilangkan baris duplikat dari kolom yang dipilih."
+            "a": 2,
+            "explain": "ALTER TABLE ADD COLUMN digunakan untuk menambahkan kolom baru ke tabel yang sudah ada tanpa kehilangan data lama."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Klausa DISTINCT] #3:",
+            "q": "Pada SQL (DDL: CREATE, ALTER & DROP TABLE), konsep atau sintaks yang berfungsi untuk menghapus tabel beserta seluruh isinya secara aman tanpa error bila tabel belum ada adalah",
             "options": [
-              "Menghilangkan baris duplikat dari kolom yang dipilih",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "GROUP BY",
+              "INSERT INTO ... SELECT",
+              "TRUNCATE TABLE",
+              "DROP TABLE IF EXISTS"
             ],
-            "a": 0,
-            "explain": "Menghilangkan baris duplikat dari kolom yang dipilih."
+            "a": 3,
+            "explain": "DROP TABLE IF EXISTS digunakan untuk menghapus tabel beserta seluruh isinya secara aman tanpa error bila tabel belum ada."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Klausa DISTINCT] #4:",
+            "q": "Pada SQL (DDL: CREATE, ALTER & DROP TABLE), konsep atau sintaks yang berfungsi untuk menjamin identitas unik tiap baris dan integritas rujukan antar tabel relasional adalah",
             "options": [
-              "Menghilangkan baris duplikat dari kolom yang dipilih",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "PRIMARY KEY & FOREIGN KEY",
+              "Soft Delete (deleted_at)",
+              "CASE WHEN ... THEN ... ELSE ... END",
+              "Multi-Table JOIN"
             ],
             "a": 0,
-            "explain": "Menghilangkan baris duplikat dari kolom yang dipilih."
+            "explain": "PRIMARY KEY & FOREIGN KEY digunakan untuk menjamin identitas unik tiap baris dan integritas rujukan antar tabel relasional."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Klausa DISTINCT] #5:",
+            "q": "Pada SQL (DDL: CREATE, ALTER & DROP TABLE), konsep atau sintaks yang berfungsi untuk menegakkan aturan nilai kolom (mis. harga >= 0) dan nilai bawaan di level database adalah",
             "options": [
-              "Menghilangkan baris duplikat dari kolom yang dipilih",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Table Alias (p / u)",
+              "CHECK & DEFAULT Constraint",
+              "FULL OUTER JOIN",
+              "Scalar Subquery"
             ],
-            "a": 0,
-            "explain": "Menghilangkan baris duplikat dari kolom yang dipilih."
+            "a": 1,
+            "explain": "CHECK & DEFAULT Constraint digunakan untuk menegakkan aturan nilai kolom (mis. harga >= 0) dan nilai bawaan di level database."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mendefinisikan struktur tabel baru beserta kolom, tipe data, dan constraint:",
+            "code": "___ TABLE buku (id INT PRIMARY KEY, judul VARCHAR(100));",
+            "accept": [
+              "CREATE"
+            ],
+            "explain": "Gunakan CREATE untuk mendefinisikan struktur tabel baru beserta kolom, tipe data, dan constraint."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menambahkan kolom baru ke tabel yang sudah ada tanpa kehilangan data lama:",
+            "code": "___ TABLE users ADD COLUMN bio TEXT;",
+            "accept": [
+              "ALTER"
+            ],
+            "explain": "Gunakan ALTER untuk menambahkan kolom baru ke tabel yang sudah ada tanpa kehilangan data lama."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Klausa DISTINCT] #6:",
+            "q": "Apa fungsi utama dari `DROP TABLE IF EXISTS` dalam topik DDL: CREATE, ALTER & DROP TABLE (SQL)?",
             "options": [
-              "Menghilangkan baris duplikat dari kolom yang dipilih",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "kebuntuan ketika dua transaksi saling menunggu kunci satu sama lain sehingga satu dibatalkan DB",
+              "memakai JSONB untuk atribut opsional dinamis dan kolom biasa untuk data inti yang sering di-JOIN",
+              "menambah kolom baru dulu, migrasi data bertahap, baru menghapus kolom lama tanpa downtime",
+              "menghapus tabel beserta seluruh isinya secara aman tanpa error bila tabel belum ada"
             ],
-            "a": 0,
-            "explain": "Menghilangkan baris duplikat dari kolom yang dipilih."
+            "a": 3,
+            "explain": "DROP TABLE IF EXISTS berperan untuk menghapus tabel beserta seluruh isinya secara aman tanpa error bila tabel belum ada."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Klausa DISTINCT] #7:",
+            "q": "Apa fungsi utama dari `PRIMARY KEY & FOREIGN KEY` dalam topik DDL: CREATE, ALTER & DROP TABLE (SQL)?",
             "options": [
-              "Menghilangkan baris duplikat dari kolom yang dipilih",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menjamin identitas unik tiap baris dan integritas rujukan antar tabel relasional",
+              "mencatat setiap perubahan DDL dalam berkas bernomor urut di Git agar reprodusibel",
+              "mencocokkan nilai kolom terhadap daftar beberapa kandidat sekaligus",
+              "mengatur posisi nilai kosong agar tampil di awal atau akhir urutan hasil"
             ],
             "a": 0,
-            "explain": "Menghilangkan baris duplikat dari kolom yang dipilih."
+            "explain": "PRIMARY KEY & FOREIGN KEY berperan untuk menjamin identitas unik tiap baris dan integritas rujukan antar tabel relasional."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Klausa DISTINCT] #8:",
+            "q": "Apa fungsi utama dari `CHECK & DEFAULT Constraint` dalam topik DDL: CREATE, ALTER & DROP TABLE (SQL)?",
             "options": [
-              "Menghilangkan baris duplikat dari kolom yang dipilih",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "mengurutkan berdasarkan kolom utama lalu kolom kedua sebagai pemecah seri",
+              "menegakkan aturan nilai kolom (mis. harga >= 0) dan nilai bawaan di level database",
+              "mengelompokkan baris bernilai sama agar fungsi agregasi dihitung per kelompok",
+              "menyalin baris hasil query dari satu tabel langsung ke tabel tujuan"
             ],
-            "a": 0,
-            "explain": "Menghilangkan baris duplikat dari kolom yang dipilih."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Menengah [Klausa DISTINCT] #9:",
-            "options": [
-              "Menghilangkan baris duplikat dari kolom yang dipilih",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
-            ],
-            "a": 0,
-            "explain": "Menghilangkan baris duplikat dari kolom yang dipilih."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Menengah [Klausa DISTINCT] #10:",
-            "options": [
-              "Menghilangkan baris duplikat dari kolom yang dipilih",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
-            ],
-            "a": 0,
-            "explain": "Menghilangkan baris duplikat dari kolom yang dipilih."
+            "a": 1,
+            "explain": "CHECK & DEFAULT Constraint berperan untuk menegakkan aturan nilai kolom (mis. harga >= 0) dan nilai bawaan di level database."
           }
         ]
       },
       {
         "id": "sql-20",
         "level": "Menengah",
-        "title": "SQL Lesson 20",
+        "title": "Views & Materialized Views",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Menengah [Pembaruan Data UPDATE & DELETE] #1:",
+            "q": "Pada SQL (Views & Materialized Views), konsep atau sintaks yang berfungsi untuk menyimpan query SELECT kompleks sebagai tabel virtual yang selalu menampilkan data terbaru adalah",
             "options": [
-              "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "CREATE VIEW",
+              "INSERT INTO ... VALUES",
+              "Bahaya Lupa WHERE",
+              "DATE_TRUNC / EXTRACT"
             ],
             "a": 0,
-            "explain": "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE."
+            "explain": "CREATE VIEW digunakan untuk menyimpan query SELECT kompleks sebagai tabel virtual yang selalu menampilkan data terbaru."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Pembaruan Data UPDATE & DELETE] #2:",
+            "q": "Pada SQL (Views & Materialized Views), konsep atau sintaks yang berfungsi untuk menyimpan hasil query berat secara fisik di disk agar baca laporan instan (perlu REFRESH berkala) adalah",
             "options": [
-              "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "CURRENT_DATE / NOW()",
+              "Materialized View",
+              "INNER JOIN ... ON",
+              "RIGHT JOIN"
             ],
-            "a": 0,
-            "explain": "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE."
+            "a": 1,
+            "explain": "Materialized View digunakan untuk menyimpan hasil query berat secara fisik di disk agar baca laporan instan (perlu REFRESH berkala)."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Pembaruan Data UPDATE & DELETE] #3:",
+            "q": "Pada SQL (Views & Materialized Views), konsep atau sintaks yang berfungsi untuk membatasi akses kolom sensitif (seperti password_hash) dengan memberi izin hanya ke View adalah",
             "options": [
-              "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Anti-Join (LEFT JOIN + IS NULL)",
+              "Alias Wajib pada SELF JOIN",
+              "Abstraksi Keamanan View",
+              "WITH cte_name AS (...)"
             ],
-            "a": 0,
-            "explain": "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE."
+            "a": 2,
+            "explain": "Abstraksi Keamanan View digunakan untuk membatasi akses kolom sensitif (seperti password_hash) dengan memberi izin hanya ke View."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Pembaruan Data UPDATE & DELETE] #4:",
+            "q": "Pada SQL (Views & Materialized Views), konsep atau sintaks yang berfungsi untuk memperbarui snapshot data Materialized View ketika data tabel sumber berubah adalah",
             "options": [
-              "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Derived Table (FROM (SELECT ...))",
+              "UNION",
+              "PRIMARY KEY & FOREIGN KEY",
+              "REFRESH MATERIALIZED VIEW"
             ],
-            "a": 0,
-            "explain": "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE."
+            "a": 3,
+            "explain": "REFRESH MATERIALIZED VIEW digunakan untuk memperbarui snapshot data Materialized View ketika data tabel sumber berubah."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Pembaruan Data UPDATE & DELETE] #5:",
+            "q": "Pada SQL (Views & Materialized Views), konsep atau sintaks yang berfungsi untuk view sederhana dari satu tabel tanpa agregasi yang masih dapat menerima operasi UPDATE adalah",
             "options": [
-              "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "Updatable View",
+              "DROP TABLE IF EXISTS",
+              "LEAD(kolom, 1)",
+              "Hash Join vs Nested Loop"
             ],
             "a": 0,
-            "explain": "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE."
+            "explain": "Updatable View digunakan untuk view sederhana dari satu tabel tanpa agregasi yang masih dapat menerima operasi UPDATE."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menyimpan query SELECT kompleks sebagai tabel virtual yang selalu menampilkan data terbaru:",
+            "code": "CREATE ___ user_aktif AS SELECT id, nama FROM users WHERE aktif = 1;",
+            "accept": [
+              "VIEW"
+            ],
+            "explain": "Gunakan VIEW untuk menyimpan query SELECT kompleks sebagai tabel virtual yang selalu menampilkan data terbaru."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Pembaruan Data UPDATE & DELETE] #6:",
+            "q": "Apa fungsi utama dari `Materialized View` dalam topik Views & Materialized Views (SQL)?",
             "options": [
-              "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menggabungkan beberapa syarat filter baris di dalam klausa WHERE",
+              "menyimpan hasil query berat secara fisik di disk agar baca laporan instan (perlu REFRESH berkala)",
+              "menghilangkan baris duplikat pada kombinasi kolom hasil query",
+              "memberi nama kolom hasil perhitungan yang mudah dibaca aplikasi"
             ],
-            "a": 0,
-            "explain": "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE."
+            "a": 1,
+            "explain": "Materialized View berperan untuk menyimpan hasil query berat secara fisik di disk agar baca laporan instan (perlu REFRESH berkala)."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Pembaruan Data UPDATE & DELETE] #7:",
+            "q": "Apa fungsi utama dari `Abstraksi Keamanan View` dalam topik Views & Materialized Views (SQL)?",
             "options": [
-              "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menghitung banyaknya nilai unik tak berulang di dalam suatu kolom",
+              "menambahkan satu atau beberapa baris data baru ke dalam tabel",
+              "membatasi akses kolom sensitif (seperti password_hash) dengan memberi izin hanya ke View",
+              "menjalankan UPDATE atau DELETE tanpa WHERE akan mengubah atau menghapus seluruh isi tabel"
             ],
-            "a": 0,
-            "explain": "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE."
+            "a": 2,
+            "explain": "Abstraksi Keamanan View berperan untuk membatasi akses kolom sensitif (seperti password_hash) dengan memberi izin hanya ke View."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Pembaruan Data UPDATE & DELETE] #8:",
+            "q": "Apa fungsi utama dari `REFRESH MATERIALIZED VIEW` dalam topik Views & Materialized Views (SQL)?",
             "options": [
-              "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "menghapus baris tertentu dari tabel tanpa merusak struktur tabelnya",
+              "mengambil tanggal atau timestamp waktu server database saat query dieksekusi",
+              "menggabungkan hanya baris yang memiliki pasangan kunci cocok di kedua tabel",
+              "memperbarui snapshot data Materialized View ketika data tabel sumber berubah"
             ],
-            "a": 0,
-            "explain": "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE."
+            "a": 3,
+            "explain": "REFRESH MATERIALIZED VIEW berperan untuk memperbarui snapshot data Materialized View ketika data tabel sumber berubah."
           },
           {
             "type": "mc",
-            "q": "SQL Menengah [Pembaruan Data UPDATE & DELETE] #9:",
+            "q": "Apa fungsi utama dari `Updatable View` dalam topik Views & Materialized Views (SQL)?",
             "options": [
-              "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
+              "view sederhana dari satu tabel tanpa agregasi yang masih dapat menerima operasi UPDATE",
+              "berhenti pada kondisi WHEN pertama yang bernilai benar dari atas ke bawah",
+              "menemukan baris di tabel kiri yang sama sekali tidak memiliki relasi di tabel kanan",
+              "menghindari galat ambiguitas dengan memberi alias eksplisit seperti e1 dan e2"
             ],
             "a": 0,
-            "explain": "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Menengah [Pembaruan Data UPDATE & DELETE] #10:",
-            "options": [
-              "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE",
-              "Membuat server HTTP",
-              "Manipulasi DOM",
-              "Styling font"
-            ],
-            "a": 0,
-            "explain": "Memodifikasi atau menghapus record data dengan proteksi klausa WHERE."
+            "explain": "Updatable View berperan untuk view sederhana dari satu tabel tanpa agregasi yang masih dapat menerima operasi UPDATE."
           }
         ]
       },
@@ -2729,1030 +2651,1018 @@ const CONTENT_SQL = [
               "ROLLBACK",
               "rollback"
             ],
-            "explain": "ROLLBACK."
+            "explain": "Jawaban yang tepat adalah ROLLBACK sesuai konsep Index & Performa di SQL."
           }
         ]
       },
       {
         "id": "sql-23",
         "level": "Advance",
-        "title": "SQL Lesson 23",
+        "title": "Window Functions Dasar",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Advance [EXPLAIN ANALYZE] #1:",
+            "q": "Pada SQL (Window Functions Dasar), konsep atau sintaks yang berfungsi untuk menghitung agregasi atau peringkat per kelompok tanpa menciutkan jumlah baris hasil adalah",
             "options": [
-              "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Row-Level Security (RLS)",
+              "OVER (PARTITION BY ...)",
+              "AND, OR, NOT",
+              "SELECT DISTINCT"
             ],
-            "a": 0,
-            "explain": "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database."
+            "a": 1,
+            "explain": "OVER (PARTITION BY ...) digunakan untuk menghitung agregasi atau peringkat per kelompok tanpa menciutkan jumlah baris hasil."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [EXPLAIN ANALYZE] #2:",
+            "q": "Pada SQL (Window Functions Dasar), konsep atau sintaks yang berfungsi untuk memberi nomor urut unik berurutan 1, 2, 3 pada tiap baris di dalam partisi adalah",
             "options": [
-              "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "LIMIT & OFFSET",
+              "COUNT(DISTINCT kolom)",
+              "ROW_NUMBER()",
+              "INSERT INTO ... VALUES"
             ],
-            "a": 0,
-            "explain": "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database."
+            "a": 2,
+            "explain": "ROW_NUMBER() digunakan untuk memberi nomor urut unik berurutan 1, 2, 3 pada tiap baris di dalam partisi."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [EXPLAIN ANALYZE] #3:",
+            "q": "Pada SQL (Window Functions Dasar), konsep atau sintaks yang berfungsi untuk RANK melompati nomor setelah seri (1,1,3), sedangkan DENSE_RANK berurutan (1,1,2) adalah",
             "options": [
-              "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Aturan Kolom SELECT",
+              "DELETE FROM ... WHERE",
+              "CURRENT_DATE / NOW()",
+              "RANK() vs DENSE_RANK()"
             ],
-            "a": 0,
-            "explain": "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database."
+            "a": 3,
+            "explain": "RANK() vs DENSE_RANK() digunakan untuk RANK melompati nomor setelah seri (1,1,3), sedangkan DENSE_RANK berurutan (1,1,2)."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [EXPLAIN ANALYZE] #4:",
+            "q": "Pada SQL (Window Functions Dasar), konsep atau sintaks yang berfungsi untuk menghitung akumulasi kumulatif dari baris pertama hingga baris saat ini adalah",
             "options": [
-              "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Running Total (SUM OVER ORDER BY)",
+              "COALESCE(a, b)",
+              "Urutan Evaluasi CASE",
+              "Anti-Join (LEFT JOIN + IS NULL)"
             ],
             "a": 0,
-            "explain": "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database."
+            "explain": "Running Total (SUM OVER ORDER BY) digunakan untuk menghitung akumulasi kumulatif dari baris pertama hingga baris saat ini."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [EXPLAIN ANALYZE] #5:",
+            "q": "Pada SQL (Window Functions Dasar), konsep atau sintaks yang berfungsi untuk menggabungkan ROW_NUMBER() di CTE lalu WHERE rn <= 3 untuk mengambil 3 item teratas per kategori adalah",
             "options": [
-              "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "LEFT JOIN",
+              "Top-N per Group",
+              "Membandingkan Baris Berpasangan",
+              "Derived Table (FROM (SELECT ...))"
             ],
-            "a": 0,
-            "explain": "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database."
+            "a": 1,
+            "explain": "Top-N per Group digunakan untuk menggabungkan ROW_NUMBER() di CTE lalu WHERE rn <= 3 untuk mengambil 3 item teratas per kategori."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menghitung agregasi atau peringkat per kelompok tanpa menciutkan jumlah baris hasil:",
+            "code": "SELECT nama, SUM(nilai) ___ (PARTITION BY kelas) FROM siswa;",
+            "accept": [
+              "OVER"
+            ],
+            "explain": "Gunakan OVER untuk menghitung agregasi atau peringkat per kelompok tanpa menciutkan jumlah baris hasil."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [EXPLAIN ANALYZE] #6:",
+            "q": "Apa fungsi utama dari `ROW_NUMBER()` dalam topik Window Functions Dasar (SQL)?",
             "options": [
-              "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "strategi planner menggabungkan tabel besar (Hash Join) vs tabel kecil terindeks (Nested Loop)",
+              "mengelompokkan beberapa perubahan SQL agar atomik — berhasil semua atau batal semua",
+              "memberi nomor urut unik berurutan 1, 2, 3 pada tiap baris di dalam partisi",
+              "mempercepat pencarian kunci dan nilai bersarang di dalam kolom JSONB secara drastis"
             ],
-            "a": 0,
-            "explain": "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database."
+            "a": 2,
+            "explain": "ROW_NUMBER() berperan untuk memberi nomor urut unik berurutan 1, 2, 3 pada tiap baris di dalam partisi."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [EXPLAIN ANALYZE] #7:",
+            "q": "Apa fungsi utama dari `RANK() vs DENSE_RANK()` dalam topik Window Functions Dasar (SQL)?",
             "options": [
-              "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "mengambil properti JSON sebagai objek JSON (->) atau sebagai teks murni (->>)",
+              "kebijakan di level database yang otomatis menyaring baris milik tenant atau user tertentu",
+              "menggabungkan beberapa syarat filter baris di dalam klausa WHERE",
+              "RANK melompati nomor setelah seri (1,1,3), sedangkan DENSE_RANK berurutan (1,1,2)"
             ],
-            "a": 0,
-            "explain": "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database."
+            "a": 3,
+            "explain": "RANK() vs DENSE_RANK() berperan untuk RANK melompati nomor setelah seri (1,1,3), sedangkan DENSE_RANK berurutan (1,1,2)."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [EXPLAIN ANALYZE] #8:",
+            "q": "Apa fungsi utama dari `Running Total (SUM OVER ORDER BY)` dalam topik Window Functions Dasar (SQL)?",
             "options": [
-              "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menghitung akumulasi kumulatif dari baris pertama hingga baris saat ini",
+              "mengambil snapshot database sebelum menjalankan ALTER/DROP besar di produksi",
+              "mengambil potongan halaman data (pagination) dalam jumlah baris tertentu",
+              "menghitung banyaknya nilai unik tak berulang di dalam suatu kolom"
             ],
             "a": 0,
-            "explain": "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database."
+            "explain": "Running Total (SUM OVER ORDER BY) berperan untuk menghitung akumulasi kumulatif dari baris pertama hingga baris saat ini."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [EXPLAIN ANALYZE] #9:",
+            "q": "Apa fungsi utama dari `Top-N per Group` dalam topik Window Functions Dasar (SQL)?",
             "options": [
-              "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menemukan nilai terkecil dan terbesar dari sebuah kolom angka atau tanggal",
+              "menggabungkan ROW_NUMBER() di CTE lalu WHERE rn <= 3 untuk mengambil 3 item teratas per kategori",
+              "setiap kolom non-agregat di SELECT wajib tercantum pada klausa GROUP BY",
+              "menghapus baris tertentu dari tabel tanpa merusak struktur tabelnya"
             ],
-            "a": 0,
-            "explain": "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Advance [EXPLAIN ANALYZE] #10:",
-            "options": [
-              "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
-            ],
-            "a": 0,
-            "explain": "Menganalisis execution plan dan bottleneck performa eksekusi query mesin database."
+            "a": 1,
+            "explain": "Top-N per Group berperan untuk menggabungkan ROW_NUMBER() di CTE lalu WHERE rn <= 3 untuk mengambil 3 item teratas per kategori."
           }
         ]
       },
       {
         "id": "sql-24",
         "level": "Advance",
-        "title": "SQL Lesson 24",
+        "title": "Window Functions Lanjut (LAG & LEAD)",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Advance [Stored Procedures & Functions] #1:",
+            "q": "Pada SQL (Window Functions Lanjut (LAG & LEAD)), konsep atau sintaks yang berfungsi untuk mengambil nilai dari baris sebelumnya dalam partisi — ideal untuk menghitung pertumbuhan harian adalah",
             "options": [
-              "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "LAG(kolom, 1)",
+              "ON CONFLICT / UPSERT",
+              "CONCAT() / ||",
+              "CAST / ::type"
             ],
             "a": 0,
-            "explain": "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server."
+            "explain": "LAG(kolom, 1) digunakan untuk mengambil nilai dari baris sebelumnya dalam partisi — ideal untuk menghitung pertumbuhan harian."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Stored Procedures & Functions] #2:",
+            "q": "Pada SQL (Window Functions Lanjut (LAG & LEAD)), konsep atau sintaks yang berfungsi untuk mengintip nilai dari baris berikutnya dalam urutan partisi tanpa perlu SELF JOIN adalah",
             "options": [
-              "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "NULLIF(a, b)",
+              "LEAD(kolom, 1)",
+              "Join Condition ON vs WHERE",
+              "Adjacency List (parent_id)"
             ],
-            "a": 0,
-            "explain": "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server."
+            "a": 1,
+            "explain": "LEAD(kolom, 1) digunakan untuk mengintip nilai dari baris berikutnya dalam urutan partisi tanpa perlu SELF JOIN."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Stored Procedures & Functions] #3:",
+            "q": "Pada SQL (Window Functions Lanjut (LAG & LEAD)), konsep atau sintaks yang berfungsi untuk mengambil nilai awal dan akhir dalam bingkai (frame) jendela aktif adalah",
             "options": [
-              "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "SELF JOIN",
+              "EXISTS / NOT EXISTS",
+              "FIRST_VALUE() & LAST_VALUE()",
+              "Materialized vs Inlined CTE"
             ],
-            "a": 0,
-            "explain": "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server."
+            "a": 2,
+            "explain": "FIRST_VALUE() & LAST_VALUE() digunakan untuk mengambil nilai awal dan akhir dalam bingkai (frame) jendela aktif."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Stored Procedures & Functions] #4:",
+            "q": "Pada SQL (Window Functions Lanjut (LAG & LEAD)), konsep atau sintaks yang berfungsi untuk menghitung moving average (rata-rata bergerak) 7 hari secara presisi adalah",
             "options": [
-              "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "WITH RECURSIVE",
+              "CREATE TABLE",
+              "Abstraksi Keamanan View",
+              "ROWS BETWEEN 6 PRECEDING AND CURRENT ROW"
             ],
-            "a": 0,
-            "explain": "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server."
+            "a": 3,
+            "explain": "ROWS BETWEEN 6 PRECEDING AND CURRENT ROW digunakan untuk menghitung moving average (rata-rata bergerak) 7 hari secara presisi."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Stored Procedures & Functions] #5:",
+            "q": "Pada SQL (Window Functions Lanjut (LAG & LEAD)), konsep atau sintaks yang berfungsi untuk membagi baris terurut ke dalam 4 kelompok kuartil berukuran hampir merata adalah",
             "options": [
-              "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "NTILE(4)",
+              "Materialized View",
+              "Running Total (SUM OVER ORDER BY)",
+              "EXPLAIN ANALYZE"
             ],
             "a": 0,
-            "explain": "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server."
+            "explain": "NTILE(4) digunakan untuk membagi baris terurut ke dalam 4 kelompok kuartil berukuran hampir merata."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mengambil nilai dari baris sebelumnya dalam partisi — ideal untuk menghitung pertumbuhan harian:",
+            "code": "SELECT tgl, omzet, ___(omzet) OVER (ORDER BY tgl) FROM jual;",
+            "accept": [
+              "LAG"
+            ],
+            "explain": "Gunakan LAG untuk mengambil nilai dari baris sebelumnya dalam partisi — ideal untuk menghitung pertumbuhan harian."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Stored Procedures & Functions] #6:",
+            "q": "Apa fungsi utama dari `LEAD(kolom, 1)` dalam topik Window Functions Lanjut (LAG & LEAD) (SQL)?",
             "options": [
-              "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "memeriksa kolom kosong karena perbandingan = NULL selalu bernilai UNKNOWN",
+              "mengintip nilai dari baris berikutnya dalam urutan partisi tanpa perlu SELF JOIN",
+              "menjumlahkan total nilai dan menghitung rata-rata kolom numerik",
+              "membuat agregasi berdasarkan kombinasi dua dimensi seperti tahun dan kategori"
             ],
-            "a": 0,
-            "explain": "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server."
+            "a": 1,
+            "explain": "LEAD(kolom, 1) berperan untuk mengintip nilai dari baris berikutnya dalam urutan partisi tanpa perlu SELF JOIN."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Stored Procedures & Functions] #7:",
+            "q": "Apa fungsi utama dari `FIRST_VALUE() & LAST_VALUE()` dalam topik Window Functions Lanjut (LAG & LEAD) (SQL)?",
             "options": [
-              "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "WHERE menyaring baris mentah sebelum pengelompokan; HAVING menyaring agregat kelompok",
+              "memperbarui baris bila kunci unik sudah ada alih-alih gagal dengan duplicate key error",
+              "mengambil nilai awal dan akhir dalam bingkai (frame) jendela aktif",
+              "menggabungkan dua atau lebih kolom teks menjadi satu string utuh"
             ],
-            "a": 0,
-            "explain": "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server."
+            "a": 2,
+            "explain": "FIRST_VALUE() & LAST_VALUE() berperan untuk mengambil nilai awal dan akhir dalam bingkai (frame) jendela aktif."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Stored Procedures & Functions] #8:",
+            "q": "Apa fungsi utama dari `ROWS BETWEEN 6 PRECEDING AND CURRENT ROW` dalam topik Window Functions Lanjut (LAG & LEAD) (SQL)?",
             "options": [
-              "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menyeragamkan kapitalisasi teks untuk pencarian atau tampilan konsisten",
+              "mengembalikan NULL bila kedua nilai sama — berguna mencegah error pembagian dengan nol",
+              "meletakkan syarat penghubung antar tabel di ON dan syarat penyaringan bisnis di WHERE",
+              "menghitung moving average (rata-rata bergerak) 7 hari secara presisi"
             ],
-            "a": 0,
-            "explain": "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server."
+            "a": 3,
+            "explain": "ROWS BETWEEN 6 PRECEDING AND CURRENT ROW berperan untuk menghitung moving average (rata-rata bergerak) 7 hari secara presisi."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Stored Procedures & Functions] #9:",
+            "q": "Apa fungsi utama dari `NTILE(4)` dalam topik Window Functions Lanjut (LAG & LEAD) (SQL)?",
             "options": [
-              "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "membagi baris terurut ke dalam 4 kelompok kuartil berukuran hampir merata",
+              "menyebutkan prefiks alias tabel saat kedua tabel memiliki nama kolom identik seperti id",
+              "menggabungkan sebuah tabel dengan dirinya sendiri memakai dua alias berbeda (mis. karyawan & manajer)",
+              "memeriksa keberadaan baris terkait secara efisien karena berhenti segera saat 1 kecocokan ditemukan"
             ],
             "a": 0,
-            "explain": "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Advance [Stored Procedures & Functions] #10:",
-            "options": [
-              "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
-            ],
-            "a": 0,
-            "explain": "Menyimpan sekumpulan perintah logika SQL yang dapat dieksekusi berulang di sisi server."
+            "explain": "NTILE(4) berperan untuk membagi baris terurut ke dalam 4 kelompok kuartil berukuran hampir merata."
           }
         ]
       },
       {
         "id": "sql-25",
         "level": "Advance",
-        "title": "SQL Lesson 25",
+        "title": "Query Plan & EXPLAIN ANALYZE",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Advance [Database Triggers] #1:",
+            "q": "Pada SQL (Query Plan & EXPLAIN ANALYZE), konsep atau sintaks yang berfungsi untuk menjalankan query dan menampilkan rencana eksekusi aktual beserta waktu nyata tiap node adalah",
             "options": [
-              "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Scalar Subquery",
+              "CTE vs Subquery",
+              "Syarat Jumlah & Tipe Kolom",
+              "EXPLAIN ANALYZE"
             ],
-            "a": 0,
-            "explain": "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi."
+            "a": 3,
+            "explain": "EXPLAIN ANALYZE digunakan untuk menjalankan query dan menampilkan rencana eksekusi aktual beserta waktu nyata tiap node."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Database Triggers] #2:",
+            "q": "Pada SQL (Query Plan & EXPLAIN ANALYZE), konsep atau sintaks yang berfungsi untuk membaca seluruh baris tabel satu per satu — lambat pada tabel jutaan baris bila kurang indeks adalah",
             "options": [
-              "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Seq Scan (Full Table Scan)",
+              "EXCEPT / MINUS",
+              "CREATE VIEW",
+              "RANK() vs DENSE_RANK()"
             ],
             "a": 0,
-            "explain": "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi."
+            "explain": "Seq Scan (Full Table Scan) digunakan untuk membaca seluruh baris tabel satu per satu — lambat pada tabel jutaan baris bila kurang indeks."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Database Triggers] #3:",
+            "q": "Pada SQL (Query Plan & EXPLAIN ANALYZE), konsep atau sintaks yang berfungsi untuk menggunakan struktur B-Tree indeks untuk melompat langsung ke baris target jauh lebih cepat adalah",
             "options": [
-              "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "ROW_NUMBER()",
+              "Index Scan & Index Only Scan",
+              "ROWS BETWEEN 6 PRECEDING AND CURRENT ROW",
+              "Composite Index (a, b)"
             ],
-            "a": 0,
-            "explain": "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi."
+            "a": 1,
+            "explain": "Index Scan & Index Only Scan digunakan untuk menggunakan struktur B-Tree indeks untuk melompat langsung ke baris target jauh lebih cepat."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Database Triggers] #4:",
+            "q": "Pada SQL (Query Plan & EXPLAIN ANALYZE), konsep atau sintaks yang berfungsi untuk strategi planner menggabungkan tabel besar (Hash Join) vs tabel kecil terindeks (Nested Loop) adalah",
             "options": [
-              "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Estimasi Rows vs Actual Rows",
+              "SELECT ... FOR UPDATE",
+              "Hash Join vs Nested Loop",
+              "JSON_AGG() / JSON_BUILD_OBJECT()"
             ],
-            "a": 0,
-            "explain": "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi."
+            "a": 2,
+            "explain": "Hash Join vs Nested Loop digunakan untuk strategi planner menggabungkan tabel besar (Hash Join) vs tabel kecil terindeks (Nested Loop)."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Database Triggers] #5:",
+            "q": "Pada SQL (Query Plan & EXPLAIN ANALYZE), konsep atau sintaks yang berfungsi untuk ketimpangan besar menandakan statistik tabel usang dan perlu menjalankan perintah ANALYZE adalah",
             "options": [
-              "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "GIN Index pada JSONB",
+              "Audit Logging Perubahan",
+              "BETWEEN ... AND ...",
+              "Estimasi Rows vs Actual Rows"
             ],
-            "a": 0,
-            "explain": "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi."
+            "a": 3,
+            "explain": "Estimasi Rows vs Actual Rows digunakan untuk ketimpangan besar menandakan statistik tabel usang dan perlu menjalankan perintah ANALYZE."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat menjalankan query dan menampilkan rencana eksekusi aktual beserta waktu nyata tiap node:",
+            "code": "___ ANALYZE SELECT * FROM orders WHERE user_id = 42;",
+            "accept": [
+              "EXPLAIN"
+            ],
+            "explain": "Gunakan EXPLAIN untuk menjalankan query dan menampilkan rencana eksekusi aktual beserta waktu nyata tiap node."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Database Triggers] #6:",
+            "q": "Apa fungsi utama dari `Seq Scan (Full Table Scan)` dalam topik Query Plan & EXPLAIN ANALYZE (SQL)?",
             "options": [
-              "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "membaca seluruh baris tabel satu per satu — lambat pada tabel jutaan baris bila kurang indeks",
+              "membuat percabangan nilai kondisional langsung di dalam query SELECT",
+              "merangkai tiga tabel atau lebih (mis. orders → order_items → products) dalam satu query",
+              "menghasilkan perkalian Cartesian seluruh kombinasi pasangan baris dari dua tabel"
             ],
             "a": 0,
-            "explain": "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi."
+            "explain": "Seq Scan (Full Table Scan) berperan untuk membaca seluruh baris tabel satu per satu — lambat pada tabel jutaan baris bila kurang indeks."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Database Triggers] #7:",
+            "q": "Apa fungsi utama dari `Index Scan & Index Only Scan` dalam topik Query Plan & EXPLAIN ANALYZE (SQL)?",
             "options": [
-              "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menggabungkan seluruh baris dari kedua tabel baik yang berpasangan maupun tidak",
+              "menggunakan struktur B-Tree indeks untuk melompat langsung ke baris target jauh lebih cepat",
+              "subquery yang mengembalikan tepat satu baris dan satu kolom untuk dibandingkan dengan = atau >",
+              "CTE dapat direferensikan berulang kali dan membuat struktur query jauh lebih terawat"
             ],
-            "a": 0,
-            "explain": "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi."
+            "a": 1,
+            "explain": "Index Scan & Index Only Scan berperan untuk menggunakan struktur B-Tree indeks untuk melompat langsung ke baris target jauh lebih cepat."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Database Triggers] #8:",
+            "q": "Apa fungsi utama dari `Hash Join vs Nested Loop` dalam topik Query Plan & EXPLAIN ANALYZE (SQL)?",
             "options": [
-              "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "merangkai beberapa blok CTE berurutan dipisahkan koma untuk memecah laporan bertahap",
+              "mengembalikan baris dari query pertama yang tidak muncul pada query kedua",
+              "strategi planner menggabungkan tabel besar (Hash Join) vs tabel kecil terindeks (Nested Loop)",
+              "menyimpan query SELECT kompleks sebagai tabel virtual yang selalu menampilkan data terbaru"
             ],
-            "a": 0,
-            "explain": "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi."
+            "a": 2,
+            "explain": "Hash Join vs Nested Loop berperan untuk strategi planner menggabungkan tabel besar (Hash Join) vs tabel kecil terindeks (Nested Loop)."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Database Triggers] #9:",
+            "q": "Apa fungsi utama dari `Estimasi Rows vs Actual Rows` dalam topik Query Plan & EXPLAIN ANALYZE (SQL)?",
             "options": [
-              "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menegakkan aturan nilai kolom (mis. harga >= 0) dan nilai bawaan di level database",
+              "memberi nomor urut unik berurutan 1, 2, 3 pada tiap baris di dalam partisi",
+              "menghitung moving average (rata-rata bergerak) 7 hari secara presisi",
+              "ketimpangan besar menandakan statistik tabel usang dan perlu menjalankan perintah ANALYZE"
             ],
-            "a": 0,
-            "explain": "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Advance [Database Triggers] #10:",
-            "options": [
-              "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
-            ],
-            "a": 0,
-            "explain": "Memicu eksekusi kode otomatis saat event INSERT, UPDATE, atau DELETE terjadi."
+            "a": 3,
+            "explain": "Estimasi Rows vs Actual Rows berperan untuk ketimpangan besar menandakan statistik tabel usang dan perlu menjalankan perintah ANALYZE."
           }
         ]
       },
       {
         "id": "sql-26",
         "level": "Advance",
-        "title": "SQL Lesson 26",
+        "title": "Indeks Komposit & Optimasi Query",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Advance [Materialized Views] #1:",
+            "q": "Pada SQL (Indeks Komposit & Optimasi Query), konsep atau sintaks yang berfungsi untuk indeks multi-kolom yang paling efektif ketika kolom paling kiri (leading column) dipakai di WHERE adalah",
             "options": [
-              "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "LEAD(kolom, 1)",
+              "Hash Join vs Nested Loop",
+              "Composite Index (a, b)",
+              "BEGIN, COMMIT & ROLLBACK"
             ],
-            "a": 0,
-            "explain": "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi."
+            "a": 2,
+            "explain": "Composite Index (a, b) digunakan untuk indeks multi-kolom yang paling efektif ketika kolom paling kiri (leading column) dipakai di WHERE."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Materialized Views] #2:",
+            "q": "Pada SQL (Indeks Komposit & Optimasi Query), konsep atau sintaks yang berfungsi untuk menyertakan kolom tambahan di indeks agar query tuntas lewat Index Only Scan tanpa buka tabel adalah",
             "options": [
-              "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Keyset Pagination (Seek Method)",
+              "Operator -> dan ->>",
+              "Row-Level Security (RLS)",
+              "Covering Index (INCLUDE)"
             ],
-            "a": 0,
-            "explain": "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi."
+            "a": 3,
+            "explain": "Covering Index (INCLUDE) digunakan untuk menyertakan kolom tambahan di indeks agar query tuntas lewat Index Only Scan tanpa buka tabel."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Materialized Views] #3:",
+            "q": "Pada SQL (Indeks Komposit & Optimasi Query), konsep atau sintaks yang berfungsi untuk menulis filter seperti tgl >= '2026-01-01' alih-alih YEAR(tgl) = 2026 agar indeks tetap terpakai adalah",
             "options": [
-              "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "SARGable Query",
+              "Principle of Least Privilege DB",
+              "Backup Sebelum Migrasi Destruktif",
+              "LIMIT & OFFSET"
             ],
             "a": 0,
-            "explain": "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi."
+            "explain": "SARGable Query digunakan untuk menulis filter seperti tgl >= '2026-01-01' alih-alih YEAR(tgl) = 2026 agar indeks tetap terpakai."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Materialized Views] #4:",
+            "q": "Pada SQL (Indeks Komposit & Optimasi Query), konsep atau sintaks yang berfungsi untuk mengindeks hanya sebagian baris penting (mis. status = 'pending') agar ukuran indeks sangat kecil adalah",
             "options": [
-              "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "ORDER BY ... DESC",
+              "Partial Index (WHERE ...)",
+              "MIN() & MAX()",
+              "Aturan Kolom SELECT"
             ],
-            "a": 0,
-            "explain": "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi."
+            "a": 1,
+            "explain": "Partial Index (WHERE ...) digunakan untuk mengindeks hanya sebagian baris penting (mis. status = 'pending') agar ukuran indeks sangat kecil."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Materialized Views] #5:",
+            "q": "Pada SQL (Indeks Komposit & Optimasi Query), konsep atau sintaks yang berfungsi untuk mengganti OFFSET besar yang lambat dengan WHERE id > last_id LIMIT 20 adalah",
             "options": [
-              "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Multi-Column GROUP BY",
+              "UPDATE ... SET ... WHERE",
+              "Keyset Pagination (Seek Method)",
+              "COALESCE(a, b)"
             ],
-            "a": 0,
-            "explain": "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi."
+            "a": 2,
+            "explain": "Keyset Pagination (Seek Method) digunakan untuk mengganti OFFSET besar yang lambat dengan WHERE id > last_id LIMIT 20."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Materialized Views] #6:",
+            "q": "Apa fungsi utama dari `Composite Index (a, b)` dalam topik Indeks Komposit & Optimasi Query (SQL)?",
             "options": [
-              "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menghindari galat ambiguitas dengan memberi alias eksplisit seperti e1 dan e2",
+              "mendefinisikan hasil sementara bernama di atas query agar logika kompleks mudah dibaca",
+              "indeks multi-kolom yang paling efektif ketika kolom paling kiri (leading column) dipakai di WHERE",
+              "mengembalikan hanya baris yang muncul di kedua hasil query sekaligus"
             ],
-            "a": 0,
-            "explain": "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi."
+            "a": 2,
+            "explain": "Composite Index (a, b) berperan untuk indeks multi-kolom yang paling efektif ketika kolom paling kiri (leading column) dipakai di WHERE."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Materialized Views] #7:",
+            "q": "Apa fungsi utama dari `Covering Index (INCLUDE)` dalam topik Indeks Komposit & Optimasi Query (SQL)?",
             "options": [
-              "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menggabungkan hasil dua query sekaligus menghapus baris duplikat secara otomatis",
+              "menjamin identitas unik tiap baris dan integritas rujukan antar tabel relasional",
+              "menghitung agregasi atau peringkat per kelompok tanpa menciutkan jumlah baris hasil",
+              "menyertakan kolom tambahan di indeks agar query tuntas lewat Index Only Scan tanpa buka tabel"
             ],
-            "a": 0,
-            "explain": "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi."
+            "a": 3,
+            "explain": "Covering Index (INCLUDE) berperan untuk menyertakan kolom tambahan di indeks agar query tuntas lewat Index Only Scan tanpa buka tabel."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Materialized Views] #8:",
+            "q": "Apa fungsi utama dari `SARGable Query` dalam topik Indeks Komposit & Optimasi Query (SQL)?",
             "options": [
-              "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menulis filter seperti tgl >= '2026-01-01' alih-alih YEAR(tgl) = 2026 agar indeks tetap terpakai",
+              "view sederhana dari satu tabel tanpa agregasi yang masih dapat menerima operasi UPDATE",
+              "mengintip nilai dari baris berikutnya dalam urutan partisi tanpa perlu SELF JOIN",
+              "strategi planner menggabungkan tabel besar (Hash Join) vs tabel kecil terindeks (Nested Loop)"
             ],
             "a": 0,
-            "explain": "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi."
+            "explain": "SARGable Query berperan untuk menulis filter seperti tgl >= '2026-01-01' alih-alih YEAR(tgl) = 2026 agar indeks tetap terpakai."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Materialized Views] #9:",
+            "q": "Apa fungsi utama dari `Partial Index (WHERE ...)` dalam topik Indeks Komposit & Optimasi Query (SQL)?",
             "options": [
-              "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menggunakan struktur B-Tree indeks untuk melompat langsung ke baris target jauh lebih cepat",
+              "mengindeks hanya sebagian baris penting (mis. status = 'pending') agar ukuran indeks sangat kecil",
+              "mengganti OFFSET besar yang lambat dengan WHERE id > last_id LIMIT 20",
+              "mengambil properti JSON sebagai objek JSON (->) atau sebagai teks murni (->>)"
             ],
-            "a": 0,
-            "explain": "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi."
+            "a": 1,
+            "explain": "Partial Index (WHERE ...) berperan untuk mengindeks hanya sebagian baris penting (mis. status = 'pending') agar ukuran indeks sangat kecil."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Materialized Views] #10:",
+            "q": "Apa fungsi utama dari `Keyset Pagination (Seek Method)` dalam topik Indeks Komposit & Optimasi Query (SQL)?",
             "options": [
-              "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menyimpan data JSON dalam format biner terurai yang mendukung indeks GIN cepat",
+              "memberi akun aplikasi hanya izin SELECT/INSERT/UPDATE/DELETE, bukan hak DROP atau superuser",
+              "mengganti OFFSET besar yang lambat dengan WHERE id > last_id LIMIT 20",
+              "mengambil snapshot database sebelum menjalankan ALTER/DROP besar di produksi"
             ],
-            "a": 0,
-            "explain": "Menyimpan hasil query kompleks secara fisik untuk pembacaan instan berkecepatan tinggi."
+            "a": 2,
+            "explain": "Keyset Pagination (Seek Method) berperan untuk mengganti OFFSET besar yang lambat dengan WHERE id > last_id LIMIT 20."
           }
         ]
       },
       {
         "id": "sql-27",
         "level": "Advance",
-        "title": "SQL Lesson 27",
+        "title": "Transaksi, Locking & Concurrency",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Advance [Optimasi Index Multi-Kolom] #1:",
+            "q": "Pada SQL (Transaksi, Locking & Concurrency), konsep atau sintaks yang berfungsi untuk mengelompokkan beberapa perubahan SQL agar atomik — berhasil semua atau batal semua adalah",
             "options": [
-              "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "CREATE INDEX CONCURRENTLY",
+              "BEGIN, COMMIT & ROLLBACK",
+              "IS NULL / IS NOT NULL",
+              "SUM() & AVG()"
             ],
-            "a": 0,
-            "explain": "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria."
+            "a": 1,
+            "explain": "BEGIN, COMMIT & ROLLBACK digunakan untuk mengelompokkan beberapa perubahan SQL agar atomik — berhasil semua atau batal semua."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Optimasi Index Multi-Kolom] #2:",
+            "q": "Pada SQL (Transaksi, Locking & Concurrency), konsep atau sintaks yang berfungsi untuk mengunci baris terpilih selama transaksi berlangsung agar transaksi lain tidak memodifikasi bersamaan adalah",
             "options": [
-              "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "COUNT(*)",
+              "WHERE vs HAVING",
+              "SELECT ... FOR UPDATE",
+              "ON CONFLICT / UPSERT"
             ],
-            "a": 0,
-            "explain": "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria."
+            "a": 2,
+            "explain": "SELECT ... FOR UPDATE digunakan untuk mengunci baris terpilih selama transaksi berlangsung agar transaksi lain tidak memodifikasi bersamaan."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Optimasi Index Multi-Kolom] #3:",
+            "q": "Pada SQL (Transaksi, Locking & Concurrency), konsep atau sintaks yang berfungsi untuk kebuntuan ketika dua transaksi saling menunggu kunci satu sama lain sehingga satu dibatalkan DB adalah",
             "options": [
-              "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "RETURNING id",
+              "LOWER() & UPPER()",
+              "NULLIF(a, b)",
+              "Deadlock"
             ],
-            "a": 0,
-            "explain": "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria."
+            "a": 3,
+            "explain": "Deadlock digunakan untuk kebuntuan ketika dua transaksi saling menunggu kunci satu sama lain sehingga satu dibatalkan DB."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Optimasi Index Multi-Kolom] #4:",
+            "q": "Pada SQL (Transaksi, Locking & Concurrency), konsep atau sintaks yang berfungsi untuk mengatur keseimbangan antara konsistensi baca dan tingkat paralelisme transaksi adalah",
             "options": [
-              "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Isolation Levels (READ COMMITTED / SERIALIZABLE)",
+              "Conditional Aggregation",
+              "Qualified Column (u.id)",
+              "SELF JOIN"
             ],
             "a": 0,
-            "explain": "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria."
+            "explain": "Isolation Levels (READ COMMITTED / SERIALIZABLE) digunakan untuk mengatur keseimbangan antara konsistensi baca dan tingkat paralelisme transaksi."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Optimasi Index Multi-Kolom] #5:",
+            "q": "Pada SQL (Transaksi, Locking & Concurrency), konsep atau sintaks yang berfungsi untuk memungkinkan pembacaan tidak memblokir penulisan dengan menyimpan versi snapshot baris adalah",
             "options": [
-              "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "CROSS JOIN",
+              "MVCC (Multi-Version Concurrency Control)",
+              "WHERE id IN (SELECT ...)",
+              "WITH RECURSIVE"
             ],
-            "a": 0,
-            "explain": "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria."
+            "a": 1,
+            "explain": "MVCC (Multi-Version Concurrency Control) digunakan untuk memungkinkan pembacaan tidak memblokir penulisan dengan menyimpan versi snapshot baris."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode SQL berikut agar dapat mengelompokkan beberapa perubahan SQL agar atomik — berhasil semua atau batal semua:",
+            "code": "BEGIN;\nUPDATE akun SET saldo = saldo - 100 WHERE id = 1;\n___;",
+            "accept": [
+              "COMMIT"
+            ],
+            "explain": "Gunakan COMMIT untuk mengelompokkan beberapa perubahan SQL agar atomik — berhasil semua atau batal semua."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Optimasi Index Multi-Kolom] #6:",
+            "q": "Apa fungsi utama dari `SELECT ... FOR UPDATE` dalam topik Transaksi, Locking & Concurrency (SQL)?",
             "options": [
-              "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menulis filter seperti tgl >= '2026-01-01' alih-alih YEAR(tgl) = 2026 agar indeks tetap terpakai",
+              "memungkinkan pembacaan tidak memblokir penulisan dengan menyimpan versi snapshot baris",
+              "mengunci baris terpilih selama transaksi berlangsung agar transaksi lain tidak memodifikasi bersamaan",
+              "menggabungkan input mentah langsung ke string SQL membuka celah kebocoran seluruh database"
             ],
-            "a": 0,
-            "explain": "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria."
+            "a": 2,
+            "explain": "SELECT ... FOR UPDATE berperan untuk mengunci baris terpilih selama transaksi berlangsung agar transaksi lain tidak memodifikasi bersamaan."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Optimasi Index Multi-Kolom] #7:",
+            "q": "Apa fungsi utama dari `Deadlock` dalam topik Transaksi, Locking & Concurrency (SQL)?",
             "options": [
-              "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "memisahkan template SQL dari data input user agar karakter kutip tidak dieksekusi sebagai kode",
+              "membangun indeks pada tabel produksi besar tanpa mengunci operasi tulis aplikasi",
+              "memeriksa kolom kosong karena perbandingan = NULL selalu bernilai UNKNOWN",
+              "kebuntuan ketika dua transaksi saling menunggu kunci satu sama lain sehingga satu dibatalkan DB"
             ],
-            "a": 0,
-            "explain": "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria."
+            "a": 3,
+            "explain": "Deadlock berperan untuk kebuntuan ketika dua transaksi saling menunggu kunci satu sama lain sehingga satu dibatalkan DB."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Optimasi Index Multi-Kolom] #8:",
+            "q": "Apa fungsi utama dari `Isolation Levels (READ COMMITTED / SERIALIZABLE)` dalam topik Transaksi, Locking & Concurrency (SQL)?",
             "options": [
-              "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "mengatur keseimbangan antara konsistensi baca dan tingkat paralelisme transaksi",
+              "mencari pola substring pada teks dengan % (banyak karakter) dan _ (satu karakter)",
+              "menghitung jumlah total baris hasil query termasuk baris yang memiliki kolom NULL",
+              "WHERE menyaring baris mentah sebelum pengelompokan; HAVING menyaring agregat kelompok"
             ],
             "a": 0,
-            "explain": "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria."
+            "explain": "Isolation Levels (READ COMMITTED / SERIALIZABLE) berperan untuk mengatur keseimbangan antara konsistensi baca dan tingkat paralelisme transaksi."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Optimasi Index Multi-Kolom] #9:",
+            "q": "Apa fungsi utama dari `MVCC (Multi-Version Concurrency Control)` dalam topik Transaksi, Locking & Concurrency (SQL)?",
             "options": [
-              "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menyaring hasil kelompok setelah agregasi GROUP BY (berbeda dengan WHERE sebelum grup)",
+              "memungkinkan pembacaan tidak memblokir penulisan dengan menyimpan versi snapshot baris",
+              "mengembalikan kolom baris yang baru disisipkan (seperti ID auto-increment) di PostgreSQL/SQLite",
+              "menyeragamkan kapitalisasi teks untuk pencarian atau tampilan konsisten"
             ],
-            "a": 0,
-            "explain": "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria."
-          },
-          {
-            "type": "mc",
-            "q": "SQL Advance [Optimasi Index Multi-Kolom] #10:",
-            "options": [
-              "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
-            ],
-            "a": 0,
-            "explain": "Composite index dengan prinsip leftmost prefix untuk query multi-kriteria."
+            "a": 1,
+            "explain": "MVCC (Multi-Version Concurrency Control) berperan untuk memungkinkan pembacaan tidak memblokir penulisan dengan menyimpan versi snapshot baris."
           }
         ]
       },
       {
         "id": "sql-28",
         "level": "Advance",
-        "title": "SQL Lesson 28",
+        "title": "JSON & Tipe Data Semi-Terstruktur di SQL",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Advance [Partisi Tabel Besar] #1:",
+            "q": "Pada SQL (JSON & Tipe Data Semi-Terstruktur di SQL), konsep atau sintaks yang berfungsi untuk menyimpan data JSON dalam format biner terurai yang mendukung indeks GIN cepat adalah",
             "options": [
-              "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "JSONB (PostgreSQL)",
+              "Soft Delete (deleted_at)",
+              "CASE WHEN ... THEN ... ELSE ... END",
+              "Multi-Table JOIN"
             ],
             "a": 0,
-            "explain": "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah."
+            "explain": "JSONB (PostgreSQL) digunakan untuk menyimpan data JSON dalam format biner terurai yang mendukung indeks GIN cepat."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Partisi Tabel Besar] #2:",
+            "q": "Pada SQL (JSON & Tipe Data Semi-Terstruktur di SQL), konsep atau sintaks yang berfungsi untuk mengambil properti JSON sebagai objek JSON (->) atau sebagai teks murni (->>) adalah",
             "options": [
-              "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Table Alias (p / u)",
+              "Operator -> dan ->>",
+              "FULL OUTER JOIN",
+              "Scalar Subquery"
             ],
-            "a": 0,
-            "explain": "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah."
+            "a": 1,
+            "explain": "Operator -> dan ->> digunakan untuk mengambil properti JSON sebagai objek JSON (->) atau sebagai teks murni (->>)."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Partisi Tabel Besar] #3:",
+            "q": "Pada SQL (JSON & Tipe Data Semi-Terstruktur di SQL), konsep atau sintaks yang berfungsi untuk mempercepat pencarian kunci dan nilai bersarang di dalam kolom JSONB secara drastis adalah",
             "options": [
-              "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Recursive CTE (WITH RECURSIVE)",
+              "Multiple CTEs",
+              "GIN Index pada JSONB",
+              "EXCEPT / MINUS"
             ],
-            "a": 0,
-            "explain": "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah."
+            "a": 2,
+            "explain": "GIN Index pada JSONB digunakan untuk mempercepat pencarian kunci dan nilai bersarang di dalam kolom JSONB secara drastis."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Partisi Tabel Besar] #4:",
+            "q": "Pada SQL (JSON & Tipe Data Semi-Terstruktur di SQL), konsep atau sintaks yang berfungsi untuk membentuk array atau objek JSON langsung dari hasil query SQL untuk respons API adalah",
             "options": [
-              "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "INTERSECT",
+              "CHECK & DEFAULT Constraint",
+              "ROW_NUMBER()",
+              "JSON_AGG() / JSON_BUILD_OBJECT()"
             ],
-            "a": 0,
-            "explain": "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah."
+            "a": 3,
+            "explain": "JSON_AGG() / JSON_BUILD_OBJECT() digunakan untuk membentuk array atau objek JSON langsung dari hasil query SQL untuk respons API."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Partisi Tabel Besar] #5:",
+            "q": "Pada SQL (JSON & Tipe Data Semi-Terstruktur di SQL), konsep atau sintaks yang berfungsi untuk memakai JSONB untuk atribut opsional dinamis dan kolom biasa untuk data inti yang sering di-JOIN adalah",
             "options": [
-              "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Kapan JSONB vs Kolom Relasional",
+              "OVER (PARTITION BY ...)",
+              "FIRST_VALUE() & LAST_VALUE()",
+              "Estimasi Rows vs Actual Rows"
             ],
             "a": 0,
-            "explain": "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah."
+            "explain": "Kapan JSONB vs Kolom Relasional digunakan untuk memakai JSONB untuk atribut opsional dinamis dan kolom biasa untuk data inti yang sering di-JOIN."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Partisi Tabel Besar] #6:",
+            "q": "Apa fungsi utama dari `JSONB (PostgreSQL)` dalam topik JSON & Tipe Data Semi-Terstruktur di SQL (SQL)?",
             "options": [
-              "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menyimpan data JSON dalam format biner terurai yang mendukung indeks GIN cepat",
+              "mencatat setiap perubahan DDL dalam berkas bernomor urut di Git agar reprodusibel",
+              "mencocokkan nilai kolom terhadap daftar beberapa kandidat sekaligus",
+              "mengatur posisi nilai kosong agar tampil di awal atau akhir urutan hasil"
             ],
             "a": 0,
-            "explain": "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah."
+            "explain": "JSONB (PostgreSQL) berperan untuk menyimpan data JSON dalam format biner terurai yang mendukung indeks GIN cepat."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Partisi Tabel Besar] #7:",
+            "q": "Apa fungsi utama dari `Operator -> dan ->>` dalam topik JSON & Tipe Data Semi-Terstruktur di SQL (SQL)?",
             "options": [
-              "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "mengurutkan berdasarkan kolom utama lalu kolom kedua sebagai pemecah seri",
+              "mengambil properti JSON sebagai objek JSON (->) atau sebagai teks murni (->>)",
+              "mengelompokkan baris bernilai sama agar fungsi agregasi dihitung per kelompok",
+              "menyalin baris hasil query dari satu tabel langsung ke tabel tujuan"
             ],
-            "a": 0,
-            "explain": "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah."
+            "a": 1,
+            "explain": "Operator -> dan ->> berperan untuk mengambil properti JSON sebagai objek JSON (->) atau sebagai teks murni (->>)."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Partisi Tabel Besar] #8:",
+            "q": "Apa fungsi utama dari `GIN Index pada JSONB` dalam topik JSON & Tipe Data Semi-Terstruktur di SQL (SQL)?",
             "options": [
-              "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "memasukkan banyak baris sekaligus dalam satu pernyataan agar hemat round-trip database",
+              "menandai baris terhapus dengan timestamp agar data masih bisa dipulihkan dan diaudit",
+              "mempercepat pencarian kunci dan nilai bersarang di dalam kolom JSONB secara drastis",
+              "membuat percabangan nilai kondisional langsung di dalam query SELECT"
             ],
-            "a": 0,
-            "explain": "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah."
+            "a": 2,
+            "explain": "GIN Index pada JSONB berperan untuk mempercepat pencarian kunci dan nilai bersarang di dalam kolom JSONB secara drastis."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Partisi Tabel Besar] #9:",
+            "q": "Apa fungsi utama dari `JSON_AGG() / JSON_BUILD_OBJECT()` dalam topik JSON & Tipe Data Semi-Terstruktur di SQL (SQL)?",
             "options": [
-              "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "memotong atau mengekstrak bagian tahun, bulan, atau hari untuk laporan berkala",
+              "menyingkat nama tabel pada query JOIN agar lebih ringkas dan menghindari ambiguitas kolom",
+              "menggabungkan seluruh baris dari kedua tabel baik yang berpasangan maupun tidak",
+              "membentuk array atau objek JSON langsung dari hasil query SQL untuk respons API"
             ],
-            "a": 0,
-            "explain": "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah."
+            "a": 3,
+            "explain": "JSON_AGG() / JSON_BUILD_OBJECT() berperan untuk membentuk array atau objek JSON langsung dari hasil query SQL untuk respons API."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Partisi Tabel Besar] #10:",
+            "q": "Apa fungsi utama dari `Kapan JSONB vs Kolom Relasional` dalam topik JSON & Tipe Data Semi-Terstruktur di SQL (SQL)?",
             "options": [
-              "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "memakai JSONB untuk atribut opsional dinamis dan kolom biasa untuk data inti yang sering di-JOIN",
+              "mempertahankan seluruh baris tabel kanan beserta pasangan yang cocok dari tabel kiri",
+              "menelusuri kedalaman hierarki tak terbatas secara bersih di SQL modern",
+              "merangkai beberapa blok CTE berurutan dipisahkan koma untuk memecah laporan bertahap"
             ],
             "a": 0,
-            "explain": "Range/List/Hash partitioning untuk memecah tabel raksasa menjadi partisi fisik terpisah."
+            "explain": "Kapan JSONB vs Kolom Relasional berperan untuk memakai JSONB untuk atribut opsional dinamis dan kolom biasa untuk data inti yang sering di-JOIN."
           }
         ]
       },
       {
         "id": "sql-29",
         "level": "Advance",
-        "title": "SQL Lesson 29",
+        "title": "Keamanan SQL & Anti SQL Injection",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Advance [Full-Text Search] #1:",
+            "q": "Pada SQL (Keamanan SQL & Anti SQL Injection), konsep atau sintaks yang berfungsi untuk memisahkan template SQL dari data input user agar karakter kutip tidak dieksekusi sebagai kode adalah",
             "options": [
-              "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Derived Table (FROM (SELECT ...))",
+              "UNION",
+              "PRIMARY KEY & FOREIGN KEY",
+              "Parameterized Query ($1 / ?)"
             ],
-            "a": 0,
-            "explain": "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami."
+            "a": 3,
+            "explain": "Parameterized Query ($1 / ?) digunakan untuk memisahkan template SQL dari data input user agar karakter kutip tidak dieksekusi sebagai kode."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Full-Text Search] #2:",
+            "q": "Pada SQL (Keamanan SQL & Anti SQL Injection), konsep atau sintaks yang berfungsi untuk menggabungkan input mentah langsung ke string SQL membuka celah kebocoran seluruh database adalah",
             "options": [
-              "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Bahaya String Concatenation",
+              "DROP TABLE IF EXISTS",
+              "Updatable View",
+              "LEAD(kolom, 1)"
             ],
             "a": 0,
-            "explain": "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami."
+            "explain": "Bahaya String Concatenation digunakan untuk menggabungkan input mentah langsung ke string SQL membuka celah kebocoran seluruh database."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Full-Text Search] #3:",
+            "q": "Pada SQL (Keamanan SQL & Anti SQL Injection), konsep atau sintaks yang berfungsi untuk memberi akun aplikasi hanya izin SELECT/INSERT/UPDATE/DELETE, bukan hak DROP atau superuser adalah",
             "options": [
-              "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "LAG(kolom, 1)",
+              "Principle of Least Privilege DB",
+              "Index Scan & Index Only Scan",
+              "Keyset Pagination (Seek Method)"
             ],
-            "a": 0,
-            "explain": "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami."
+            "a": 1,
+            "explain": "Principle of Least Privilege DB digunakan untuk memberi akun aplikasi hanya izin SELECT/INSERT/UPDATE/DELETE, bukan hak DROP atau superuser."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Full-Text Search] #4:",
+            "q": "Pada SQL (Keamanan SQL & Anti SQL Injection), konsep atau sintaks yang berfungsi untuk kebijakan di level database yang otomatis menyaring baris milik tenant atau user tertentu adalah",
             "options": [
-              "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Partial Index (WHERE ...)",
+              "JSONB (PostgreSQL)",
+              "Row-Level Security (RLS)",
+              "Principle of Least Privilege DB"
             ],
-            "a": 0,
-            "explain": "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami."
+            "a": 2,
+            "explain": "Row-Level Security (RLS) digunakan untuk kebijakan di level database yang otomatis menyaring baris milik tenant atau user tertentu."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Full-Text Search] #5:",
+            "q": "Pada SQL (Keamanan SQL & Anti SQL Injection), konsep atau sintaks yang berfungsi untuk mencatat siapa dan kapan data sensitif diubah untuk pelacakan insiden keamanan adalah",
             "options": [
-              "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Bahaya String Concatenation",
+              "Idempotent Migration",
+              "ORDER BY ... DESC",
+              "Audit Logging Perubahan"
             ],
-            "a": 0,
-            "explain": "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami."
+            "a": 3,
+            "explain": "Audit Logging Perubahan digunakan untuk mencatat siapa dan kapan data sensitif diubah untuk pelacakan insiden keamanan."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Full-Text Search] #6:",
+            "q": "Apa fungsi utama dari `Parameterized Query ($1 / ?)` dalam topik Keamanan SQL & Anti SQL Injection (SQL)?",
             "options": [
-              "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menghapus baris tertentu dari tabel tanpa merusak struktur tabelnya",
+              "mengambil tanggal atau timestamp waktu server database saat query dieksekusi",
+              "menggabungkan hanya baris yang memiliki pasangan kunci cocok di kedua tabel",
+              "memisahkan template SQL dari data input user agar karakter kutip tidak dieksekusi sebagai kode"
             ],
-            "a": 0,
-            "explain": "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami."
+            "a": 3,
+            "explain": "Parameterized Query ($1 / ?) berperan untuk memisahkan template SQL dari data input user agar karakter kutip tidak dieksekusi sebagai kode."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Full-Text Search] #7:",
+            "q": "Apa fungsi utama dari `Bahaya String Concatenation` dalam topik Keamanan SQL & Anti SQL Injection (SQL)?",
             "options": [
-              "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menggabungkan input mentah langsung ke string SQL membuka celah kebocoran seluruh database",
+              "berhenti pada kondisi WHEN pertama yang bernilai benar dari atas ke bawah",
+              "menemukan baris di tabel kiri yang sama sekali tidak memiliki relasi di tabel kanan",
+              "menghindari galat ambiguitas dengan memberi alias eksplisit seperti e1 dan e2"
             ],
             "a": 0,
-            "explain": "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami."
+            "explain": "Bahaya String Concatenation berperan untuk menggabungkan input mentah langsung ke string SQL membuka celah kebocoran seluruh database."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Full-Text Search] #8:",
+            "q": "Apa fungsi utama dari `Principle of Least Privilege DB` dalam topik Keamanan SQL & Anti SQL Injection (SQL)?",
             "options": [
-              "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "memakai SELF JOIN untuk menemukan entri duplikat atau pasangan jadwal yang bertabrakan",
+              "memberi akun aplikasi hanya izin SELECT/INSERT/UPDATE/DELETE, bukan hak DROP atau superuser",
+              "memakai hasil subquery sebagai tabel sementara untuk diolah pada query luar",
+              "menggabungkan hasil dua query sekaligus menghapus baris duplikat secara otomatis"
             ],
-            "a": 0,
-            "explain": "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami."
+            "a": 1,
+            "explain": "Principle of Least Privilege DB berperan untuk memberi akun aplikasi hanya izin SELECT/INSERT/UPDATE/DELETE, bukan hak DROP atau superuser."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Full-Text Search] #9:",
+            "q": "Apa fungsi utama dari `Row-Level Security (RLS)` dalam topik Keamanan SQL & Anti SQL Injection (SQL)?",
             "options": [
-              "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menggabungkan hasil dua query secara vertikal tanpa biaya penghapusan duplikat (lebih cepat)",
+              "menghapus tabel beserta seluruh isinya secara aman tanpa error bila tabel belum ada",
+              "kebijakan di level database yang otomatis menyaring baris milik tenant atau user tertentu",
+              "view sederhana dari satu tabel tanpa agregasi yang masih dapat menerima operasi UPDATE"
             ],
-            "a": 0,
-            "explain": "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami."
+            "a": 2,
+            "explain": "Row-Level Security (RLS) berperan untuk kebijakan di level database yang otomatis menyaring baris milik tenant atau user tertentu."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Full-Text Search] #10:",
+            "q": "Apa fungsi utama dari `Audit Logging Perubahan` dalam topik Keamanan SQL & Anti SQL Injection (SQL)?",
             "options": [
-              "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "memperbarui snapshot data Materialized View ketika data tabel sumber berubah",
+              "mengambil nilai dari baris sebelumnya dalam partisi — ideal untuk menghitung pertumbuhan harian",
+              "menggunakan struktur B-Tree indeks untuk melompat langsung ke baris target jauh lebih cepat",
+              "mencatat siapa dan kapan data sensitif diubah untuk pelacakan insiden keamanan"
             ],
-            "a": 0,
-            "explain": "Pencarian kata kunci relevan cepat menggunakan inverted index bahasa alami."
+            "a": 3,
+            "explain": "Audit Logging Perubahan berperan untuk mencatat siapa dan kapan data sensitif diubah untuk pelacakan insiden keamanan."
           }
         ]
       },
       {
         "id": "sql-30",
         "level": "Advance",
-        "title": "SQL Lesson 30",
+        "title": "Migrasi Skema & Zero-Downtime SQL",
         "exercises": [
           {
             "type": "mc",
-            "q": "SQL Advance [Koneksi & Keamanan SQL] #1:",
+            "q": "Pada SQL (Migrasi Skema & Zero-Downtime SQL), konsep atau sintaks yang berfungsi untuk mencatat setiap perubahan DDL dalam berkas bernomor urut di Git agar reprodusibel adalah",
             "options": [
-              "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "EXPLAIN ANALYZE",
+              "SARGable Query",
+              "Versioned Migration Files",
+              "MVCC (Multi-Version Concurrency Control)"
             ],
-            "a": 0,
-            "explain": "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat."
+            "a": 2,
+            "explain": "Versioned Migration Files digunakan untuk mencatat setiap perubahan DDL dalam berkas bernomor urut di Git agar reprodusibel."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Koneksi & Keamanan SQL] #2:",
+            "q": "Pada SQL (Migrasi Skema & Zero-Downtime SQL), konsep atau sintaks yang berfungsi untuk menambah kolom baru dulu, migrasi data bertahap, baru menghapus kolom lama tanpa downtime adalah",
             "options": [
-              "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "Isolation Levels (READ COMMITTED / SERIALIZABLE)",
+              "Parameterized Query ($1 / ?)",
+              "CREATE INDEX CONCURRENTLY",
+              "Expand-and-Contract Pattern"
             ],
-            "a": 0,
-            "explain": "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat."
+            "a": 3,
+            "explain": "Expand-and-Contract Pattern digunakan untuk menambah kolom baru dulu, migrasi data bertahap, baru menghapus kolom lama tanpa downtime."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Koneksi & Keamanan SQL] #3:",
+            "q": "Pada SQL (Migrasi Skema & Zero-Downtime SQL), konsep atau sintaks yang berfungsi untuk membangun indeks pada tabel produksi besar tanpa mengunci operasi tulis aplikasi adalah",
             "options": [
-              "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "CREATE INDEX CONCURRENTLY",
+              "Expand-and-Contract Pattern",
+              "LIKE & Wildcard (%)",
+              "COUNT(*)"
             ],
             "a": 0,
-            "explain": "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat."
+            "explain": "CREATE INDEX CONCURRENTLY digunakan untuk membangun indeks pada tabel produksi besar tanpa mengunci operasi tulis aplikasi."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Koneksi & Keamanan SQL] #4:",
+            "q": "Pada SQL (Migrasi Skema & Zero-Downtime SQL), konsep atau sintaks yang berfungsi untuk menulis skrip migrasi aman (IF NOT EXISTS) agar tidak merusak saat dijalankan ulang adalah",
             "options": [
-              "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "NULLS LAST / FIRST",
+              "Idempotent Migration",
+              "HAVING",
+              "RETURNING id"
             ],
-            "a": 0,
-            "explain": "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat."
+            "a": 1,
+            "explain": "Idempotent Migration digunakan untuk menulis skrip migrasi aman (IF NOT EXISTS) agar tidak merusak saat dijalankan ulang."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Koneksi & Keamanan SQL] #5:",
+            "q": "Pada SQL (Migrasi Skema & Zero-Downtime SQL), konsep atau sintaks yang berfungsi untuk mengambil snapshot database sebelum menjalankan ALTER/DROP besar di produksi adalah",
             "options": [
-              "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "INSERT INTO ... SELECT",
+              "TRUNCATE TABLE",
+              "Backup Sebelum Migrasi Destruktif",
+              "Conditional Aggregation"
             ],
-            "a": 0,
-            "explain": "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat."
+            "a": 2,
+            "explain": "Backup Sebelum Migrasi Destruktif digunakan untuk mengambil snapshot database sebelum menjalankan ALTER/DROP besar di produksi."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Koneksi & Keamanan SQL] #6:",
+            "q": "Apa fungsi utama dari `Versioned Migration Files` dalam topik Migrasi Skema & Zero-Downtime SQL (SQL)?",
             "options": [
-              "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "memeriksa keberadaan baris terkait secara efisien karena berhenti segera saat 1 kecocokan ditemukan",
+              "optimasi planner SQL modern yang menggabungkan CTE agar tetap memanfaatkan indeks tabel",
+              "mencatat setiap perubahan DDL dalam berkas bernomor urut di Git agar reprodusibel",
+              "menambahkan kolom baru ke tabel yang sudah ada tanpa kehilangan data lama"
             ],
-            "a": 0,
-            "explain": "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat."
+            "a": 2,
+            "explain": "Versioned Migration Files berperan untuk mencatat setiap perubahan DDL dalam berkas bernomor urut di Git agar reprodusibel."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Koneksi & Keamanan SQL] #7:",
+            "q": "Apa fungsi utama dari `Expand-and-Contract Pattern` dalam topik Migrasi Skema & Zero-Downtime SQL (SQL)?",
             "options": [
-              "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "mendefinisikan struktur tabel baru beserta kolom, tipe data, dan constraint",
+              "membatasi akses kolom sensitif (seperti password_hash) dengan memberi izin hanya ke View",
+              "menggabungkan ROW_NUMBER() di CTE lalu WHERE rn <= 3 untuk mengambil 3 item teratas per kategori",
+              "menambah kolom baru dulu, migrasi data bertahap, baru menghapus kolom lama tanpa downtime"
             ],
-            "a": 0,
-            "explain": "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat."
+            "a": 3,
+            "explain": "Expand-and-Contract Pattern berperan untuk menambah kolom baru dulu, migrasi data bertahap, baru menghapus kolom lama tanpa downtime."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Koneksi & Keamanan SQL] #8:",
+            "q": "Apa fungsi utama dari `CREATE INDEX CONCURRENTLY` dalam topik Migrasi Skema & Zero-Downtime SQL (SQL)?",
             "options": [
-              "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "membangun indeks pada tabel produksi besar tanpa mengunci operasi tulis aplikasi",
+              "menghitung akumulasi kumulatif dari baris pertama hingga baris saat ini",
+              "menjalankan query dan menampilkan rencana eksekusi aktual beserta waktu nyata tiap node",
+              "menulis filter seperti tgl >= '2026-01-01' alih-alih YEAR(tgl) = 2026 agar indeks tetap terpakai"
             ],
             "a": 0,
-            "explain": "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat."
+            "explain": "CREATE INDEX CONCURRENTLY berperan untuk membangun indeks pada tabel produksi besar tanpa mengunci operasi tulis aplikasi."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Koneksi & Keamanan SQL] #9:",
+            "q": "Apa fungsi utama dari `Idempotent Migration` dalam topik Migrasi Skema & Zero-Downtime SQL (SQL)?",
             "options": [
-              "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "menyertakan kolom tambahan di indeks agar query tuntas lewat Index Only Scan tanpa buka tabel",
+              "menulis skrip migrasi aman (IF NOT EXISTS) agar tidak merusak saat dijalankan ulang",
+              "mengatur keseimbangan antara konsistensi baca dan tingkat paralelisme transaksi",
+              "memisahkan template SQL dari data input user agar karakter kutip tidak dieksekusi sebagai kode"
             ],
-            "a": 0,
-            "explain": "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat."
+            "a": 1,
+            "explain": "Idempotent Migration berperan untuk menulis skrip migrasi aman (IF NOT EXISTS) agar tidak merusak saat dijalankan ulang."
           },
           {
             "type": "mc",
-            "q": "SQL Advance [Koneksi & Keamanan SQL] #10:",
+            "q": "Apa fungsi utama dari `Backup Sebelum Migrasi Destruktif` dalam topik Migrasi Skema & Zero-Downtime SQL (SQL)?",
             "options": [
-              "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat",
-              "Animasi CSS 3D",
-              "Event klik tombol",
-              "Local storage browser"
+              "memakai JSONB untuk atribut opsional dinamis dan kolom biasa untuk data inti yang sering di-JOIN",
+              "menambah kolom baru dulu, migrasi data bertahap, baru menghapus kolom lama tanpa downtime",
+              "mengambil snapshot database sebelum menjalankan ALTER/DROP besar di produksi",
+              "mencari pola substring pada teks dengan % (banyak karakter) dan _ (satu karakter)"
             ],
-            "a": 0,
-            "explain": "Mencegah SQL Injection dengan Prepared Statements dan parameter binding terikat."
+            "a": 2,
+            "explain": "Backup Sebelum Migrasi Destruktif berperan untuk mengambil snapshot database sebelum menjalankan ALTER/DROP besar di produksi."
           }
         ]
       },
       {
         "id": "sql-31",
         "level": "Advance",
-        "title": "SQL Lesson 31",
+        "title": "Master Review SQL",
         "exercises": [
           {
             "type": "mc",
@@ -3887,63 +3797,63 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #1: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Tabel & Kolom), konsep atau sintaks yang berfungsi untuk memetakan objek bisnis nyata menjadi tabel dan karakteristiknya menjadi kolom adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Trade-off Read vs Write",
+              "Soft Delete vs Hard Delete",
+              "Logical Backup (pg_dump/mysqldump)",
+              "Entitas & Atribut"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Entitas & Atribut digunakan untuk memetakan objek bisnis nyata menjadi tabel dan karakteristiknya menjadi kolom."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #2: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Tabel & Kolom), konsep atau sintaks yang berfungsi untuk satu baris data utuh yang mewakili satu instance entitas di dalam tabel adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Row / Tuple (Record)",
+              "Polyglot Persistence",
+              "Anomali Insert & Delete",
+              "Collation & Encoding (UTF-8)"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Row / Tuple (Record) digunakan untuk satu baris data utuh yang mewakili satu instance entitas di dalam tabel."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #3: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Tabel & Kolom), konsep atau sintaks yang berfungsi untuk cetak biru struktur tabel, tipe kolom, relasi, dan batasan integritas basis data adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Generated / Computed Column",
+              "Schema Database",
+              "InnoDB vs PostgreSQL Heap",
+              "PgBouncer / ProxySQL"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Schema Database digunakan untuk cetak biru struktur tabel, tipe kolom, relasi, dan batasan integritas basis data."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #4: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Tabel & Kolom), konsep atau sintaks yang berfungsi untuk menyimpan satu nilai tunggal per sel alih-alih daftar dipisah koma agar mudah di-query adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Biaya Koneksi Database",
+              "Read-Your-Own-Writes",
+              "Atomic Column Value",
+              "Partition Key di Primary Key"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Atomic Column Value digunakan untuk menyimpan satu nilai tunggal per sel alih-alih daftar dipisah koma agar mudah di-query."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #5: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Tabel & Kolom), konsep atau sintaks yang berfungsi untuk konvensi penamaan tabel dan kolom konsisten agar query mudah dibaca lintas sistem adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Drop Old Partition O(1)",
+              "Dead Tuples (MVCC)",
+              "Cache Invalidation",
+              "Naming Convention (snake_case)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Naming Convention (snake_case) digunakan untuk konvensi penamaan tabel dan kolom konsisten agar query mudah dibaca lintas sistem."
           }
         ]
       },
@@ -4009,1079 +3919,1079 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #6: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Key & Relasi), konsep atau sintaks yang berfungsi untuk kunci utama buatan yang stabil dan tidak pernah berubah meski data bisnis seperti email berubah adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Checkpoint",
+              "Index Bloat & REINDEX",
+              "Surrogate Key (ID / UUID)",
+              "Replication Lag"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Surrogate Key (ID / UUID) digunakan untuk kunci utama buatan yang stabil dan tidak pernah berubah meski data bisnis seperti email berubah."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #7: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Key & Relasi), konsep atau sintaks yang berfungsi untuk kunci unik yang berasal dari atribut dunia nyata seperti NIK atau kode ISBN adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Primary-Replica Architecture",
+              "List & Hash Partitioning",
+              "Kapan Meilisearch / Elasticsearch",
+              "Natural Key"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Natural Key digunakan untuk kunci unik yang berasal dari atribut dunia nyata seperti NIK atau kode ISBN."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #8: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Key & Relasi), konsep atau sintaks yang berfungsi untuk gabungan dua kolom (mis. user_id + role_id) sebagai pengenal unik pada tabel penghubung adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Composite Primary Key",
+              "Stop Words & Stemming",
+              "Cache-Aside (Lazy Loading)",
+              "Phantom Read"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Composite Primary Key digunakan untuk gabungan dua kolom (mis. user_id + role_id) sebagai pengenal unik pada tabel penghubung."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #9: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Key & Relasi), konsep atau sintaks yang berfungsi untuk jaminan database bahwa setiap Foreign Key selalu menunjuk ke Primary Key yang valid adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Non-Repeatable Read",
+              "Referential Integrity",
+              "Duplicate Redundant Index",
+              "CAP Theorem"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Referential Integrity digunakan untuk jaminan database bahwa setiap Foreign Key selalu menunjuk ke Primary Key yang valid."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #10: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Key & Relasi), konsep atau sintaks yang berfungsi untuk mengatur perilaku otomatis saat baris induk dihapus: ikut menghapus anak atau menolak penghapusan adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Vitess / Citus",
+              "OLAP (Analytical)",
+              "ON DELETE CASCADE / RESTRICT",
+              "Hybrid Search (BM25 + Vector)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "ON DELETE CASCADE / RESTRICT digunakan untuk mengatur perilaku otomatis saat baris induk dihapus: ikut menghapus anak atau menolak penghapusan."
           }
         ]
       },
       {
         "id": "db-3",
         "level": "Dasar",
-        "title": "DB Lesson 3",
+        "title": "Relasi One-to-One & One-to-Many",
         "exercises": [
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #11: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Relasi One-to-One & One-to-Many), konsep atau sintaks yang berfungsi untuk relasi paling umum di mana Foreign Key diletakkan di sisi tabel \"banyak\" (mis. orders.user_id) adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Slow Query Log",
+              "One-to-Many (1:N)",
+              "Dirty Read",
+              "Unused Index Audit"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "One-to-Many (1:N) digunakan untuk relasi paling umum di mana Foreign Key diletakkan di sisi tabel \"banyak\" (mis. orders.user_id)."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #12: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Relasi One-to-One & One-to-Many), konsep atau sintaks yang berfungsi untuk memisahkan profil tambahan atau data sensitif dengan Foreign Key ber-constraint UNIQUE adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Summary / Rollup Table",
+              "Consistent Hashing",
+              "One-to-One (1:1)",
+              "OLTP (Transactional)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "One-to-One (1:1) digunakan untuk memisahkan profil tambahan atau data sensitif dengan Foreign Key ber-constraint UNIQUE."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #13: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Relasi One-to-One & One-to-Many), konsep atau sintaks yang berfungsi untuk tabel induk pemilik Primary Key yang dirujuk oleh tabel anak pemilik Foreign Key adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Vector Clocks & CRDT",
+              "Cosine Similarity / L2 Distance",
+              "Retention Policy Otomatis",
+              "Parent vs Child Table"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Parent vs Child Table digunakan untuk tabel induk pemilik Primary Key yang dirujuk oleh tabel anak pemilik Foreign Key."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #14: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Relasi One-to-One & One-to-Many), konsep atau sintaks yang berfungsi untuk data anak yang kehilangan induknya akibat tidak dipasangnya Foreign Key constraint adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Orphan Record",
+              "Hypertable (TimescaleDB)",
+              "Cross-Region Encrypted Backups",
+              "Query N+1 Problem"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Orphan Record digunakan untuk data anak yang kehilangan induknya akibat tidak dipasangnya Foreign Key constraint."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #15: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Relasi One-to-One & One-to-Many), konsep atau sintaks yang berfungsi untuk diagram visual untuk merancang entitas, atribut, dan kardinalitas relasi sebelum membuat tabel adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "IOPS & Throughput Disk",
+              "ERD (Entity Relationship Diagram)",
+              "EXPLAIN ANALYZE + pg_stat_statements",
+              "Naming Convention (snake_case)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "ERD (Entity Relationship Diagram) digunakan untuk diagram visual untuk merancang entitas, atribut, dan kardinalitas relasi sebelum membuat tabel."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #16: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `One-to-Many (1:N)` dalam topik Relasi One-to-One & One-to-Many (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "memastikan kolom wajib tidak pernah menerima nilai kosong saat INSERT atau UPDATE",
+              "relasi paling umum di mana Foreign Key diletakkan di sisi tabel \"banyak\" (mis. orders.user_id)",
+              "indeks paling efektif pada kolom bernilai sangat beragam (seperti email), bukan boolean 2 nilai",
+              "menyimpan kunci unik permintaan pembayaran agar retry jaringan tidak menagih dua kali"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "One-to-Many (1:N) berperan untuk relasi paling umum di mana Foreign Key diletakkan di sisi tabel \"banyak\" (mis. orders.user_id)."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #17: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `One-to-One (1:1)` dalam topik Relasi One-to-One & One-to-Many (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "mempertahankan riwayat transaksi finansial demi kepatuhan hukum ketimbang menghapus permanen",
+              "mengekspor skema dan data menjadi berkas SQL portabel untuk pemulihan atau migrasi",
+              "memisahkan profil tambahan atau data sensitif dengan Foreign Key ber-constraint UNIQUE",
+              "hubungan di mana nilai satu kolom menentukan secara unik nilai kolom lainnya"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "One-to-One (1:1) berperan untuk memisahkan profil tambahan atau data sensitif dengan Foreign Key ber-constraint UNIQUE."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #18: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Parent vs Child Table` dalam topik Relasi One-to-One & One-to-Many (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "kesulitan menambah atau menghapus data independen karena tercampur dalam satu tabel",
+              "memastikan penyimpanan emoji, karakter internasional, dan aturan penyortiran akurat",
+              "mempercepat pencarian teks penuh (Full-Text Search), array, dan isi JSONB",
+              "tabel induk pemilik Primary Key yang dirujuk oleh tabel anak pemilik Foreign Key"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Parent vs Child Table berperan untuk tabel induk pemilik Primary Key yang dirujuk oleh tabel anak pemilik Foreign Key."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #19: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Orphan Record` dalam topik Relasi One-to-One & One-to-Many (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "data anak yang kehilangan induknya akibat tidak dipasangnya Foreign Key constraint",
+              "perbedaan tabel terklaster berdasarkan PK (InnoDB) vs heap terpisah dari indeks (PostgreSQL)",
+              "lapisan connection pooler ringan yang menyalurkan ribuan koneksi aplikasi ke puluhan koneksi DB nyata",
+              "pengiriman catatan WAL secara kontinyu dari Primary ke Replica"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Orphan Record berperan untuk data anak yang kehilangan induknya akibat tidak dipasangnya Foreign Key constraint."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #20: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `ERD (Entity Relationship Diagram)` dalam topik Relasi One-to-One & One-to-Many (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "mengarahkan pembacaan segera setelah mutasi tetap ke Primary agar pengguna melihat data terbarunya",
+              "diagram visual untuk merancang entitas, atribut, dan kardinalitas relasi sebelum membuat tabel",
+              "syarat menyertakan kolom partisi pada kunci unik agar keunikan terjamin lintas partisi",
+              "proses latar belakang otomatis yang membersihkan dead tuples dan memperbarui statistik planner"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "ERD (Entity Relationship Diagram) berperan untuk diagram visual untuk merancang entitas, atribut, dan kardinalitas relasi sebelum membuat tabel."
           }
         ]
       },
       {
         "id": "db-4",
         "level": "Dasar",
-        "title": "DB Lesson 4",
+        "title": "Relasi Many-to-Many & Junction Table",
         "exercises": [
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #21: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Relasi Many-to-Many & Junction Table), konsep atau sintaks yang berfungsi untuk tabel perantara (mis. enrollments) yang memecah relasi N:M menjadi dua relasi 1:N adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Junction / Pivot Table",
+              "CDC (Change Data Capture)",
+              "CQRS Pattern",
+              "Automated Failover Drill"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Junction / Pivot Table digunakan untuk tabel perantara (mis. enrollments) yang memecah relasi N:M menjadi dua relasi 1:N."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #22: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Relasi Many-to-Many & Junction Table), konsep atau sintaks yang berfungsi untuk menyimpan metadata relasi seperti tanggal_daftar atau peran di tabel penghubung adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Geo-Partitioning (Data Residency)",
+              "Atribut pada Tabel Pivot",
+              "Backward-Compatible Schema",
+              "ACID + MVCC + Pooling"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Atribut pada Tabel Pivot digunakan untuk menyimpan metadata relasi seperti tanggal_daftar atau peran di tabel penghubung."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #23: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Relasi Many-to-Many & Junction Table), konsep atau sintaks yang berfungsi untuk mencegah duplikasi relasi yang sama (mis. siswa mendaftar kelas sama dua kali) adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Normalisasi 3NF + Indeks Tepat",
+              "Schema Database",
+              "Unique Constraint Pasangan",
+              "ON DELETE CASCADE / RESTRICT"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Unique Constraint Pasangan digunakan untuk mencegah duplikasi relasi yang sama (mis. siswa mendaftar kelas sama dua kali)."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #24: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Relasi Many-to-Many & Junction Table), konsep atau sintaks yang berfungsi untuk tabel yang merujuk dirinya sendiri untuk struktur komentar berbalas atau kategori bersarang adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Referential Integrity",
+              "Junction / Pivot Table",
+              "TIMESTAMPTZ (UTC)",
+              "Self-Referencing Relation"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Self-Referencing Relation digunakan untuk tabel yang merujuk dirinya sendiri untuk struktur komentar berbalas atau kategori bersarang."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #25: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Relasi Many-to-Many & Junction Table), konsep atau sintaks yang berfungsi untuk relasi fleksibel tanpa FK native yang berisiko kehilangan integritas rujukan di level DB adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Polymorphic Association Trade-off",
+              "VARCHAR vs TEXT",
+              "DEFAULT Value",
+              "Snapshot Harga di order_items"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Polymorphic Association Trade-off digunakan untuk relasi fleksibel tanpa FK native yang berisiko kehilangan integritas rujukan di level DB."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #26: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Junction / Pivot Table` dalam topik Relasi Many-to-Many & Junction Table (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "tabel perantara (mis. enrollments) yang memecah relasi N:M menjadi dua relasi 1:N",
+              "mencegah tumpang tindih rentang jadwal pemesanan ruang atau kamar di PostgreSQL",
+              "satuan baca-tulis terkecil yang dipindahkan database antara disk dan memori",
+              "setiap koneksi langsung memakan proses/RAM server sehingga ratusan serverless function bisa melumpuhkan DB"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Junction / Pivot Table berperan untuk tabel perantara (mis. enrollments) yang memecah relasi N:M menjadi dua relasi 1:N."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #27: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Atribut pada Tabel Pivot` dalam topik Relasi Many-to-Many & Junction Table (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "penumpukan ruang kosong pada indeks akibat banyak UPDATE/DELETE yang perlu perawatan berkala",
+              "menyimpan metadata relasi seperti tanggal_daftar atau peran di tabel penghubung",
+              "jeda singkat (milidetik–detik) sebelum perubahan di Primary muncul pada Read Replica",
+              "menghapus data log lama seketika lewat DROP TABLE partisi tanpa memicu beban VACUUM"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Atribut pada Tabel Pivot berperan untuk menyimpan metadata relasi seperti tanggal_daftar atau peran di tabel penghubung."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #28: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Unique Constraint Pasangan` dalam topik Relasi Many-to-Many & Junction Table (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "membagi baris berdasarkan wilayah/tenant (List) atau sebaran merata hash ID (Hash)",
+              "beralih ke mesin pencari khusus saat butuh facet kompleks, sinonim kaya, dan skala sangat besar",
+              "mencegah duplikasi relasi yang sama (mis. siswa mendaftar kelas sama dua kali)",
+              "menulis data ke cache dan database bersamaan agar cache selalu segar"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Unique Constraint Pasangan berperan untuk mencegah duplikasi relasi yang sama (mis. siswa mendaftar kelas sama dua kali)."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #29: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Self-Referencing Relation` dalam topik Relasi Many-to-Many & Junction Table (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "aplikasi cek Redis dulu; jika miss baru baca DB lalu simpan hasilnya ke cache dengan TTL",
+              "munculnya baris baru yang memenuhi kondisi WHERE saat query diulang dalam transaksi sama",
+              "menerima duplikasi terkendali hanya setelah profil query membuktikan JOIN menjadi bottleneck",
+              "tabel yang merujuk dirinya sendiri untuk struktur komentar berbalas atau kategori bersarang"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Self-Referencing Relation berperan untuk tabel yang merujuk dirinya sendiri untuk struktur komentar berbalas atau kategori bersarang."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #30: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Polymorphic Association Trade-off` dalam topik Relasi Many-to-Many & Junction Table (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "relasi fleksibel tanpa FK native yang berisiko kehilangan integritas rujukan di level DB",
+              "menghapus indeks (a) bila indeks komposit (a, b) sudah ada dan melayaninya",
+              "saat terjadi partisi jaringan (P), sistem terdistribusi harus memilih antara Consistency (C) atau Availability (A)",
+              "menyimpan data per kolom sehingga kompresi sangat tinggi dan agregasi SUM/AVG super cepat"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Polymorphic Association Trade-off berperan untuk relasi fleksibel tanpa FK native yang berisiko kehilangan integritas rujukan di level DB."
           }
         ]
       },
       {
         "id": "db-5",
         "level": "Dasar",
-        "title": "DB Lesson 5",
+        "title": "Tipe Data Relasional",
         "exercises": [
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #31: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Tipe Data Relasional), konsep atau sintaks yang berfungsi untuk menyimpan nilai mata uang secara presisi eksak tanpa galat pembulatan biner FLOAT adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Entitas & Atribut",
+              "Composite Primary Key",
+              "ERD (Entity Relationship Diagram)",
+              "DECIMAL / NUMERIC untuk Uang"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "DECIMAL / NUMERIC untuk Uang digunakan untuk menyimpan nilai mata uang secara presisi eksak tanpa galat pembulatan biner FLOAT."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #32: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Tipe Data Relasional), konsep atau sintaks yang berfungsi untuk memilih teks berbatas panjang eksplisit vs teks panjang bebas tanpa penalti performa di Postgres adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "VARCHAR vs TEXT",
+              "Orphan Record",
+              "DECIMAL / NUMERIC untuk Uang",
+              "CHECK Constraint"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "VARCHAR vs TEXT digunakan untuk memilih teks berbatas panjang eksplisit vs teks panjang bebas tanpa penalti performa di Postgres."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #33: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Tipe Data Relasional), konsep atau sintaks yang berfungsi untuk menyimpan waktu lengkap zona waktu agar konsisten bagi pengguna di berbagai wilayah adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "UNIQUE Constraint",
+              "TIMESTAMPTZ (UTC)",
+              "Primary Key Auto-Index",
+              "RDBMS (PostgreSQL/MySQL)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "TIMESTAMPTZ (UTC) digunakan untuk menyimpan waktu lengkap zona waktu agar konsisten bagi pengguna di berbagai wilayah."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #34: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Tipe Data Relasional), konsep atau sintaks yang berfungsi untuk mewakili status biner benar/salah serta himpunan status terbatas yang tervalidasi adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Idempotency Key Table",
+              "Point-in-Time Recovery (PITR)",
+              "BOOLEAN & ENUM",
+              "Kapan Berhenti di 3NF/BCNF"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "BOOLEAN & ENUM digunakan untuk mewakili status biner benar/salah serta himpunan status terbatas yang tervalidasi."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #35: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Tipe Data Relasional), konsep atau sintaks yang berfungsi untuk memakai BIGINT agar pengenal auto-increment tidak mentok pada batas ~2,1 miliar baris adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Functional Dependency",
+              "Deferrable Constraint",
+              "Hash Index",
+              "BIGINT vs INT untuk ID"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "BIGINT vs INT untuk ID digunakan untuk memakai BIGINT agar pengenal auto-increment tidak mentok pada batas ~2,1 miliar baris."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #36: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `DECIMAL / NUMERIC untuk Uang` dalam topik Tipe Data Relasional (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "mengurutkan hasil pencarian berdasarkan kecocokan judul dan frekuensi kata kunci",
+              "persentase pembacaan dari RAM buffer pool (target produksi sehat > 99%)",
+              "membaca baris yang sama dua kali dalam satu transaksi namun nilainya berubah di tengah jalan",
+              "menyimpan nilai mata uang secara presisi eksak tanpa galat pembulatan biner FLOAT"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "DECIMAL / NUMERIC untuk Uang berperan untuk menyimpan nilai mata uang secara presisi eksak tanpa galat pembulatan biner FLOAT."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #37: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `VARCHAR vs TEXT` dalam topik Tipe Data Relasional (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "memilih teks berbatas panjang eksplisit vs teks panjang bebas tanpa penalti performa di Postgres",
+              "anomali membaca data dari transaksi lain yang belum di-COMMIT dan bisa saja di-ROLLBACK",
+              "menghapus indeks yang nol kali dipakai di produksi agar kecepatan tulis dan ruang disk meningkat",
+              "middleware dan ekstensi yang mengotomatiskan sharding untuk MySQL dan PostgreSQL"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "VARCHAR vs TEXT berperan untuk memilih teks berbatas panjang eksplisit vs teks panjang bebas tanpa penalti performa di Postgres."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #38: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `TIMESTAMPTZ (UTC)` dalam topik Tipe Data Relasional (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "meminimalkan pemindahan data ketika jumlah node shard ditambah atau dikurangi",
+              "menyimpan waktu lengkap zona waktu agar konsisten bagi pengguna di berbagai wilayah",
+              "dioptimalkan untuk ribuan transaksi baca/tulis singkat harian seperti e-commerce (row-oriented)",
+              "indeks Approximate Nearest Neighbor (ANN) yang mempercepat pencarian kemiripan jutaan vektor"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "TIMESTAMPTZ (UTC) berperan untuk menyimpan waktu lengkap zona waktu agar konsisten bagi pengguna di berbagai wilayah."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #39: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `BOOLEAN & ENUM` dalam topik Tipe Data Relasional (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "metrik matematis untuk mengukur kedekatan makna antara dua vektor embedding",
+              "menghapus atau memampatkan data sensor lama sesuai aturan usia penyimpanan",
+              "mewakili status biner benar/salah serta himpunan status terbatas yang tervalidasi",
+              "menulis ke skema lama dan baru bersamaan selama proses pemindahan data antar tabel atau engine"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "BOOLEAN & ENUM berperan untuk mewakili status biner benar/salah serta himpunan status terbatas yang tervalidasi."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #40: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `BIGINT vs INT untuk ID` dalam topik Tipe Data Relasional (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region",
+              "masalah klasik ORM menjalankan 1 query induk lalu N query terpisah dalam loop — diatasi dengan JOIN/IN",
+              "strategi keandalan, pemulihan bencana, dan skalabilitas data jangka panjang",
+              "memakai BIGINT agar pengenal auto-increment tidak mentok pada batas ~2,1 miliar baris"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "BIGINT vs INT untuk ID berperan untuk memakai BIGINT agar pengenal auto-increment tidak mentok pada batas ~2,1 miliar baris."
           }
         ]
       },
       {
         "id": "db-6",
         "level": "Dasar",
-        "title": "DB Lesson 6",
+        "title": "Constraint & Integritas Data",
         "exercises": [
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #41: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Constraint & Integritas Data), konsep atau sintaks yang berfungsi untuk memastikan kolom wajib tidak pernah menerima nilai kosong saat INSERT atau UPDATE adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Trade-off Read vs Write",
+              "Soft Delete vs Hard Delete",
+              "NOT NULL Constraint",
+              "Logical Backup (pg_dump/mysqldump)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "NOT NULL Constraint digunakan untuk memastikan kolom wajib tidak pernah menerima nilai kosong saat INSERT atau UPDATE."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #42: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Constraint & Integritas Data), konsep atau sintaks yang berfungsi untuk menolak duplikasi nilai pada kolom penting seperti email atau username di level database adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Polyglot Persistence",
+              "Anomali Insert & Delete",
+              "Collation & Encoding (UTF-8)",
+              "UNIQUE Constraint"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "UNIQUE Constraint digunakan untuk menolak duplikasi nilai pada kolom penting seperti email atau username di level database."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #43: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Constraint & Integritas Data), konsep atau sintaks yang berfungsi untuk memvalidasi aturan domain seperti stok >= 0 atau diskon BETWEEN 0 AND 100 adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "CHECK Constraint",
+              "Generated / Computed Column",
+              "InnoDB vs PostgreSQL Heap",
+              "PgBouncer / ProxySQL"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "CHECK Constraint digunakan untuk memvalidasi aturan domain seperti stok >= 0 atau diskon BETWEEN 0 AND 100."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #44: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Constraint & Integritas Data), konsep atau sintaks yang berfungsi untuk mengisi nilai otomatis seperti CURRENT_TIMESTAMP atau status awal saat kolom tak disertakan adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Biaya Koneksi Database",
+              "DEFAULT Value",
+              "Read-Your-Own-Writes",
+              "Partition Key di Primary Key"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "DEFAULT Value digunakan untuk mengisi nilai otomatis seperti CURRENT_TIMESTAMP atau status awal saat kolom tak disertakan."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #45: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Constraint & Integritas Data), konsep atau sintaks yang berfungsi untuk menjaga kebersihan data walau aplikasi diakses dari banyak layanan atau skrip berbeda adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Drop Old Partition O(1)",
+              "Dead Tuples (MVCC)",
+              "Database-Level Guard",
+              "Cache Invalidation"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Database-Level Guard digunakan untuk menjaga kebersihan data walau aplikasi diakses dari banyak layanan atau skrip berbeda."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #46: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `NOT NULL Constraint` dalam topik Constraint & Integritas Data (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "rumus konsistensi sistem terdistribusi agar pembacaan selalu beririsan dengan penulisan terbaru",
+              "representasi numerik berdimensi tinggi yang menangkap makna semantik teks atau gambar",
+              "memastikan kolom wajib tidak pernah menerima nilai kosong saat INSERT atau UPDATE",
+              "partisi waktu otomatis dan kompresi tinggi untuk data metrik dan telemetri"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "NOT NULL Constraint berperan untuk memastikan kolom wajib tidak pernah menerima nilai kosong saat INSERT atau UPDATE."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #47: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `UNIQUE Constraint` dalam topik Constraint & Integritas Data (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "memisahkan model penulisan (Command) dari model pembacaan (Query) yang dioptimalkan terpisah",
+              "latihan berkala memindahkan trafik ke region cadangan agar prosedur darurat teruji nyata",
+              "memastikan kapasitas baca-tulis NVMe/SSD mencukupi beban puncak transaksi dan checkpoint",
+              "menolak duplikasi nilai pada kolom penting seperti email atau username di level database"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "UNIQUE Constraint berperan untuk menolak duplikasi nilai pada kolom penting seperti email atau username di level database."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #48: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `CHECK Constraint` dalam topik Constraint & Integritas Data (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "memvalidasi aturan domain seperti stok >= 0 atau diskon BETWEEN 0 AND 100",
+              "memastikan versi aplikasi lama dan baru dapat berjalan bersamaan pada skema yang sama saat rolling deploy",
+              "menjamin konsistensi transaksi finansial di bawah ribuan koneksi bersamaan",
+              "menyimpan satu nilai tunggal per sel alih-alih daftar dipisah koma agar mudah di-query"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "CHECK Constraint berperan untuk memvalidasi aturan domain seperti stok >= 0 atau diskon BETWEEN 0 AND 100."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #49: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `DEFAULT Value` dalam topik Constraint & Integritas Data (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "cetak biru struktur tabel, tipe kolom, relasi, dan batasan integritas basis data",
+              "mengisi nilai otomatis seperti CURRENT_TIMESTAMP atau status awal saat kolom tak disertakan",
+              "mengatur perilaku otomatis saat baris induk dihapus: ikut menghapus anak atau menolak penghapusan",
+              "menyimpan metadata relasi seperti tanggal_daftar atau peran di tabel penghubung"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "DEFAULT Value berperan untuk mengisi nilai otomatis seperti CURRENT_TIMESTAMP atau status awal saat kolom tak disertakan."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #50: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Database-Level Guard` dalam topik Constraint & Integritas Data (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "tabel perantara (mis. enrollments) yang memecah relasi N:M menjadi dua relasi 1:N",
+              "menyimpan waktu lengkap zona waktu agar konsisten bagi pengguna di berbagai wilayah",
+              "menjaga kebersihan data walau aplikasi diakses dari banyak layanan atau skrip berbeda",
+              "menambahkan kolom pengenal organisasi di setiap tabel untuk mengisolasi data antar pelanggan SaaS"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Database-Level Guard berperan untuk menjaga kebersihan data walau aplikasi diakses dari banyak layanan atau skrip berbeda."
           }
         ]
       },
       {
         "id": "db-7",
         "level": "Dasar",
-        "title": "DB Lesson 7",
+        "title": "Pengenalan Indexing (B-Tree)",
         "exercises": [
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #51: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Pengenalan Indexing (B-Tree)), konsep atau sintaks yang berfungsi untuk struktur pohon seimbang default yang mempercepat pencarian =, <, >, BETWEEN, dan ORDER BY adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Checkpoint",
+              "B-Tree Index",
+              "Index Bloat & REINDEX",
+              "Replication Lag"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "B-Tree Index digunakan untuk struktur pohon seimbang default yang mempercepat pencarian =, <, >, BETWEEN, dan ORDER BY."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #52: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Pengenalan Indexing (B-Tree)), konsep atau sintaks yang berfungsi untuk indeks mempercepat SELECT secara drastis tetapi menambah sedikit biaya saat INSERT/UPDATE/DELETE adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Primary-Replica Architecture",
+              "List & Hash Partitioning",
+              "Trade-off Read vs Write",
+              "Kapan Meilisearch / Elasticsearch"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Trade-off Read vs Write digunakan untuk indeks mempercepat SELECT secara drastis tetapi menambah sedikit biaya saat INSERT/UPDATE/DELETE."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #53: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Pengenalan Indexing (B-Tree)), konsep atau sintaks yang berfungsi untuk indeks paling efektif pada kolom bernilai sangat beragam (seperti email), bukan boolean 2 nilai adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Stop Words & Stemming",
+              "Cache-Aside (Lazy Loading)",
+              "Phantom Read",
+              "Selectivity (Kardinalitas)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Selectivity (Kardinalitas) digunakan untuk indeks paling efektif pada kolom bernilai sangat beragam (seperti email), bukan boolean 2 nilai."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #54: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Pengenalan Indexing (B-Tree)), konsep atau sintaks yang berfungsi untuk indeks unik yang otomatis dibuat oleh RDBMS pada setiap kolom Primary Key adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Primary Key Auto-Index",
+              "Non-Repeatable Read",
+              "Duplicate Redundant Index",
+              "CAP Theorem"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Primary Key Auto-Index digunakan untuk indeks unik yang otomatis dibuat oleh RDBMS pada setiap kolom Primary Key."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #55: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Pengenalan Indexing (B-Tree)), konsep atau sintaks yang berfungsi untuk praktik wajib mengindeks kolom Foreign Key agar JOIN dan ON DELETE CASCADE cepat adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Vitess / Citus",
+              "Foreign Key Indexing",
+              "OLAP (Analytical)",
+              "Hybrid Search (BM25 + Vector)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Foreign Key Indexing digunakan untuk praktik wajib mengindeks kolom Foreign Key agar JOIN dan ON DELETE CASCADE cepat."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #56: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `B-Tree Index` dalam topik Pengenalan Indexing (B-Tree) (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "memproyeksikan pertumbuhan ukuran tabel dan indeks 6–12 bulan ke depan berdasarkan tren trafik",
+              "struktur pohon seimbang default yang mempercepat pencarian =, <, >, BETWEEN, dan ORDER BY",
+              "satu baris data utuh yang mewakili satu instance entitas di dalam tabel",
+              "jaminan database bahwa setiap Foreign Key selalu menunjuk ke Primary Key yang valid"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "B-Tree Index berperan untuk struktur pohon seimbang default yang mempercepat pencarian =, <, >, BETWEEN, dan ORDER BY."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #57: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Trade-off Read vs Write` dalam topik Pengenalan Indexing (B-Tree) (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "gabungan dua kolom (mis. user_id + role_id) sebagai pengenal unik pada tabel penghubung",
+              "diagram visual untuk merancang entitas, atribut, dan kardinalitas relasi sebelum membuat tabel",
+              "indeks mempercepat SELECT secara drastis tetapi menambah sedikit biaya saat INSERT/UPDATE/DELETE",
+              "memilih teks berbatas panjang eksplisit vs teks panjang bebas tanpa penalti performa di Postgres"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Trade-off Read vs Write berperan untuk indeks mempercepat SELECT secara drastis tetapi menambah sedikit biaya saat INSERT/UPDATE/DELETE."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #58: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Selectivity (Kardinalitas)` dalam topik Pengenalan Indexing (B-Tree) (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "menyimpan nilai mata uang secara presisi eksak tanpa galat pembulatan biner FLOAT",
+              "memvalidasi aturan domain seperti stok >= 0 atau diskon BETWEEN 0 AND 100",
+              "praktik wajib mengindeks kolom Foreign Key agar JOIN dan ON DELETE CASCADE cepat",
+              "indeks paling efektif pada kolom bernilai sangat beragam (seperti email), bukan boolean 2 nilai"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Selectivity (Kardinalitas) berperan untuk indeks paling efektif pada kolom bernilai sangat beragam (seperti email), bukan boolean 2 nilai."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #59: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Primary Key Auto-Index` dalam topik Pengenalan Indexing (B-Tree) (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "indeks unik yang otomatis dibuat oleh RDBMS pada setiap kolom Primary Key",
+              "unggul untuk data terstruktur berelasi kuat, transaksi ACID ketat, dan query analitik kompleks",
+              "memverifikasi berkas cadangan secara rutin karena backup yang tak pernah diuji belum terjamin",
+              "memecah tabel besar menjadi beberapa tabel kecil tanpa kehilangan informasi saat di-JOIN kembali"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Primary Key Auto-Index berperan untuk indeks unik yang otomatis dibuat oleh RDBMS pada setiap kolom Primary Key."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #60: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Foreign Key Indexing` dalam topik Pengenalan Indexing (B-Tree) (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "memulihkan database ke detik tepat sebelum kesalahan hapus data menggunakan arsip WAL",
+              "praktik wajib mengindeks kolom Foreign Key agar JOIN dan ON DELETE CASCADE cepat",
+              "titik keseimbangan ideal antara bebas duplikasi dan kemudahan query aplikasi",
+              "mencatat setiap perubahan ke log sekuensial di disk dulu agar data tahan mati listrik (Durability)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Foreign Key Indexing berperan untuk praktik wajib mengindeks kolom Foreign Key agar JOIN dan ON DELETE CASCADE cepat."
           }
         ]
       },
       {
         "id": "db-8",
         "level": "Dasar",
-        "title": "DB Lesson 8",
+        "title": "Desain Skema E-Commerce & SaaS",
         "exercises": [
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #61: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Desain Skema E-Commerce & SaaS), konsep atau sintaks yang berfungsi untuk menyimpan harga produk saat transaksi terjadi agar riwayat faktur tidak berubah saat harga naik adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Snapshot Harga di order_items",
+              "Slow Query Log",
+              "Dirty Read",
+              "Unused Index Audit"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Snapshot Harga di order_items digunakan untuk menyimpan harga produk saat transaksi terjadi agar riwayat faktur tidak berubah saat harga naik."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #62: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Desain Skema E-Commerce & SaaS), konsep atau sintaks yang berfungsi untuk menambahkan kolom pengenal organisasi di setiap tabel untuk mengisolasi data antar pelanggan SaaS adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Summary / Rollup Table",
+              "Multi-Tenant tenant_id",
+              "Consistent Hashing",
+              "OLTP (Transactional)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Multi-Tenant tenant_id digunakan untuk menambahkan kolom pengenal organisasi di setiap tabel untuk mengisolasi data antar pelanggan SaaS."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #63: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Desain Skema E-Commerce & SaaS), konsep atau sintaks yang berfungsi untuk mencatat jejak waktu pembuatan dan pembaruan terakhir di setiap tabel inti adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Vector Clocks & CRDT",
+              "Cosine Similarity / L2 Distance",
+              "Audit Columns (created_at, updated_at)",
+              "Retention Policy Otomatis"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Audit Columns (created_at, updated_at) digunakan untuk mencatat jejak waktu pembuatan dan pembaruan terakhir di setiap tabel inti."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #64: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Desain Skema E-Commerce & SaaS), konsep atau sintaks yang berfungsi untuk mempertahankan riwayat transaksi finansial demi kepatuhan hukum ketimbang menghapus permanen adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Hypertable (TimescaleDB)",
+              "Cross-Region Encrypted Backups",
+              "Query N+1 Problem",
+              "Soft Delete vs Hard Delete"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Soft Delete vs Hard Delete digunakan untuk mempertahankan riwayat transaksi finansial demi kepatuhan hukum ketimbang menghapus permanen."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #65: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Desain Skema E-Commerce & SaaS), konsep atau sintaks yang berfungsi untuk menyimpan kunci unik permintaan pembayaran agar retry jaringan tidak menagih dua kali adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Idempotency Key Table",
+              "IOPS & Throughput Disk",
+              "EXPLAIN ANALYZE + pg_stat_statements",
+              "Naming Convention (snake_case)"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Idempotency Key Table digunakan untuk menyimpan kunci unik permintaan pembayaran agar retry jaringan tidak menagih dua kali."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #66: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Snapshot Harga di order_items` dalam topik Desain Skema E-Commerce & SaaS (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "menyimpan harga produk saat transaksi terjadi agar riwayat faktur tidak berubah saat harga naik",
+              "memastikan kolom wajib tidak pernah menerima nilai kosong saat INSERT atau UPDATE",
+              "indeks paling efektif pada kolom bernilai sangat beragam (seperti email), bukan boolean 2 nilai",
+              "menyimpan kunci unik permintaan pembayaran agar retry jaringan tidak menagih dua kali"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Snapshot Harga di order_items berperan untuk menyimpan harga produk saat transaksi terjadi agar riwayat faktur tidak berubah saat harga naik."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #67: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Multi-Tenant tenant_id` dalam topik Desain Skema E-Commerce & SaaS (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "mempertahankan riwayat transaksi finansial demi kepatuhan hukum ketimbang menghapus permanen",
+              "menambahkan kolom pengenal organisasi di setiap tabel untuk mengisolasi data antar pelanggan SaaS",
+              "mengekspor skema dan data menjadi berkas SQL portabel untuk pemulihan atau migrasi",
+              "hubungan di mana nilai satu kolom menentukan secara unik nilai kolom lainnya"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Multi-Tenant tenant_id berperan untuk menambahkan kolom pengenal organisasi di setiap tabel untuk mengisolasi data antar pelanggan SaaS."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #68: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Audit Columns (created_at, updated_at)` dalam topik Desain Skema E-Commerce & SaaS (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "kesulitan menambah atau menghapus data independen karena tercampur dalam satu tabel",
+              "memastikan penyimpanan emoji, karakter internasional, dan aturan penyortiran akurat",
+              "mencatat jejak waktu pembuatan dan pembaruan terakhir di setiap tabel inti",
+              "mempercepat pencarian teks penuh (Full-Text Search), array, dan isi JSONB"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Audit Columns (created_at, updated_at) berperan untuk mencatat jejak waktu pembuatan dan pembaruan terakhir di setiap tabel inti."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #69: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Soft Delete vs Hard Delete` dalam topik Desain Skema E-Commerce & SaaS (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "perbedaan tabel terklaster berdasarkan PK (InnoDB) vs heap terpisah dari indeks (PostgreSQL)",
+              "lapisan connection pooler ringan yang menyalurkan ribuan koneksi aplikasi ke puluhan koneksi DB nyata",
+              "pengiriman catatan WAL secara kontinyu dari Primary ke Replica",
+              "mempertahankan riwayat transaksi finansial demi kepatuhan hukum ketimbang menghapus permanen"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Soft Delete vs Hard Delete berperan untuk mempertahankan riwayat transaksi finansial demi kepatuhan hukum ketimbang menghapus permanen."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #70: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Idempotency Key Table` dalam topik Desain Skema E-Commerce & SaaS (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "menyimpan kunci unik permintaan pembayaran agar retry jaringan tidak menagih dua kali",
+              "mengarahkan pembacaan segera setelah mutasi tetap ke Primary agar pengguna melihat data terbarunya",
+              "syarat menyertakan kolom partisi pada kunci unik agar keunikan terjamin lintas partisi",
+              "proses latar belakang otomatis yang membersihkan dead tuples dan memperbarui statistik planner"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Idempotency Key Table berperan untuk menyimpan kunci unik permintaan pembayaran agar retry jaringan tidak menagih dua kali."
           }
         ]
       },
       {
         "id": "db-9",
         "level": "Dasar",
-        "title": "DB Lesson 9",
+        "title": "SQL vs NoSQL (Document & Key-Value)",
         "exercises": [
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #71: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (SQL vs NoSQL (Document & Key-Value)), konsep atau sintaks yang berfungsi untuk unggul untuk data terstruktur berelasi kuat, transaksi ACID ketat, dan query analitik kompleks adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "CDC (Change Data Capture)",
+              "CQRS Pattern",
+              "Automated Failover Drill",
+              "RDBMS (PostgreSQL/MySQL)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "RDBMS (PostgreSQL/MySQL) digunakan untuk unggul untuk data terstruktur berelasi kuat, transaksi ACID ketat, dan query analitik kompleks."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #72: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (SQL vs NoSQL (Document & Key-Value)), konsep atau sintaks yang berfungsi untuk menyimpan dokumen JSON bersarang fleksibel yang cocok untuk katalog bervariasi adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Document Store (MongoDB)",
+              "Geo-Partitioning (Data Residency)",
+              "Backward-Compatible Schema",
+              "ACID + MVCC + Pooling"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Document Store (MongoDB) digunakan untuk menyimpan dokumen JSON bersarang fleksibel yang cocok untuk katalog bervariasi."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #73: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (SQL vs NoSQL (Document & Key-Value)), konsep atau sintaks yang berfungsi untuk penyimpanan in-memory sub-milidetik untuk cache, sesi login, dan rate limiter adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Normalisasi 3NF + Indeks Tepat",
+              "Key-Value Store (Redis)",
+              "Schema Database",
+              "ON DELETE CASCADE / RESTRICT"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Key-Value Store (Redis) digunakan untuk penyimpanan in-memory sub-milidetik untuk cache, sesi login, dan rate limiter."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #74: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (SQL vs NoSQL (Document & Key-Value)), konsep atau sintaks yang berfungsi untuk dioptimalkan untuk penulisan log sensor IoT dan metrik bervolume sangat tinggi adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Referential Integrity",
+              "Junction / Pivot Table",
+              "Wide-Column / Time-Series",
+              "TIMESTAMPTZ (UTC)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Wide-Column / Time-Series digunakan untuk dioptimalkan untuk penulisan log sensor IoT dan metrik bervolume sangat tinggi."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #75: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (SQL vs NoSQL (Document & Key-Value)), konsep atau sintaks yang berfungsi untuk memilih kombinasi jenis database paling cocok untuk tiap kebutuhan layanan aplikasi adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "VARCHAR vs TEXT",
+              "DEFAULT Value",
+              "Snapshot Harga di order_items",
+              "Polyglot Persistence"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Polyglot Persistence digunakan untuk memilih kombinasi jenis database paling cocok untuk tiap kebutuhan layanan aplikasi."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #76: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `RDBMS (PostgreSQL/MySQL)` dalam topik SQL vs NoSQL (Document & Key-Value) (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "mencegah tumpang tindih rentang jadwal pemesanan ruang atau kamar di PostgreSQL",
+              "satuan baca-tulis terkecil yang dipindahkan database antara disk dan memori",
+              "setiap koneksi langsung memakan proses/RAM server sehingga ratusan serverless function bisa melumpuhkan DB",
+              "unggul untuk data terstruktur berelasi kuat, transaksi ACID ketat, dan query analitik kompleks"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "RDBMS (PostgreSQL/MySQL) berperan untuk unggul untuk data terstruktur berelasi kuat, transaksi ACID ketat, dan query analitik kompleks."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #77: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Document Store (MongoDB)` dalam topik SQL vs NoSQL (Document & Key-Value) (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "menyimpan dokumen JSON bersarang fleksibel yang cocok untuk katalog bervariasi",
+              "penumpukan ruang kosong pada indeks akibat banyak UPDATE/DELETE yang perlu perawatan berkala",
+              "jeda singkat (milidetik–detik) sebelum perubahan di Primary muncul pada Read Replica",
+              "menghapus data log lama seketika lewat DROP TABLE partisi tanpa memicu beban VACUUM"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Document Store (MongoDB) berperan untuk menyimpan dokumen JSON bersarang fleksibel yang cocok untuk katalog bervariasi."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #78: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Key-Value Store (Redis)` dalam topik SQL vs NoSQL (Document & Key-Value) (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "membagi baris berdasarkan wilayah/tenant (List) atau sebaran merata hash ID (Hash)",
+              "penyimpanan in-memory sub-milidetik untuk cache, sesi login, dan rate limiter",
+              "beralih ke mesin pencari khusus saat butuh facet kompleks, sinonim kaya, dan skala sangat besar",
+              "menulis data ke cache dan database bersamaan agar cache selalu segar"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Key-Value Store (Redis) berperan untuk penyimpanan in-memory sub-milidetik untuk cache, sesi login, dan rate limiter."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #79: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Wide-Column / Time-Series` dalam topik SQL vs NoSQL (Document & Key-Value) (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "aplikasi cek Redis dulu; jika miss baru baca DB lalu simpan hasilnya ke cache dengan TTL",
+              "munculnya baris baru yang memenuhi kondisi WHERE saat query diulang dalam transaksi sama",
+              "dioptimalkan untuk penulisan log sensor IoT dan metrik bervolume sangat tinggi",
+              "menerima duplikasi terkendali hanya setelah profil query membuktikan JOIN menjadi bottleneck"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Wide-Column / Time-Series berperan untuk dioptimalkan untuk penulisan log sensor IoT dan metrik bervolume sangat tinggi."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #80: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Polyglot Persistence` dalam topik SQL vs NoSQL (Document & Key-Value) (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "menghapus indeks (a) bila indeks komposit (a, b) sudah ada dan melayaninya",
+              "saat terjadi partisi jaringan (P), sistem terdistribusi harus memilih antara Consistency (C) atau Availability (A)",
+              "menyimpan data per kolom sehingga kompresi sangat tinggi dan agregasi SUM/AVG super cepat",
+              "memilih kombinasi jenis database paling cocok untuk tiap kebutuhan layanan aplikasi"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Polyglot Persistence berperan untuk memilih kombinasi jenis database paling cocok untuk tiap kebutuhan layanan aplikasi."
           }
         ]
       },
       {
         "id": "db-10",
         "level": "Dasar",
-        "title": "DB Lesson 10",
+        "title": "Backup, Restore & Keamanan Dasar DB",
         "exercises": [
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #81: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Backup, Restore & Keamanan Dasar DB), konsep atau sintaks yang berfungsi untuk mengekspor skema dan data menjadi berkas SQL portabel untuk pemulihan atau migrasi adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Entitas & Atribut",
+              "Composite Primary Key",
+              "Logical Backup (pg_dump/mysqldump)",
+              "ERD (Entity Relationship Diagram)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Logical Backup (pg_dump/mysqldump) digunakan untuk mengekspor skema dan data menjadi berkas SQL portabel untuk pemulihan atau migrasi."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #82: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Backup, Restore & Keamanan Dasar DB), konsep atau sintaks yang berfungsi untuk memulihkan database ke detik tepat sebelum kesalahan hapus data menggunakan arsip WAL adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Orphan Record",
+              "DECIMAL / NUMERIC untuk Uang",
+              "CHECK Constraint",
+              "Point-in-Time Recovery (PITR)"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Point-in-Time Recovery (PITR) digunakan untuk memulihkan database ke detik tepat sebelum kesalahan hapus data menggunakan arsip WAL."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #83: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Backup, Restore & Keamanan Dasar DB), konsep atau sintaks yang berfungsi untuk memverifikasi berkas cadangan secara rutin karena backup yang tak pernah diuji belum terjamin adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Uji Restore Berkala",
+              "UNIQUE Constraint",
+              "Primary Key Auto-Index",
+              "RDBMS (PostgreSQL/MySQL)"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Uji Restore Berkala digunakan untuk memverifikasi berkas cadangan secara rutin karena backup yang tak pernah diuji belum terjamin."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #84: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Backup, Restore & Keamanan Dasar DB), konsep atau sintaks yang berfungsi untuk melindungi data di disk dan koneksi aplikasi-database memakai TLS adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Idempotency Key Table",
+              "Enkripsi At-Rest & In-Transit",
+              "Point-in-Time Recovery (PITR)",
+              "Kapan Berhenti di 3NF/BCNF"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Enkripsi At-Rest & In-Transit digunakan untuk melindungi data di disk dan koneksi aplikasi-database memakai TLS."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #85: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Pada Database (Backup, Restore & Keamanan Dasar DB), konsep atau sintaks yang berfungsi untuk menempatkan server database di subnet privat tanpa port terbuka langsung ke internet publik adalah",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "Functional Dependency",
+              "Deferrable Constraint",
+              "Isolasi Jaringan Privat",
+              "Hash Index"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Isolasi Jaringan Privat digunakan untuk menempatkan server database di subnet privat tanpa port terbuka langsung ke internet publik."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #86: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Logical Backup (pg_dump/mysqldump)` dalam topik Backup, Restore & Keamanan Dasar DB (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "mengurutkan hasil pencarian berdasarkan kecocokan judul dan frekuensi kata kunci",
+              "persentase pembacaan dari RAM buffer pool (target produksi sehat > 99%)",
+              "mengekspor skema dan data menjadi berkas SQL portabel untuk pemulihan atau migrasi",
+              "membaca baris yang sama dua kali dalam satu transaksi namun nilainya berubah di tengah jalan"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Logical Backup (pg_dump/mysqldump) berperan untuk mengekspor skema dan data menjadi berkas SQL portabel untuk pemulihan atau migrasi."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #87: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Point-in-Time Recovery (PITR)` dalam topik Backup, Restore & Keamanan Dasar DB (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "anomali membaca data dari transaksi lain yang belum di-COMMIT dan bisa saja di-ROLLBACK",
+              "menghapus indeks yang nol kali dipakai di produksi agar kecepatan tulis dan ruang disk meningkat",
+              "middleware dan ekstensi yang mengotomatiskan sharding untuk MySQL dan PostgreSQL",
+              "memulihkan database ke detik tepat sebelum kesalahan hapus data menggunakan arsip WAL"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 3,
+            "explain": "Point-in-Time Recovery (PITR) berperan untuk memulihkan database ke detik tepat sebelum kesalahan hapus data menggunakan arsip WAL."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #88: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Uji Restore Berkala` dalam topik Backup, Restore & Keamanan Dasar DB (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "memverifikasi berkas cadangan secara rutin karena backup yang tak pernah diuji belum terjamin",
+              "meminimalkan pemindahan data ketika jumlah node shard ditambah atau dikurangi",
+              "dioptimalkan untuk ribuan transaksi baca/tulis singkat harian seperti e-commerce (row-oriented)",
+              "indeks Approximate Nearest Neighbor (ANN) yang mempercepat pencarian kemiripan jutaan vektor"
             ],
             "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "explain": "Uji Restore Berkala berperan untuk memverifikasi berkas cadangan secara rutin karena backup yang tak pernah diuji belum terjamin."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #89: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Enkripsi At-Rest & In-Transit` dalam topik Backup, Restore & Keamanan Dasar DB (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "metrik matematis untuk mengukur kedekatan makna antara dua vektor embedding",
+              "melindungi data di disk dan koneksi aplikasi-database memakai TLS",
+              "menghapus atau memampatkan data sensor lama sesuai aturan usia penyimpanan",
+              "menulis ke skema lama dan baru bersamaan selama proses pemindahan data antar tabel atau engine"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 1,
+            "explain": "Enkripsi At-Rest & In-Transit berperan untuk melindungi data di disk dan koneksi aplikasi-database memakai TLS."
           },
           {
             "type": "mc",
-            "q": "Prinsip Dasar Database #90: Primary Key dalam tabel relational berfungsi untuk:",
+            "q": "Apa fungsi utama dari `Isolasi Jaringan Privat` dalam topik Backup, Restore & Keamanan Dasar DB (Database)?",
             "options": [
-              "Mengidentifikasi setiap baris data secara unik dan tidak boleh bernilai NULL",
-              "Menyimpan teks panjang",
-              "Menghubungkan ke server lain",
-              "Mengubah format file"
+              "menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region",
+              "masalah klasik ORM menjalankan 1 query induk lalu N query terpisah dalam loop — diatasi dengan JOIN/IN",
+              "menempatkan server database di subnet privat tanpa port terbuka langsung ke internet publik",
+              "strategi keandalan, pemulihan bencana, dan skalabilitas data jangka panjang"
             ],
-            "a": 0,
-            "explain": "Primary key adalah pengidentifikasi unik mutlak untuk tiap record."
+            "a": 2,
+            "explain": "Isolasi Jaringan Privat berperan untuk menempatkan server database di subnet privat tanpa port terbuka langsung ke internet publik."
           }
         ]
       },
@@ -5150,63 +5060,63 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #1: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Normalisasi), konsep atau sintaks yang berfungsi untuk ketidakkonsistenan data saat informasi sama tersimpan duplikat di banyak baris lalu hanya satu diubah adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Trade-off Read vs Write",
+              "Anomali Update",
+              "Soft Delete vs Hard Delete",
+              "Logical Backup (pg_dump/mysqldump)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Anomali Update digunakan untuk ketidakkonsistenan data saat informasi sama tersimpan duplikat di banyak baris lalu hanya satu diubah."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #2: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Normalisasi), konsep atau sintaks yang berfungsi untuk kesulitan menambah atau menghapus data independen karena tercampur dalam satu tabel adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Polyglot Persistence",
+              "Collation & Encoding (UTF-8)",
+              "Anomali Insert & Delete",
+              "GIN (Generalized Inverted Index)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Anomali Insert & Delete digunakan untuk kesulitan menambah atau menghapus data independen karena tercampur dalam satu tabel."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #3: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Normalisasi), konsep atau sintaks yang berfungsi untuk hubungan di mana nilai satu kolom menentukan secara unik nilai kolom lainnya adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Generated / Computed Column",
+              "InnoDB vs PostgreSQL Heap",
+              "PgBouncer / ProxySQL",
+              "Functional Dependency"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Functional Dependency digunakan untuk hubungan di mana nilai satu kolom menentukan secara unik nilai kolom lainnya."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #4: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Normalisasi), konsep atau sintaks yang berfungsi untuk titik keseimbangan ideal antara bebas duplikasi dan kemudahan query aplikasi adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Kapan Berhenti di 3NF/BCNF",
+              "Biaya Koneksi Database",
+              "Read-Your-Own-Writes",
+              "Partition Key di Primary Key"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Kapan Berhenti di 3NF/BCNF digunakan untuk titik keseimbangan ideal antara bebas duplikasi dan kemudahan query aplikasi."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #5: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Normalisasi), konsep atau sintaks yang berfungsi untuk memecah tabel besar menjadi beberapa tabel kecil tanpa kehilangan informasi saat di-JOIN kembali adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Drop Old Partition O(1)",
+              "Decomposition Lossless",
+              "Dead Tuples (MVCC)",
+              "Cache Invalidation"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Decomposition Lossless digunakan untuk memecah tabel besar menjadi beberapa tabel kecil tanpa kehilangan informasi saat di-JOIN kembali."
           }
         ]
       },
@@ -5271,1079 +5181,1079 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #6: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Tipe Data & Constraint), konsep atau sintaks yang berfungsi untuk UUID berurutan waktu yang menghindari fragmentasi indeks B-Tree dibanding UUID v4 acak adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "UUID v7 (Time-Ordered)",
+              "Checkpoint",
+              "Index Bloat & REINDEX",
+              "Replication Lag"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "UUID v7 (Time-Ordered) digunakan untuk UUID berurutan waktu yang menghindari fragmentasi indeks B-Tree dibanding UUID v4 acak."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #7: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Tipe Data & Constraint), konsep atau sintaks yang berfungsi untuk mencegah tumpang tindih rentang jadwal pemesanan ruang atau kamar di PostgreSQL adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Primary-Replica Architecture",
+              "Exclusion Constraint",
+              "List & Hash Partitioning",
+              "Kapan Meilisearch / Elasticsearch"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Exclusion Constraint digunakan untuk mencegah tumpang tindih rentang jadwal pemesanan ruang atau kamar di PostgreSQL."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #8: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Tipe Data & Constraint), konsep atau sintaks yang berfungsi untuk kolom turunan otomatis (mis. total = qty * harga) yang selalu konsisten adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Stop Words & Stemming",
+              "Cache-Aside (Lazy Loading)",
+              "Generated / Computed Column",
+              "Phantom Read"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Generated / Computed Column digunakan untuk kolom turunan otomatis (mis. total = qty * harga) yang selalu konsisten."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #9: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Tipe Data & Constraint), konsep atau sintaks yang berfungsi untuk memastikan penyimpanan emoji, karakter internasional, dan aturan penyortiran akurat adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Non-Repeatable Read",
+              "Duplicate Redundant Index",
+              "CAP Theorem",
+              "Collation & Encoding (UTF-8)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Collation & Encoding (UTF-8) digunakan untuk memastikan penyimpanan emoji, karakter internasional, dan aturan penyortiran akurat."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #10: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Tipe Data & Constraint), konsep atau sintaks yang berfungsi untuk menunda pengecekan constraint hingga akhir transaksi untuk pembaruan berantai kompleks adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Deferrable Constraint",
+              "Vitess / Citus",
+              "OLAP (Analytical)",
+              "Hybrid Search (BM25 + Vector)"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Deferrable Constraint digunakan untuk menunda pengecekan constraint hingga akhir transaksi untuk pembaruan berantai kompleks."
           }
         ]
       },
       {
         "id": "db-13",
         "level": "Menengah",
-        "title": "DB Lesson 13",
+        "title": "Arsitektur Storage Engine & WAL",
         "exercises": [
           {
             "type": "mc",
-            "q": "Desain Database Menengah #11: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Arsitektur Storage Engine & WAL), konsep atau sintaks yang berfungsi untuk mencatat setiap perubahan ke log sekuensial di disk dulu agar data tahan mati listrik (Durability) adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Slow Query Log",
+              "Dirty Read",
+              "Unused Index Audit",
+              "Write-Ahead Log (WAL)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Write-Ahead Log (WAL) digunakan untuk mencatat setiap perubahan ke log sekuensial di disk dulu agar data tahan mati listrik (Durability)."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #12: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Arsitektur Storage Engine & WAL), konsep atau sintaks yang berfungsi untuk cache halaman data di RAM agar pembacaan sering tidak perlu mengakses disk fisik adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Buffer Pool / Shared Buffers",
+              "Summary / Rollup Table",
+              "Consistent Hashing",
+              "OLTP (Transactional)"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Buffer Pool / Shared Buffers digunakan untuk cache halaman data di RAM agar pembacaan sering tidak perlu mengakses disk fisik."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #13: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Arsitektur Storage Engine & WAL), konsep atau sintaks yang berfungsi untuk proses berkala menulis halaman kotor (dirty pages) dari RAM ke berkas data permanen adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Vector Clocks & CRDT",
+              "Checkpoint",
+              "Cosine Similarity / L2 Distance",
+              "Retention Policy Otomatis"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Checkpoint digunakan untuk proses berkala menulis halaman kotor (dirty pages) dari RAM ke berkas data permanen."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #14: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Arsitektur Storage Engine & WAL), konsep atau sintaks yang berfungsi untuk satuan baca-tulis terkecil yang dipindahkan database antara disk dan memori adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Hypertable (TimescaleDB)",
+              "Cross-Region Encrypted Backups",
+              "Page / Block (8KB/16KB)",
+              "Query N+1 Problem"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Page / Block (8KB/16KB) digunakan untuk satuan baca-tulis terkecil yang dipindahkan database antara disk dan memori."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #15: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Arsitektur Storage Engine & WAL), konsep atau sintaks yang berfungsi untuk perbedaan tabel terklaster berdasarkan PK (InnoDB) vs heap terpisah dari indeks (PostgreSQL) adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "IOPS & Throughput Disk",
+              "EXPLAIN ANALYZE + pg_stat_statements",
+              "Naming Convention (snake_case)",
+              "InnoDB vs PostgreSQL Heap"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "InnoDB vs PostgreSQL Heap digunakan untuk perbedaan tabel terklaster berdasarkan PK (InnoDB) vs heap terpisah dari indeks (PostgreSQL)."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #16: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Write-Ahead Log (WAL)` dalam topik Arsitektur Storage Engine & WAL (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "memastikan kolom wajib tidak pernah menerima nilai kosong saat INSERT atau UPDATE",
+              "indeks paling efektif pada kolom bernilai sangat beragam (seperti email), bukan boolean 2 nilai",
+              "menyimpan kunci unik permintaan pembayaran agar retry jaringan tidak menagih dua kali",
+              "mencatat setiap perubahan ke log sekuensial di disk dulu agar data tahan mati listrik (Durability)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Write-Ahead Log (WAL) berperan untuk mencatat setiap perubahan ke log sekuensial di disk dulu agar data tahan mati listrik (Durability)."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #17: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Buffer Pool / Shared Buffers` dalam topik Arsitektur Storage Engine & WAL (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "cache halaman data di RAM agar pembacaan sering tidak perlu mengakses disk fisik",
+              "mempertahankan riwayat transaksi finansial demi kepatuhan hukum ketimbang menghapus permanen",
+              "mengekspor skema dan data menjadi berkas SQL portabel untuk pemulihan atau migrasi",
+              "hubungan di mana nilai satu kolom menentukan secara unik nilai kolom lainnya"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Buffer Pool / Shared Buffers berperan untuk cache halaman data di RAM agar pembacaan sering tidak perlu mengakses disk fisik."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #18: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Checkpoint` dalam topik Arsitektur Storage Engine & WAL (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "kesulitan menambah atau menghapus data independen karena tercampur dalam satu tabel",
+              "proses berkala menulis halaman kotor (dirty pages) dari RAM ke berkas data permanen",
+              "memastikan penyimpanan emoji, karakter internasional, dan aturan penyortiran akurat",
+              "mempercepat pencarian teks penuh (Full-Text Search), array, dan isi JSONB"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Checkpoint berperan untuk proses berkala menulis halaman kotor (dirty pages) dari RAM ke berkas data permanen."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #19: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Page / Block (8KB/16KB)` dalam topik Arsitektur Storage Engine & WAL (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "perbedaan tabel terklaster berdasarkan PK (InnoDB) vs heap terpisah dari indeks (PostgreSQL)",
+              "lapisan connection pooler ringan yang menyalurkan ribuan koneksi aplikasi ke puluhan koneksi DB nyata",
+              "satuan baca-tulis terkecil yang dipindahkan database antara disk dan memori",
+              "pengiriman catatan WAL secara kontinyu dari Primary ke Replica"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Page / Block (8KB/16KB) berperan untuk satuan baca-tulis terkecil yang dipindahkan database antara disk dan memori."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #20: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `InnoDB vs PostgreSQL Heap` dalam topik Arsitektur Storage Engine & WAL (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "mengarahkan pembacaan segera setelah mutasi tetap ke Primary agar pengguna melihat data terbarunya",
+              "syarat menyertakan kolom partisi pada kunci unik agar keunikan terjamin lintas partisi",
+              "proses latar belakang otomatis yang membersihkan dead tuples dan memperbarui statistik planner",
+              "perbedaan tabel terklaster berdasarkan PK (InnoDB) vs heap terpisah dari indeks (PostgreSQL)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "InnoDB vs PostgreSQL Heap berperan untuk perbedaan tabel terklaster berdasarkan PK (InnoDB) vs heap terpisah dari indeks (PostgreSQL)."
           }
         ]
       },
       {
         "id": "db-14",
         "level": "Menengah",
-        "title": "DB Lesson 14",
+        "title": "Tipe Indeks Lanjut (GIN, Hash, BRIN)",
         "exercises": [
           {
             "type": "mc",
-            "q": "Desain Database Menengah #21: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Tipe Indeks Lanjut (GIN, Hash, BRIN)), konsep atau sintaks yang berfungsi untuk mempercepat pencarian teks penuh (Full-Text Search), array, dan isi JSONB adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "CDC (Change Data Capture)",
+              "CQRS Pattern",
+              "GIN (Generalized Inverted Index)",
+              "Automated Failover Drill"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "GIN (Generalized Inverted Index) digunakan untuk mempercepat pencarian teks penuh (Full-Text Search), array, dan isi JSONB."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #22: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Tipe Indeks Lanjut (GIN, Hash, BRIN)), konsep atau sintaks yang berfungsi untuk indeks khusus perbandingan kesamaan persis (=) tanpa dukungan rentang atau pengurutan adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Geo-Partitioning (Data Residency)",
+              "Backward-Compatible Schema",
+              "ACID + MVCC + Pooling",
+              "Hash Index"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Hash Index digunakan untuk indeks khusus perbandingan kesamaan persis (=) tanpa dukungan rentang atau pengurutan."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #23: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Tipe Indeks Lanjut (GIN, Hash, BRIN)), konsep atau sintaks yang berfungsi untuk indeks super ringkas untuk tabel log/time-series miliaran baris yang terurut alami adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "BRIN (Block Range Index)",
+              "Normalisasi 3NF + Indeks Tepat",
+              "Schema Database",
+              "ON DELETE CASCADE / RESTRICT"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "BRIN (Block Range Index) digunakan untuk indeks super ringkas untuk tabel log/time-series miliaran baris yang terurut alami."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #24: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Tipe Indeks Lanjut (GIN, Hash, BRIN)), konsep atau sintaks yang berfungsi untuk mempercepat query lokasi geografis (radius jarak peta) pada PostGIS adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Referential Integrity",
+              "GiST / Spatial Index",
+              "Junction / Pivot Table",
+              "TIMESTAMPTZ (UTC)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "GiST / Spatial Index digunakan untuk mempercepat query lokasi geografis (radius jarak peta) pada PostGIS."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #25: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Tipe Indeks Lanjut (GIN, Hash, BRIN)), konsep atau sintaks yang berfungsi untuk penumpukan ruang kosong pada indeks akibat banyak UPDATE/DELETE yang perlu perawatan berkala adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "VARCHAR vs TEXT",
+              "DEFAULT Value",
+              "Index Bloat & REINDEX",
+              "Snapshot Harga di order_items"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Index Bloat & REINDEX digunakan untuk penumpukan ruang kosong pada indeks akibat banyak UPDATE/DELETE yang perlu perawatan berkala."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #26: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `GIN (Generalized Inverted Index)` dalam topik Tipe Indeks Lanjut (GIN, Hash, BRIN) (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "mencegah tumpang tindih rentang jadwal pemesanan ruang atau kamar di PostgreSQL",
+              "satuan baca-tulis terkecil yang dipindahkan database antara disk dan memori",
+              "mempercepat pencarian teks penuh (Full-Text Search), array, dan isi JSONB",
+              "setiap koneksi langsung memakan proses/RAM server sehingga ratusan serverless function bisa melumpuhkan DB"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "GIN (Generalized Inverted Index) berperan untuk mempercepat pencarian teks penuh (Full-Text Search), array, dan isi JSONB."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #27: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Hash Index` dalam topik Tipe Indeks Lanjut (GIN, Hash, BRIN) (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "penumpukan ruang kosong pada indeks akibat banyak UPDATE/DELETE yang perlu perawatan berkala",
+              "jeda singkat (milidetik–detik) sebelum perubahan di Primary muncul pada Read Replica",
+              "menghapus data log lama seketika lewat DROP TABLE partisi tanpa memicu beban VACUUM",
+              "indeks khusus perbandingan kesamaan persis (=) tanpa dukungan rentang atau pengurutan"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Hash Index berperan untuk indeks khusus perbandingan kesamaan persis (=) tanpa dukungan rentang atau pengurutan."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #28: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `BRIN (Block Range Index)` dalam topik Tipe Indeks Lanjut (GIN, Hash, BRIN) (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "indeks super ringkas untuk tabel log/time-series miliaran baris yang terurut alami",
+              "membagi baris berdasarkan wilayah/tenant (List) atau sebaran merata hash ID (Hash)",
+              "beralih ke mesin pencari khusus saat butuh facet kompleks, sinonim kaya, dan skala sangat besar",
+              "menulis data ke cache dan database bersamaan agar cache selalu segar"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "BRIN (Block Range Index) berperan untuk indeks super ringkas untuk tabel log/time-series miliaran baris yang terurut alami."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #29: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `GiST / Spatial Index` dalam topik Tipe Indeks Lanjut (GIN, Hash, BRIN) (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "aplikasi cek Redis dulu; jika miss baru baca DB lalu simpan hasilnya ke cache dengan TTL",
+              "mempercepat query lokasi geografis (radius jarak peta) pada PostGIS",
+              "munculnya baris baru yang memenuhi kondisi WHERE saat query diulang dalam transaksi sama",
+              "menerima duplikasi terkendali hanya setelah profil query membuktikan JOIN menjadi bottleneck"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "GiST / Spatial Index berperan untuk mempercepat query lokasi geografis (radius jarak peta) pada PostGIS."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #30: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Index Bloat & REINDEX` dalam topik Tipe Indeks Lanjut (GIN, Hash, BRIN) (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "menghapus indeks (a) bila indeks komposit (a, b) sudah ada dan melayaninya",
+              "saat terjadi partisi jaringan (P), sistem terdistribusi harus memilih antara Consistency (C) atau Availability (A)",
+              "penumpukan ruang kosong pada indeks akibat banyak UPDATE/DELETE yang perlu perawatan berkala",
+              "menyimpan data per kolom sehingga kompresi sangat tinggi dan agregasi SUM/AVG super cepat"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Index Bloat & REINDEX berperan untuk penumpukan ruang kosong pada indeks akibat banyak UPDATE/DELETE yang perlu perawatan berkala."
           }
         ]
       },
       {
         "id": "db-15",
         "level": "Menengah",
-        "title": "DB Lesson 15",
+        "title": "Connection Pooling & Skalabilitas Koneksi",
         "exercises": [
           {
             "type": "mc",
-            "q": "Desain Database Menengah #31: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Connection Pooling & Skalabilitas Koneksi), konsep atau sintaks yang berfungsi untuk setiap koneksi langsung memakan proses/RAM server sehingga ratusan serverless function bisa melumpuhkan DB adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Entitas & Atribut",
+              "Biaya Koneksi Database",
+              "Composite Primary Key",
+              "ERD (Entity Relationship Diagram)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Biaya Koneksi Database digunakan untuk setiap koneksi langsung memakan proses/RAM server sehingga ratusan serverless function bisa melumpuhkan DB."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #32: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Connection Pooling & Skalabilitas Koneksi), konsep atau sintaks yang berfungsi untuk lapisan connection pooler ringan yang menyalurkan ribuan koneksi aplikasi ke puluhan koneksi DB nyata adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Orphan Record",
+              "DECIMAL / NUMERIC untuk Uang",
+              "PgBouncer / ProxySQL",
+              "CHECK Constraint"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "PgBouncer / ProxySQL digunakan untuk lapisan connection pooler ringan yang menyalurkan ribuan koneksi aplikasi ke puluhan koneksi DB nyata."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #33: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Connection Pooling & Skalabilitas Koneksi), konsep atau sintaks yang berfungsi untuk meminjamkan koneksi DB hanya selama satu transaksi berlangsung agar efisiensi maksimal adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "UNIQUE Constraint",
+              "Primary Key Auto-Index",
+              "RDBMS (PostgreSQL/MySQL)",
+              "Transaction Pooling Mode"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Transaction Pooling Mode digunakan untuk meminjamkan koneksi DB hanya selama satu transaksi berlangsung agar efisiensi maksimal."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #34: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Connection Pooling & Skalabilitas Koneksi), konsep atau sintaks yang berfungsi untuk menutup koneksi menganggur otomatis untuk membebaskan slot pool adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Idle Connection Timeout",
+              "Idempotency Key Table",
+              "Point-in-Time Recovery (PITR)",
+              "Kapan Berhenti di 3NF/BCNF"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Idle Connection Timeout digunakan untuk menutup koneksi menganggur otomatis untuk membebaskan slot pool."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #35: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Connection Pooling & Skalabilitas Koneksi), konsep atau sintaks yang berfungsi untuk hal yang perlu diperhatikan saat memakai transaction pooling agar tidak bentrok antar klien adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Functional Dependency",
+              "Prepared Statement di Pooler",
+              "Deferrable Constraint",
+              "Hash Index"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Prepared Statement di Pooler digunakan untuk hal yang perlu diperhatikan saat memakai transaction pooling agar tidak bentrok antar klien."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #36: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Biaya Koneksi Database` dalam topik Connection Pooling & Skalabilitas Koneksi (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "mengurutkan hasil pencarian berdasarkan kecocokan judul dan frekuensi kata kunci",
+              "setiap koneksi langsung memakan proses/RAM server sehingga ratusan serverless function bisa melumpuhkan DB",
+              "persentase pembacaan dari RAM buffer pool (target produksi sehat > 99%)",
+              "membaca baris yang sama dua kali dalam satu transaksi namun nilainya berubah di tengah jalan"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Biaya Koneksi Database berperan untuk setiap koneksi langsung memakan proses/RAM server sehingga ratusan serverless function bisa melumpuhkan DB."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #37: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `PgBouncer / ProxySQL` dalam topik Connection Pooling & Skalabilitas Koneksi (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "anomali membaca data dari transaksi lain yang belum di-COMMIT dan bisa saja di-ROLLBACK",
+              "menghapus indeks yang nol kali dipakai di produksi agar kecepatan tulis dan ruang disk meningkat",
+              "lapisan connection pooler ringan yang menyalurkan ribuan koneksi aplikasi ke puluhan koneksi DB nyata",
+              "middleware dan ekstensi yang mengotomatiskan sharding untuk MySQL dan PostgreSQL"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "PgBouncer / ProxySQL berperan untuk lapisan connection pooler ringan yang menyalurkan ribuan koneksi aplikasi ke puluhan koneksi DB nyata."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #38: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Transaction Pooling Mode` dalam topik Connection Pooling & Skalabilitas Koneksi (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "meminimalkan pemindahan data ketika jumlah node shard ditambah atau dikurangi",
+              "dioptimalkan untuk ribuan transaksi baca/tulis singkat harian seperti e-commerce (row-oriented)",
+              "indeks Approximate Nearest Neighbor (ANN) yang mempercepat pencarian kemiripan jutaan vektor",
+              "meminjamkan koneksi DB hanya selama satu transaksi berlangsung agar efisiensi maksimal"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Transaction Pooling Mode berperan untuk meminjamkan koneksi DB hanya selama satu transaksi berlangsung agar efisiensi maksimal."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #39: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Idle Connection Timeout` dalam topik Connection Pooling & Skalabilitas Koneksi (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "menutup koneksi menganggur otomatis untuk membebaskan slot pool",
+              "metrik matematis untuk mengukur kedekatan makna antara dua vektor embedding",
+              "menghapus atau memampatkan data sensor lama sesuai aturan usia penyimpanan",
+              "menulis ke skema lama dan baru bersamaan selama proses pemindahan data antar tabel atau engine"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Idle Connection Timeout berperan untuk menutup koneksi menganggur otomatis untuk membebaskan slot pool."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #40: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Prepared Statement di Pooler` dalam topik Connection Pooling & Skalabilitas Koneksi (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region",
+              "hal yang perlu diperhatikan saat memakai transaction pooling agar tidak bentrok antar klien",
+              "masalah klasik ORM menjalankan 1 query induk lalu N query terpisah dalam loop — diatasi dengan JOIN/IN",
+              "strategi keandalan, pemulihan bencana, dan skalabilitas data jangka panjang"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Prepared Statement di Pooler berperan untuk hal yang perlu diperhatikan saat memakai transaction pooling agar tidak bentrok antar klien."
           }
         ]
       },
       {
         "id": "db-16",
         "level": "Menengah",
-        "title": "DB Lesson 16",
+        "title": "Read Replicas & Scaling Baca",
         "exercises": [
           {
             "type": "mc",
-            "q": "Desain Database Menengah #41: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Read Replicas & Scaling Baca), konsep atau sintaks yang berfungsi untuk mengarahkan operasi tulis ke Primary dan menyebar query baca berat ke beberapa Read Replica adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Primary-Replica Architecture",
+              "Trade-off Read vs Write",
+              "Soft Delete vs Hard Delete",
+              "Logical Backup (pg_dump/mysqldump)"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Primary-Replica Architecture digunakan untuk mengarahkan operasi tulis ke Primary dan menyebar query baca berat ke beberapa Read Replica."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #42: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Read Replicas & Scaling Baca), konsep atau sintaks yang berfungsi untuk jeda singkat (milidetik–detik) sebelum perubahan di Primary muncul pada Read Replica adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Polyglot Persistence",
+              "Replication Lag",
+              "Anomali Insert & Delete",
+              "Collation & Encoding (UTF-8)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Replication Lag digunakan untuk jeda singkat (milidetik–detik) sebelum perubahan di Primary muncul pada Read Replica."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #43: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Read Replicas & Scaling Baca), konsep atau sintaks yang berfungsi untuk mengarahkan pembacaan segera setelah mutasi tetap ke Primary agar pengguna melihat data terbarunya adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Generated / Computed Column",
+              "InnoDB vs PostgreSQL Heap",
+              "Read-Your-Own-Writes",
+              "PgBouncer / ProxySQL"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Read-Your-Own-Writes digunakan untuk mengarahkan pembacaan segera setelah mutasi tetap ke Primary agar pengguna melihat data terbarunya."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #44: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Read Replicas & Scaling Baca), konsep atau sintaks yang berfungsi untuk pengiriman catatan WAL secara kontinyu dari Primary ke Replica adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Biaya Koneksi Database",
+              "Read-Your-Own-Writes",
+              "Partition Key di Primary Key",
+              "Streaming Replication"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Streaming Replication digunakan untuk pengiriman catatan WAL secara kontinyu dari Primary ke Replica."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #45: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Read Replicas & Scaling Baca), konsep atau sintaks yang berfungsi untuk mempromosikan Replica sehat menjadi Primary baru secara otomatis saat Primary utama tumbang adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Automatic Failover",
+              "Drop Old Partition O(1)",
+              "Dead Tuples (MVCC)",
+              "Cache Invalidation"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Automatic Failover digunakan untuk mempromosikan Replica sehat menjadi Primary baru secara otomatis saat Primary utama tumbang."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #46: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Primary-Replica Architecture` dalam topik Read Replicas & Scaling Baca (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "mengarahkan operasi tulis ke Primary dan menyebar query baca berat ke beberapa Read Replica",
+              "rumus konsistensi sistem terdistribusi agar pembacaan selalu beririsan dengan penulisan terbaru",
+              "representasi numerik berdimensi tinggi yang menangkap makna semantik teks atau gambar",
+              "partisi waktu otomatis dan kompresi tinggi untuk data metrik dan telemetri"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Primary-Replica Architecture berperan untuk mengarahkan operasi tulis ke Primary dan menyebar query baca berat ke beberapa Read Replica."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #47: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Replication Lag` dalam topik Read Replicas & Scaling Baca (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "memisahkan model penulisan (Command) dari model pembacaan (Query) yang dioptimalkan terpisah",
+              "jeda singkat (milidetik–detik) sebelum perubahan di Primary muncul pada Read Replica",
+              "latihan berkala memindahkan trafik ke region cadangan agar prosedur darurat teruji nyata",
+              "memastikan kapasitas baca-tulis NVMe/SSD mencukupi beban puncak transaksi dan checkpoint"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Replication Lag berperan untuk jeda singkat (milidetik–detik) sebelum perubahan di Primary muncul pada Read Replica."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #48: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Read-Your-Own-Writes` dalam topik Read Replicas & Scaling Baca (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "memastikan versi aplikasi lama dan baru dapat berjalan bersamaan pada skema yang sama saat rolling deploy",
+              "menjamin konsistensi transaksi finansial di bawah ribuan koneksi bersamaan",
+              "mengarahkan pembacaan segera setelah mutasi tetap ke Primary agar pengguna melihat data terbarunya",
+              "menyimpan satu nilai tunggal per sel alih-alih daftar dipisah koma agar mudah di-query"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Read-Your-Own-Writes berperan untuk mengarahkan pembacaan segera setelah mutasi tetap ke Primary agar pengguna melihat data terbarunya."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #49: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Streaming Replication` dalam topik Read Replicas & Scaling Baca (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "cetak biru struktur tabel, tipe kolom, relasi, dan batasan integritas basis data",
+              "mengatur perilaku otomatis saat baris induk dihapus: ikut menghapus anak atau menolak penghapusan",
+              "menyimpan metadata relasi seperti tanggal_daftar atau peran di tabel penghubung",
+              "pengiriman catatan WAL secara kontinyu dari Primary ke Replica"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Streaming Replication berperan untuk pengiriman catatan WAL secara kontinyu dari Primary ke Replica."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #50: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Automatic Failover` dalam topik Read Replicas & Scaling Baca (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "mempromosikan Replica sehat menjadi Primary baru secara otomatis saat Primary utama tumbang",
+              "tabel perantara (mis. enrollments) yang memecah relasi N:M menjadi dua relasi 1:N",
+              "menyimpan waktu lengkap zona waktu agar konsisten bagi pengguna di berbagai wilayah",
+              "menjaga kebersihan data walau aplikasi diakses dari banyak layanan atau skrip berbeda"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Automatic Failover berperan untuk mempromosikan Replica sehat menjadi Primary baru secara otomatis saat Primary utama tumbang."
           }
         ]
       },
       {
         "id": "db-17",
         "level": "Menengah",
-        "title": "DB Lesson 17",
+        "title": "Partitioning Tabel Besar",
         "exercises": [
           {
             "type": "mc",
-            "q": "Desain Database Menengah #51: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Partitioning Tabel Besar), konsep atau sintaks yang berfungsi untuk memecah tabel transaksi tahunan menjadi partisi per bulan agar arsip dan query sangat cepat adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Checkpoint",
+              "Index Bloat & REINDEX",
+              "Replication Lag",
+              "Range Partitioning (Tanggal)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Range Partitioning (Tanggal) digunakan untuk memecah tabel transaksi tahunan menjadi partisi per bulan agar arsip dan query sangat cepat."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #52: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Partitioning Tabel Besar), konsep atau sintaks yang berfungsi untuk kemampuan planner melewati partisi yang tidak relevan dengan filter tanggal WHERE adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Partition Pruning",
+              "Primary-Replica Architecture",
+              "List & Hash Partitioning",
+              "Kapan Meilisearch / Elasticsearch"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Partition Pruning digunakan untuk kemampuan planner melewati partisi yang tidak relevan dengan filter tanggal WHERE."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #53: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Partitioning Tabel Besar), konsep atau sintaks yang berfungsi untuk membagi baris berdasarkan wilayah/tenant (List) atau sebaran merata hash ID (Hash) adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Stop Words & Stemming",
+              "List & Hash Partitioning",
+              "Cache-Aside (Lazy Loading)",
+              "Phantom Read"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "List & Hash Partitioning digunakan untuk membagi baris berdasarkan wilayah/tenant (List) atau sebaran merata hash ID (Hash)."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #54: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Partitioning Tabel Besar), konsep atau sintaks yang berfungsi untuk menghapus data log lama seketika lewat DROP TABLE partisi tanpa memicu beban VACUUM adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Non-Repeatable Read",
+              "Duplicate Redundant Index",
+              "Drop Old Partition O(1)",
+              "CAP Theorem"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Drop Old Partition O(1) digunakan untuk menghapus data log lama seketika lewat DROP TABLE partisi tanpa memicu beban VACUUM."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #55: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Partitioning Tabel Besar), konsep atau sintaks yang berfungsi untuk syarat menyertakan kolom partisi pada kunci unik agar keunikan terjamin lintas partisi adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Vitess / Citus",
+              "OLAP (Analytical)",
+              "Hybrid Search (BM25 + Vector)",
+              "Partition Key di Primary Key"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Partition Key di Primary Key digunakan untuk syarat menyertakan kolom partisi pada kunci unik agar keunikan terjamin lintas partisi."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #56: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Range Partitioning (Tanggal)` dalam topik Partitioning Tabel Besar (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "memproyeksikan pertumbuhan ukuran tabel dan indeks 6–12 bulan ke depan berdasarkan tren trafik",
+              "satu baris data utuh yang mewakili satu instance entitas di dalam tabel",
+              "jaminan database bahwa setiap Foreign Key selalu menunjuk ke Primary Key yang valid",
+              "memecah tabel transaksi tahunan menjadi partisi per bulan agar arsip dan query sangat cepat"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Range Partitioning (Tanggal) berperan untuk memecah tabel transaksi tahunan menjadi partisi per bulan agar arsip dan query sangat cepat."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #57: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Partition Pruning` dalam topik Partitioning Tabel Besar (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "kemampuan planner melewati partisi yang tidak relevan dengan filter tanggal WHERE",
+              "gabungan dua kolom (mis. user_id + role_id) sebagai pengenal unik pada tabel penghubung",
+              "diagram visual untuk merancang entitas, atribut, dan kardinalitas relasi sebelum membuat tabel",
+              "memilih teks berbatas panjang eksplisit vs teks panjang bebas tanpa penalti performa di Postgres"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Partition Pruning berperan untuk kemampuan planner melewati partisi yang tidak relevan dengan filter tanggal WHERE."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #58: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `List & Hash Partitioning` dalam topik Partitioning Tabel Besar (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "menyimpan nilai mata uang secara presisi eksak tanpa galat pembulatan biner FLOAT",
+              "membagi baris berdasarkan wilayah/tenant (List) atau sebaran merata hash ID (Hash)",
+              "memvalidasi aturan domain seperti stok >= 0 atau diskon BETWEEN 0 AND 100",
+              "praktik wajib mengindeks kolom Foreign Key agar JOIN dan ON DELETE CASCADE cepat"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "List & Hash Partitioning berperan untuk membagi baris berdasarkan wilayah/tenant (List) atau sebaran merata hash ID (Hash)."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #59: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Drop Old Partition O(1)` dalam topik Partitioning Tabel Besar (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "indeks unik yang otomatis dibuat oleh RDBMS pada setiap kolom Primary Key",
+              "unggul untuk data terstruktur berelasi kuat, transaksi ACID ketat, dan query analitik kompleks",
+              "menghapus data log lama seketika lewat DROP TABLE partisi tanpa memicu beban VACUUM",
+              "memverifikasi berkas cadangan secara rutin karena backup yang tak pernah diuji belum terjamin"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Drop Old Partition O(1) berperan untuk menghapus data log lama seketika lewat DROP TABLE partisi tanpa memicu beban VACUUM."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #60: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Partition Key di Primary Key` dalam topik Partitioning Tabel Besar (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "memulihkan database ke detik tepat sebelum kesalahan hapus data menggunakan arsip WAL",
+              "titik keseimbangan ideal antara bebas duplikasi dan kemudahan query aplikasi",
+              "mencatat setiap perubahan ke log sekuensial di disk dulu agar data tahan mati listrik (Durability)",
+              "syarat menyertakan kolom partisi pada kunci unik agar keunikan terjamin lintas partisi"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Partition Key di Primary Key berperan untuk syarat menyertakan kolom partisi pada kunci unik agar keunikan terjamin lintas partisi."
           }
         ]
       },
       {
         "id": "db-18",
         "level": "Menengah",
-        "title": "DB Lesson 18",
+        "title": "Full-Text Search di Database",
         "exercises": [
           {
             "type": "mc",
-            "q": "Desain Database Menengah #61: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Full-Text Search di Database), konsep atau sintaks yang berfungsi untuk tipe data bawaan PostgreSQL untuk tokenisasi kata dasar (stemming) dan pencarian teks cepat adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Slow Query Log",
+              "Dirty Read",
+              "tsvector & tsquery",
+              "Unused Index Audit"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "tsvector & tsquery digunakan untuk tipe data bawaan PostgreSQL untuk tokenisasi kata dasar (stemming) dan pencarian teks cepat."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #62: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Full-Text Search di Database), konsep atau sintaks yang berfungsi untuk mempercepat pencarian typo/fuzzy dan pola LIKE '%kata%' yang tidak bisa memakai B-Tree adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Summary / Rollup Table",
+              "Consistent Hashing",
+              "OLTP (Transactional)",
+              "Trigram Index (pg_trgm)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Trigram Index (pg_trgm) digunakan untuk mempercepat pencarian typo/fuzzy dan pola LIKE '%kata%' yang tidak bisa memakai B-Tree."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #63: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Full-Text Search di Database), konsep atau sintaks yang berfungsi untuk mengurutkan hasil pencarian berdasarkan kecocokan judul dan frekuensi kata kunci adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Ranking Relevansi (ts_rank)",
+              "Vector Clocks & CRDT",
+              "Cosine Similarity / L2 Distance",
+              "Retention Policy Otomatis"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Ranking Relevansi (ts_rank) digunakan untuk mengurutkan hasil pencarian berdasarkan kecocokan judul dan frekuensi kata kunci."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #64: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Full-Text Search di Database), konsep atau sintaks yang berfungsi untuk mengabaikan kata sambung umum dan menyamakan imbuhan kata agar hasil pencarian relevan adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Hypertable (TimescaleDB)",
+              "Stop Words & Stemming",
+              "Cross-Region Encrypted Backups",
+              "Query N+1 Problem"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Stop Words & Stemming digunakan untuk mengabaikan kata sambung umum dan menyamakan imbuhan kata agar hasil pencarian relevan."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #65: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Full-Text Search di Database), konsep atau sintaks yang berfungsi untuk beralih ke mesin pencari khusus saat butuh facet kompleks, sinonim kaya, dan skala sangat besar adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "IOPS & Throughput Disk",
+              "EXPLAIN ANALYZE + pg_stat_statements",
+              "Kapan Meilisearch / Elasticsearch",
+              "Naming Convention (snake_case)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Kapan Meilisearch / Elasticsearch digunakan untuk beralih ke mesin pencari khusus saat butuh facet kompleks, sinonim kaya, dan skala sangat besar."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #66: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `tsvector & tsquery` dalam topik Full-Text Search di Database (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "memastikan kolom wajib tidak pernah menerima nilai kosong saat INSERT atau UPDATE",
+              "indeks paling efektif pada kolom bernilai sangat beragam (seperti email), bukan boolean 2 nilai",
+              "tipe data bawaan PostgreSQL untuk tokenisasi kata dasar (stemming) dan pencarian teks cepat",
+              "menyimpan kunci unik permintaan pembayaran agar retry jaringan tidak menagih dua kali"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "tsvector & tsquery berperan untuk tipe data bawaan PostgreSQL untuk tokenisasi kata dasar (stemming) dan pencarian teks cepat."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #67: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Trigram Index (pg_trgm)` dalam topik Full-Text Search di Database (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "mempertahankan riwayat transaksi finansial demi kepatuhan hukum ketimbang menghapus permanen",
+              "mengekspor skema dan data menjadi berkas SQL portabel untuk pemulihan atau migrasi",
+              "hubungan di mana nilai satu kolom menentukan secara unik nilai kolom lainnya",
+              "mempercepat pencarian typo/fuzzy dan pola LIKE '%kata%' yang tidak bisa memakai B-Tree"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Trigram Index (pg_trgm) berperan untuk mempercepat pencarian typo/fuzzy dan pola LIKE '%kata%' yang tidak bisa memakai B-Tree."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #68: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Ranking Relevansi (ts_rank)` dalam topik Full-Text Search di Database (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "mengurutkan hasil pencarian berdasarkan kecocokan judul dan frekuensi kata kunci",
+              "kesulitan menambah atau menghapus data independen karena tercampur dalam satu tabel",
+              "memastikan penyimpanan emoji, karakter internasional, dan aturan penyortiran akurat",
+              "mempercepat pencarian teks penuh (Full-Text Search), array, dan isi JSONB"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Ranking Relevansi (ts_rank) berperan untuk mengurutkan hasil pencarian berdasarkan kecocokan judul dan frekuensi kata kunci."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #69: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Stop Words & Stemming` dalam topik Full-Text Search di Database (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "perbedaan tabel terklaster berdasarkan PK (InnoDB) vs heap terpisah dari indeks (PostgreSQL)",
+              "mengabaikan kata sambung umum dan menyamakan imbuhan kata agar hasil pencarian relevan",
+              "lapisan connection pooler ringan yang menyalurkan ribuan koneksi aplikasi ke puluhan koneksi DB nyata",
+              "pengiriman catatan WAL secara kontinyu dari Primary ke Replica"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Stop Words & Stemming berperan untuk mengabaikan kata sambung umum dan menyamakan imbuhan kata agar hasil pencarian relevan."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #70: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Kapan Meilisearch / Elasticsearch` dalam topik Full-Text Search di Database (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "mengarahkan pembacaan segera setelah mutasi tetap ke Primary agar pengguna melihat data terbarunya",
+              "syarat menyertakan kolom partisi pada kunci unik agar keunikan terjamin lintas partisi",
+              "beralih ke mesin pencari khusus saat butuh facet kompleks, sinonim kaya, dan skala sangat besar",
+              "proses latar belakang otomatis yang membersihkan dead tuples dan memperbarui statistik planner"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Kapan Meilisearch / Elasticsearch berperan untuk beralih ke mesin pencari khusus saat butuh facet kompleks, sinonim kaya, dan skala sangat besar."
           }
         ]
       },
       {
         "id": "db-19",
         "level": "Menengah",
-        "title": "DB Lesson 19",
+        "title": "Vacuum, Maintenance & Observabilitas DB",
         "exercises": [
           {
             "type": "mc",
-            "q": "Desain Database Menengah #71: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Vacuum, Maintenance & Observabilitas DB), konsep atau sintaks yang berfungsi untuk versi baris lama sisa UPDATE/DELETE di PostgreSQL yang harus dibersihkan agar disk tidak membengkak adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "CDC (Change Data Capture)",
+              "Dead Tuples (MVCC)",
+              "CQRS Pattern",
+              "Automated Failover Drill"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Dead Tuples (MVCC) digunakan untuk versi baris lama sisa UPDATE/DELETE di PostgreSQL yang harus dibersihkan agar disk tidak membengkak."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #72: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Vacuum, Maintenance & Observabilitas DB), konsep atau sintaks yang berfungsi untuk proses latar belakang otomatis yang membersihkan dead tuples dan memperbarui statistik planner adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Geo-Partitioning (Data Residency)",
+              "Backward-Compatible Schema",
+              "Autovacuum",
+              "ACID + MVCC + Pooling"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Autovacuum digunakan untuk proses latar belakang otomatis yang membersihkan dead tuples dan memperbarui statistik planner."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #73: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Vacuum, Maintenance & Observabilitas DB), konsep atau sintaks yang berfungsi untuk ekstensi wajib untuk menemukan 10 query paling lambat dan paling sering dipanggil di produksi adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Normalisasi 3NF + Indeks Tepat",
+              "Schema Database",
+              "ON DELETE CASCADE / RESTRICT",
+              "pg_stat_statements"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "pg_stat_statements digunakan untuk ekstensi wajib untuk menemukan 10 query paling lambat dan paling sering dipanggil di produksi."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #74: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Vacuum, Maintenance & Observabilitas DB), konsep atau sintaks yang berfungsi untuk mencatat otomatis setiap query yang durasinya melewati ambang batas (mis. > 200ms) adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Slow Query Log",
+              "Referential Integrity",
+              "Junction / Pivot Table",
+              "TIMESTAMPTZ (UTC)"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Slow Query Log digunakan untuk mencatat otomatis setiap query yang durasinya melewati ambang batas (mis. > 200ms)."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #75: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Vacuum, Maintenance & Observabilitas DB), konsep atau sintaks yang berfungsi untuk persentase pembacaan dari RAM buffer pool (target produksi sehat > 99%) adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "VARCHAR vs TEXT",
+              "Cache Hit Ratio DB",
+              "DEFAULT Value",
+              "Snapshot Harga di order_items"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Cache Hit Ratio DB digunakan untuk persentase pembacaan dari RAM buffer pool (target produksi sehat > 99%)."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #76: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Dead Tuples (MVCC)` dalam topik Vacuum, Maintenance & Observabilitas DB (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "mencegah tumpang tindih rentang jadwal pemesanan ruang atau kamar di PostgreSQL",
+              "versi baris lama sisa UPDATE/DELETE di PostgreSQL yang harus dibersihkan agar disk tidak membengkak",
+              "satuan baca-tulis terkecil yang dipindahkan database antara disk dan memori",
+              "setiap koneksi langsung memakan proses/RAM server sehingga ratusan serverless function bisa melumpuhkan DB"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Dead Tuples (MVCC) berperan untuk versi baris lama sisa UPDATE/DELETE di PostgreSQL yang harus dibersihkan agar disk tidak membengkak."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #77: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Autovacuum` dalam topik Vacuum, Maintenance & Observabilitas DB (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "penumpukan ruang kosong pada indeks akibat banyak UPDATE/DELETE yang perlu perawatan berkala",
+              "jeda singkat (milidetik–detik) sebelum perubahan di Primary muncul pada Read Replica",
+              "proses latar belakang otomatis yang membersihkan dead tuples dan memperbarui statistik planner",
+              "menghapus data log lama seketika lewat DROP TABLE partisi tanpa memicu beban VACUUM"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Autovacuum berperan untuk proses latar belakang otomatis yang membersihkan dead tuples dan memperbarui statistik planner."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #78: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `pg_stat_statements` dalam topik Vacuum, Maintenance & Observabilitas DB (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "membagi baris berdasarkan wilayah/tenant (List) atau sebaran merata hash ID (Hash)",
+              "beralih ke mesin pencari khusus saat butuh facet kompleks, sinonim kaya, dan skala sangat besar",
+              "menulis data ke cache dan database bersamaan agar cache selalu segar",
+              "ekstensi wajib untuk menemukan 10 query paling lambat dan paling sering dipanggil di produksi"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "pg_stat_statements berperan untuk ekstensi wajib untuk menemukan 10 query paling lambat dan paling sering dipanggil di produksi."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #79: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Slow Query Log` dalam topik Vacuum, Maintenance & Observabilitas DB (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "mencatat otomatis setiap query yang durasinya melewati ambang batas (mis. > 200ms)",
+              "aplikasi cek Redis dulu; jika miss baru baca DB lalu simpan hasilnya ke cache dengan TTL",
+              "munculnya baris baru yang memenuhi kondisi WHERE saat query diulang dalam transaksi sama",
+              "menerima duplikasi terkendali hanya setelah profil query membuktikan JOIN menjadi bottleneck"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Slow Query Log berperan untuk mencatat otomatis setiap query yang durasinya melewati ambang batas (mis. > 200ms)."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #80: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Cache Hit Ratio DB` dalam topik Vacuum, Maintenance & Observabilitas DB (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "menghapus indeks (a) bila indeks komposit (a, b) sudah ada dan melayaninya",
+              "persentase pembacaan dari RAM buffer pool (target produksi sehat > 99%)",
+              "saat terjadi partisi jaringan (P), sistem terdistribusi harus memilih antara Consistency (C) atau Availability (A)",
+              "menyimpan data per kolom sehingga kompresi sangat tinggi dan agregasi SUM/AVG super cepat"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Cache Hit Ratio DB berperan untuk persentase pembacaan dari RAM buffer pool (target produksi sehat > 99%)."
           }
         ]
       },
       {
         "id": "db-20",
         "level": "Menengah",
-        "title": "DB Lesson 20",
+        "title": "Caching Strategy dengan Database",
         "exercises": [
           {
             "type": "mc",
-            "q": "Desain Database Menengah #81: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Caching Strategy dengan Database), konsep atau sintaks yang berfungsi untuk aplikasi cek Redis dulu; jika miss baru baca DB lalu simpan hasilnya ke cache dengan TTL adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Cache-Aside (Lazy Loading)",
+              "Entitas & Atribut",
+              "Composite Primary Key",
+              "ERD (Entity Relationship Diagram)"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Cache-Aside (Lazy Loading) digunakan untuk aplikasi cek Redis dulu; jika miss baru baca DB lalu simpan hasilnya ke cache dengan TTL."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #82: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Caching Strategy dengan Database), konsep atau sintaks yang berfungsi untuk menulis data ke cache dan database bersamaan agar cache selalu segar adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Orphan Record",
+              "Write-Through Cache",
+              "DECIMAL / NUMERIC untuk Uang",
+              "CHECK Constraint"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Write-Through Cache digunakan untuk menulis data ke cache dan database bersamaan agar cache selalu segar."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #83: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Caching Strategy dengan Database), konsep atau sintaks yang berfungsi untuk menghapus atau memperbarui entri cache segera saat data terkait diubah di database adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "UNIQUE Constraint",
+              "Primary Key Auto-Index",
+              "Cache Invalidation",
+              "RDBMS (PostgreSQL/MySQL)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Cache Invalidation digunakan untuk menghapus atau memperbarui entri cache segera saat data terkait diubah di database."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #84: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Caching Strategy dengan Database), konsep atau sintaks yang berfungsi untuk lonjakan ratusan query serentak ke DB saat kunci cache populer baru saja kedaluwarsa adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Idempotency Key Table",
+              "Point-in-Time Recovery (PITR)",
+              "Kapan Berhenti di 3NF/BCNF",
+              "Cache Stampede (Thundering Herd)"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Cache Stampede (Thundering Herd) digunakan untuk lonjakan ratusan query serentak ke DB saat kunci cache populer baru saja kedaluwarsa."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #85: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Pada Database (Caching Strategy dengan Database), konsep atau sintaks yang berfungsi untuk menyimpan sementara hasil \"tidak ditemukan\" ber-TTL pendek untuk melindungi DB dari serangan lookup acak adalah",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "Negative Caching",
+              "Functional Dependency",
+              "Deferrable Constraint",
+              "Hash Index"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Negative Caching digunakan untuk menyimpan sementara hasil \"tidak ditemukan\" ber-TTL pendek untuk melindungi DB dari serangan lookup acak."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #86: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Cache-Aside (Lazy Loading)` dalam topik Caching Strategy dengan Database (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "aplikasi cek Redis dulu; jika miss baru baca DB lalu simpan hasilnya ke cache dengan TTL",
+              "mengurutkan hasil pencarian berdasarkan kecocokan judul dan frekuensi kata kunci",
+              "persentase pembacaan dari RAM buffer pool (target produksi sehat > 99%)",
+              "membaca baris yang sama dua kali dalam satu transaksi namun nilainya berubah di tengah jalan"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Cache-Aside (Lazy Loading) berperan untuk aplikasi cek Redis dulu; jika miss baru baca DB lalu simpan hasilnya ke cache dengan TTL."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #87: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Write-Through Cache` dalam topik Caching Strategy dengan Database (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "anomali membaca data dari transaksi lain yang belum di-COMMIT dan bisa saja di-ROLLBACK",
+              "menulis data ke cache dan database bersamaan agar cache selalu segar",
+              "menghapus indeks yang nol kali dipakai di produksi agar kecepatan tulis dan ruang disk meningkat",
+              "middleware dan ekstensi yang mengotomatiskan sharding untuk MySQL dan PostgreSQL"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 1,
+            "explain": "Write-Through Cache berperan untuk menulis data ke cache dan database bersamaan agar cache selalu segar."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #88: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Cache Invalidation` dalam topik Caching Strategy dengan Database (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "meminimalkan pemindahan data ketika jumlah node shard ditambah atau dikurangi",
+              "dioptimalkan untuk ribuan transaksi baca/tulis singkat harian seperti e-commerce (row-oriented)",
+              "menghapus atau memperbarui entri cache segera saat data terkait diubah di database",
+              "indeks Approximate Nearest Neighbor (ANN) yang mempercepat pencarian kemiripan jutaan vektor"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 2,
+            "explain": "Cache Invalidation berperan untuk menghapus atau memperbarui entri cache segera saat data terkait diubah di database."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #89: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Cache Stampede (Thundering Herd)` dalam topik Caching Strategy dengan Database (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "metrik matematis untuk mengukur kedekatan makna antara dua vektor embedding",
+              "menghapus atau memampatkan data sensor lama sesuai aturan usia penyimpanan",
+              "menulis ke skema lama dan baru bersamaan selama proses pemindahan data antar tabel atau engine",
+              "lonjakan ratusan query serentak ke DB saat kunci cache populer baru saja kedaluwarsa"
             ],
-            "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "a": 3,
+            "explain": "Cache Stampede (Thundering Herd) berperan untuk lonjakan ratusan query serentak ke DB saat kunci cache populer baru saja kedaluwarsa."
           },
           {
             "type": "mc",
-            "q": "Desain Database Menengah #90: Normalisasi 3NF (Third Normal Form) bertujuan untuk:",
+            "q": "Apa fungsi utama dari `Negative Caching` dalam topik Caching Strategy dengan Database (Database)?",
             "options": [
-              "Menghilangkan redundansi data dan dependensi transitif antar kolom non-kunci",
-              "Memperbesar ukuran tabel",
-              "Menghapus backup",
-              "Menggabungkan semua kolom ke 1 tabel"
+              "menyimpan sementara hasil \"tidak ditemukan\" ber-TTL pendek untuk melindungi DB dari serangan lookup acak",
+              "menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region",
+              "masalah klasik ORM menjalankan 1 query induk lalu N query terpisah dalam loop — diatasi dengan JOIN/IN",
+              "strategi keandalan, pemulihan bencana, dan skalabilitas data jangka panjang"
             ],
             "a": 0,
-            "explain": "3NF memastikan tidak ada dependensi transitif demi integritas data."
+            "explain": "Negative Caching berperan untuk menyimpan sementara hasil \"tidak ditemukan\" ber-TTL pendek untuk melindungi DB dari serangan lookup acak."
           }
         ]
       },
@@ -6411,63 +6321,63 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #1: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Transaksi (ACID)), konsep atau sintaks yang berfungsi untuk anomali membaca data dari transaksi lain yang belum di-COMMIT dan bisa saja di-ROLLBACK adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Trade-off Read vs Write",
+              "Soft Delete vs Hard Delete",
+              "Logical Backup (pg_dump/mysqldump)",
+              "Dirty Read"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Dirty Read digunakan untuk anomali membaca data dari transaksi lain yang belum di-COMMIT dan bisa saja di-ROLLBACK."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #2: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Transaksi (ACID)), konsep atau sintaks yang berfungsi untuk membaca baris yang sama dua kali dalam satu transaksi namun nilainya berubah di tengah jalan adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Non-Repeatable Read",
+              "Polyglot Persistence",
+              "Anomali Insert & Delete",
+              "Collation & Encoding (UTF-8)"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Non-Repeatable Read digunakan untuk membaca baris yang sama dua kali dalam satu transaksi namun nilainya berubah di tengah jalan."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #3: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Transaksi (ACID)), konsep atau sintaks yang berfungsi untuk munculnya baris baru yang memenuhi kondisi WHERE saat query diulang dalam transaksi sama adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Generated / Computed Column",
+              "Phantom Read",
+              "InnoDB vs PostgreSQL Heap",
+              "PgBouncer / ProxySQL"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Phantom Read digunakan untuk munculnya baris baru yang memenuhi kondisi WHERE saat query diulang dalam transaksi sama."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #4: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Transaksi (ACID)), konsep atau sintaks yang berfungsi untuk titik mundur parsial di dalam transaksi besar untuk membatalkan sebagian langkah tanpa membatalkan semuanya adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Biaya Koneksi Database",
+              "Read-Your-Own-Writes",
+              "Savepoint",
+              "Partition Key di Primary Key"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Savepoint digunakan untuk titik mundur parsial di dalam transaksi besar untuk membatalkan sebagian langkah tanpa membatalkan semuanya."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #5: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Transaksi (ACID)), konsep atau sintaks yang berfungsi untuk mencegah konflik update bersamaan memakai kolom versi tanpa menahan lock panjang di database adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Drop Old Partition O(1)",
+              "Dead Tuples (MVCC)",
+              "Cache Invalidation",
+              "Optimistic Locking (version)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Optimistic Locking (version) digunakan untuk mencegah konflik update bersamaan memakai kolom versi tanpa menahan lock panjang di database."
           }
         ]
       },
@@ -6532,1146 +6442,1146 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #6: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Index & Denormalisasi), konsep atau sintaks yang berfungsi untuk menyimpan jumlah total komentar di tabel artikel agar tidak perlu COUNT(*) tiap halaman dimuat adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Checkpoint",
+              "Index Bloat & REINDEX",
+              "Counter Cache Column",
+              "Replication Lag"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Counter Cache Column digunakan untuk menyimpan jumlah total komentar di tabel artikel agar tidak perlu COUNT(*) tiap halaman dimuat."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #7: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Index & Denormalisasi), konsep atau sintaks yang berfungsi untuk tabel ringkasan harian pra-hitung untuk mempercepat dashboard analitik secara drastis adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Primary-Replica Architecture",
+              "List & Hash Partitioning",
+              "Kapan Meilisearch / Elasticsearch",
+              "Summary / Rollup Table"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Summary / Rollup Table digunakan untuk tabel ringkasan harian pra-hitung untuk mempercepat dashboard analitik secara drastis."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #8: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Index & Denormalisasi), konsep atau sintaks yang berfungsi untuk menghapus indeks yang nol kali dipakai di produksi agar kecepatan tulis dan ruang disk meningkat adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Unused Index Audit",
+              "Stop Words & Stemming",
+              "Cache-Aside (Lazy Loading)",
+              "Phantom Read"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Unused Index Audit digunakan untuk menghapus indeks yang nol kali dipakai di produksi agar kecepatan tulis dan ruang disk meningkat."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #9: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Index & Denormalisasi), konsep atau sintaks yang berfungsi untuk menghapus indeks (a) bila indeks komposit (a, b) sudah ada dan melayaninya adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Non-Repeatable Read",
+              "Duplicate Redundant Index",
+              "CAP Theorem",
+              "Columnar Storage (ClickHouse/BigQuery)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Duplicate Redundant Index digunakan untuk menghapus indeks (a) bila indeks komposit (a, b) sudah ada dan melayaninya."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #10: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Index & Denormalisasi), konsep atau sintaks yang berfungsi untuk menerima duplikasi terkendali hanya setelah profil query membuktikan JOIN menjadi bottleneck adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Vitess / Citus",
+              "OLAP (Analytical)",
+              "Read-Heavy Denormalization",
+              "Hybrid Search (BM25 + Vector)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Read-Heavy Denormalization digunakan untuk menerima duplikasi terkendali hanya setelah profil query membuktikan JOIN menjadi bottleneck."
           }
         ]
       },
       {
         "id": "db-23",
         "level": "Advance",
-        "title": "DB Lesson 23",
+        "title": "Sharding & Horizontal Scaling",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #11: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Sharding & Horizontal Scaling), konsep atau sintaks yang berfungsi untuk memecah data lintas banyak server database independen ketika satu server Primary mencapai batas tulis adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Slow Query Log",
+              "Horizontal Sharding",
+              "Dirty Read",
+              "Unused Index Audit"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Horizontal Sharding digunakan untuk memecah data lintas banyak server database independen ketika satu server Primary mencapai batas tulis."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #12: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Sharding & Horizontal Scaling), konsep atau sintaks yang berfungsi untuk memilih kunci distribusi (mis. tenant_id) agar beban merata dan menghindari hot shard adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Summary / Rollup Table",
+              "Consistent Hashing",
+              "Shard Key Selection",
+              "OLTP (Transactional)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Shard Key Selection digunakan untuk memilih kunci distribusi (mis. tenant_id) agar beban merata dan menghindari hot shard."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #13: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Sharding & Horizontal Scaling), konsep atau sintaks yang berfungsi untuk tantangan JOIN dan transaksi terdistribusi yang mahal bila data tersebar di shard berbeda adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Vector Clocks & CRDT",
+              "Cosine Similarity / L2 Distance",
+              "Retention Policy Otomatis",
+              "Cross-Shard Query Penalty"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Cross-Shard Query Penalty digunakan untuk tantangan JOIN dan transaksi terdistribusi yang mahal bila data tersebar di shard berbeda."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #14: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Sharding & Horizontal Scaling), konsep atau sintaks yang berfungsi untuk meminimalkan pemindahan data ketika jumlah node shard ditambah atau dikurangi adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Consistent Hashing",
+              "Hypertable (TimescaleDB)",
+              "Cross-Region Encrypted Backups",
+              "Query N+1 Problem"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Consistent Hashing digunakan untuk meminimalkan pemindahan data ketika jumlah node shard ditambah atau dikurangi."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #15: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Sharding & Horizontal Scaling), konsep atau sintaks yang berfungsi untuk middleware dan ekstensi yang mengotomatiskan sharding untuk MySQL dan PostgreSQL adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "IOPS & Throughput Disk",
+              "Vitess / Citus",
+              "EXPLAIN ANALYZE + pg_stat_statements",
+              "Naming Convention (snake_case)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Vitess / Citus digunakan untuk middleware dan ekstensi yang mengotomatiskan sharding untuk MySQL dan PostgreSQL."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #16: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Horizontal Sharding` dalam topik Sharding & Horizontal Scaling (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "memastikan kolom wajib tidak pernah menerima nilai kosong saat INSERT atau UPDATE",
+              "memecah data lintas banyak server database independen ketika satu server Primary mencapai batas tulis",
+              "indeks paling efektif pada kolom bernilai sangat beragam (seperti email), bukan boolean 2 nilai",
+              "menyimpan kunci unik permintaan pembayaran agar retry jaringan tidak menagih dua kali"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Horizontal Sharding berperan untuk memecah data lintas banyak server database independen ketika satu server Primary mencapai batas tulis."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #17: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Shard Key Selection` dalam topik Sharding & Horizontal Scaling (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "mempertahankan riwayat transaksi finansial demi kepatuhan hukum ketimbang menghapus permanen",
+              "mengekspor skema dan data menjadi berkas SQL portabel untuk pemulihan atau migrasi",
+              "memilih kunci distribusi (mis. tenant_id) agar beban merata dan menghindari hot shard",
+              "hubungan di mana nilai satu kolom menentukan secara unik nilai kolom lainnya"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Shard Key Selection berperan untuk memilih kunci distribusi (mis. tenant_id) agar beban merata dan menghindari hot shard."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #18: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Cross-Shard Query Penalty` dalam topik Sharding & Horizontal Scaling (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "kesulitan menambah atau menghapus data independen karena tercampur dalam satu tabel",
+              "memastikan penyimpanan emoji, karakter internasional, dan aturan penyortiran akurat",
+              "mempercepat pencarian teks penuh (Full-Text Search), array, dan isi JSONB",
+              "tantangan JOIN dan transaksi terdistribusi yang mahal bila data tersebar di shard berbeda"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Cross-Shard Query Penalty berperan untuk tantangan JOIN dan transaksi terdistribusi yang mahal bila data tersebar di shard berbeda."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #19: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Consistent Hashing` dalam topik Sharding & Horizontal Scaling (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "meminimalkan pemindahan data ketika jumlah node shard ditambah atau dikurangi",
+              "perbedaan tabel terklaster berdasarkan PK (InnoDB) vs heap terpisah dari indeks (PostgreSQL)",
+              "lapisan connection pooler ringan yang menyalurkan ribuan koneksi aplikasi ke puluhan koneksi DB nyata",
+              "pengiriman catatan WAL secara kontinyu dari Primary ke Replica"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Consistent Hashing berperan untuk meminimalkan pemindahan data ketika jumlah node shard ditambah atau dikurangi."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #20: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Vitess / Citus` dalam topik Sharding & Horizontal Scaling (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "mengarahkan pembacaan segera setelah mutasi tetap ke Primary agar pengguna melihat data terbarunya",
+              "middleware dan ekstensi yang mengotomatiskan sharding untuk MySQL dan PostgreSQL",
+              "syarat menyertakan kolom partisi pada kunci unik agar keunikan terjamin lintas partisi",
+              "proses latar belakang otomatis yang membersihkan dead tuples dan memperbarui statistik planner"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Vitess / Citus berperan untuk middleware dan ekstensi yang mengotomatiskan sharding untuk MySQL dan PostgreSQL."
           }
         ]
       },
       {
         "id": "db-24",
         "level": "Advance",
-        "title": "DB Lesson 24",
+        "title": "CAP Theorem & Konsistensi Terdistribusi",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #21: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (CAP Theorem & Konsistensi Terdistribusi), konsep atau sintaks yang berfungsi untuk saat terjadi partisi jaringan (P), sistem terdistribusi harus memilih antara Consistency (C) atau Availability (A) adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "CAP Theorem",
+              "CDC (Change Data Capture)",
+              "CQRS Pattern",
+              "Automated Failover Drill"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "CAP Theorem digunakan untuk saat terjadi partisi jaringan (P), sistem terdistribusi harus memilih antara Consistency (C) atau Availability (A)."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #22: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (CAP Theorem & Konsistensi Terdistribusi), konsep atau sintaks yang berfungsi untuk menjamin setiap pembacaan selalu menerima hasil penulisan paling baru adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Geo-Partitioning (Data Residency)",
+              "Strong Consistency",
+              "Backward-Compatible Schema",
+              "ACID + MVCC + Pooling"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Strong Consistency digunakan untuk menjamin setiap pembacaan selalu menerima hasil penulisan paling baru."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #23: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (CAP Theorem & Konsistensi Terdistribusi), konsep atau sintaks yang berfungsi untuk mengizinkan replika tertinggal sesaat demi latensi rendah dan ketersediaan tinggi, lalu menyatu adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Normalisasi 3NF + Indeks Tepat",
+              "Schema Database",
+              "Eventual Consistency",
+              "ON DELETE CASCADE / RESTRICT"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Eventual Consistency digunakan untuk mengizinkan replika tertinggal sesaat demi latensi rendah dan ketersediaan tinggi, lalu menyatu."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #24: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (CAP Theorem & Konsistensi Terdistribusi), konsep atau sintaks yang berfungsi untuk rumus konsistensi sistem terdistribusi agar pembacaan selalu beririsan dengan penulisan terbaru adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Referential Integrity",
+              "Junction / Pivot Table",
+              "TIMESTAMPTZ (UTC)",
+              "Quorum Read/Write (R + W > N)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Quorum Read/Write (R + W > N) digunakan untuk rumus konsistensi sistem terdistribusi agar pembacaan selalu beririsan dengan penulisan terbaru."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #25: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (CAP Theorem & Konsistensi Terdistribusi), konsep atau sintaks yang berfungsi untuk mekanisme menyelesaikan konflik penulisan bersamaan pada sistem multi-region aktif-aktif adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Vector Clocks & CRDT",
+              "VARCHAR vs TEXT",
+              "DEFAULT Value",
+              "Snapshot Harga di order_items"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Vector Clocks & CRDT digunakan untuk mekanisme menyelesaikan konflik penulisan bersamaan pada sistem multi-region aktif-aktif."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #26: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `CAP Theorem` dalam topik CAP Theorem & Konsistensi Terdistribusi (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "saat terjadi partisi jaringan (P), sistem terdistribusi harus memilih antara Consistency (C) atau Availability (A)",
+              "mencegah tumpang tindih rentang jadwal pemesanan ruang atau kamar di PostgreSQL",
+              "satuan baca-tulis terkecil yang dipindahkan database antara disk dan memori",
+              "setiap koneksi langsung memakan proses/RAM server sehingga ratusan serverless function bisa melumpuhkan DB"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "CAP Theorem berperan untuk saat terjadi partisi jaringan (P), sistem terdistribusi harus memilih antara Consistency (C) atau Availability (A)."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #27: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Strong Consistency` dalam topik CAP Theorem & Konsistensi Terdistribusi (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "penumpukan ruang kosong pada indeks akibat banyak UPDATE/DELETE yang perlu perawatan berkala",
+              "menjamin setiap pembacaan selalu menerima hasil penulisan paling baru",
+              "jeda singkat (milidetik–detik) sebelum perubahan di Primary muncul pada Read Replica",
+              "menghapus data log lama seketika lewat DROP TABLE partisi tanpa memicu beban VACUUM"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Strong Consistency berperan untuk menjamin setiap pembacaan selalu menerima hasil penulisan paling baru."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #28: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Eventual Consistency` dalam topik CAP Theorem & Konsistensi Terdistribusi (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "membagi baris berdasarkan wilayah/tenant (List) atau sebaran merata hash ID (Hash)",
+              "beralih ke mesin pencari khusus saat butuh facet kompleks, sinonim kaya, dan skala sangat besar",
+              "mengizinkan replika tertinggal sesaat demi latensi rendah dan ketersediaan tinggi, lalu menyatu",
+              "menulis data ke cache dan database bersamaan agar cache selalu segar"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Eventual Consistency berperan untuk mengizinkan replika tertinggal sesaat demi latensi rendah dan ketersediaan tinggi, lalu menyatu."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #29: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Quorum Read/Write (R + W > N)` dalam topik CAP Theorem & Konsistensi Terdistribusi (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "aplikasi cek Redis dulu; jika miss baru baca DB lalu simpan hasilnya ke cache dengan TTL",
+              "munculnya baris baru yang memenuhi kondisi WHERE saat query diulang dalam transaksi sama",
+              "menerima duplikasi terkendali hanya setelah profil query membuktikan JOIN menjadi bottleneck",
+              "rumus konsistensi sistem terdistribusi agar pembacaan selalu beririsan dengan penulisan terbaru"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Quorum Read/Write (R + W > N) berperan untuk rumus konsistensi sistem terdistribusi agar pembacaan selalu beririsan dengan penulisan terbaru."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #30: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Vector Clocks & CRDT` dalam topik CAP Theorem & Konsistensi Terdistribusi (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "mekanisme menyelesaikan konflik penulisan bersamaan pada sistem multi-region aktif-aktif",
+              "menghapus indeks (a) bila indeks komposit (a, b) sudah ada dan melayaninya",
+              "saat terjadi partisi jaringan (P), sistem terdistribusi harus memilih antara Consistency (C) atau Availability (A)",
+              "menyimpan data per kolom sehingga kompresi sangat tinggi dan agregasi SUM/AVG super cepat"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Vector Clocks & CRDT berperan untuk mekanisme menyelesaikan konflik penulisan bersamaan pada sistem multi-region aktif-aktif."
           }
         ]
       },
       {
         "id": "db-25",
         "level": "Advance",
-        "title": "DB Lesson 25",
+        "title": "OLTP vs OLAP & Data Warehouse",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #31: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (OLTP vs OLAP & Data Warehouse), konsep atau sintaks yang berfungsi untuk dioptimalkan untuk ribuan transaksi baca/tulis singkat harian seperti e-commerce (row-oriented) adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Entitas & Atribut",
+              "Composite Primary Key",
+              "ERD (Entity Relationship Diagram)",
+              "OLTP (Transactional)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "OLTP (Transactional) digunakan untuk dioptimalkan untuk ribuan transaksi baca/tulis singkat harian seperti e-commerce (row-oriented)."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #32: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (OLTP vs OLAP & Data Warehouse), konsep atau sintaks yang berfungsi untuk dioptimalkan untuk agregasi jutaan baris historis dan laporan BI (columnar storage) adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "OLAP (Analytical)",
+              "Orphan Record",
+              "DECIMAL / NUMERIC untuk Uang",
+              "CHECK Constraint"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "OLAP (Analytical) digunakan untuk dioptimalkan untuk agregasi jutaan baris historis dan laporan BI (columnar storage)."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #33: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (OLTP vs OLAP & Data Warehouse), konsep atau sintaks yang berfungsi untuk menyimpan data per kolom sehingga kompresi sangat tinggi dan agregasi SUM/AVG super cepat adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "UNIQUE Constraint",
+              "Columnar Storage (ClickHouse/BigQuery)",
+              "Primary Key Auto-Index",
+              "RDBMS (PostgreSQL/MySQL)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Columnar Storage (ClickHouse/BigQuery) digunakan untuk menyimpan data per kolom sehingga kompresi sangat tinggi dan agregasi SUM/AVG super cepat."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #34: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (OLTP vs OLAP & Data Warehouse), konsep atau sintaks yang berfungsi untuk proses mengekstrak dan menyinkronkan data dari database transaksi ke Data Warehouse adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Idempotency Key Table",
+              "Point-in-Time Recovery (PITR)",
+              "ETL / ELT Pipeline",
+              "Kapan Berhenti di 3NF/BCNF"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "ETL / ELT Pipeline digunakan untuk proses mengekstrak dan menyinkronkan data dari database transaksi ke Data Warehouse."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #35: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (OLTP vs OLAP & Data Warehouse), konsep atau sintaks yang berfungsi untuk mengalirkan perubahan baris real-time dari WAL database (via Debezium) tanpa membebani query aplikasi adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Functional Dependency",
+              "Deferrable Constraint",
+              "Hash Index",
+              "CDC (Change Data Capture)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "CDC (Change Data Capture) digunakan untuk mengalirkan perubahan baris real-time dari WAL database (via Debezium) tanpa membebani query aplikasi."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #36: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `OLTP (Transactional)` dalam topik OLTP vs OLAP & Data Warehouse (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "mengurutkan hasil pencarian berdasarkan kecocokan judul dan frekuensi kata kunci",
+              "persentase pembacaan dari RAM buffer pool (target produksi sehat > 99%)",
+              "membaca baris yang sama dua kali dalam satu transaksi namun nilainya berubah di tengah jalan",
+              "dioptimalkan untuk ribuan transaksi baca/tulis singkat harian seperti e-commerce (row-oriented)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "OLTP (Transactional) berperan untuk dioptimalkan untuk ribuan transaksi baca/tulis singkat harian seperti e-commerce (row-oriented)."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #37: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `OLAP (Analytical)` dalam topik OLTP vs OLAP & Data Warehouse (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "dioptimalkan untuk agregasi jutaan baris historis dan laporan BI (columnar storage)",
+              "anomali membaca data dari transaksi lain yang belum di-COMMIT dan bisa saja di-ROLLBACK",
+              "menghapus indeks yang nol kali dipakai di produksi agar kecepatan tulis dan ruang disk meningkat",
+              "middleware dan ekstensi yang mengotomatiskan sharding untuk MySQL dan PostgreSQL"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "OLAP (Analytical) berperan untuk dioptimalkan untuk agregasi jutaan baris historis dan laporan BI (columnar storage)."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #38: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Columnar Storage (ClickHouse/BigQuery)` dalam topik OLTP vs OLAP & Data Warehouse (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "meminimalkan pemindahan data ketika jumlah node shard ditambah atau dikurangi",
+              "menyimpan data per kolom sehingga kompresi sangat tinggi dan agregasi SUM/AVG super cepat",
+              "dioptimalkan untuk ribuan transaksi baca/tulis singkat harian seperti e-commerce (row-oriented)",
+              "indeks Approximate Nearest Neighbor (ANN) yang mempercepat pencarian kemiripan jutaan vektor"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Columnar Storage (ClickHouse/BigQuery) berperan untuk menyimpan data per kolom sehingga kompresi sangat tinggi dan agregasi SUM/AVG super cepat."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #39: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `ETL / ELT Pipeline` dalam topik OLTP vs OLAP & Data Warehouse (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "metrik matematis untuk mengukur kedekatan makna antara dua vektor embedding",
+              "menghapus atau memampatkan data sensor lama sesuai aturan usia penyimpanan",
+              "proses mengekstrak dan menyinkronkan data dari database transaksi ke Data Warehouse",
+              "menulis ke skema lama dan baru bersamaan selama proses pemindahan data antar tabel atau engine"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "ETL / ELT Pipeline berperan untuk proses mengekstrak dan menyinkronkan data dari database transaksi ke Data Warehouse."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #40: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `CDC (Change Data Capture)` dalam topik OLTP vs OLAP & Data Warehouse (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region",
+              "masalah klasik ORM menjalankan 1 query induk lalu N query terpisah dalam loop — diatasi dengan JOIN/IN",
+              "strategi keandalan, pemulihan bencana, dan skalabilitas data jangka panjang",
+              "mengalirkan perubahan baris real-time dari WAL database (via Debezium) tanpa membebani query aplikasi"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "CDC (Change Data Capture) berperan untuk mengalirkan perubahan baris real-time dari WAL database (via Debezium) tanpa membebani query aplikasi."
           }
         ]
       },
       {
         "id": "db-26",
         "level": "Advance",
-        "title": "DB Lesson 26",
+        "title": "Vector Database & AI Search",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #41: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Vector Database & AI Search), konsep atau sintaks yang berfungsi untuk representasi numerik berdimensi tinggi yang menangkap makna semantik teks atau gambar adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Trade-off Read vs Write",
+              "Soft Delete vs Hard Delete",
+              "Vector Embeddings",
+              "Logical Backup (pg_dump/mysqldump)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Vector Embeddings digunakan untuk representasi numerik berdimensi tinggi yang menangkap makna semantik teks atau gambar."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #42: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Vector Database & AI Search), konsep atau sintaks yang berfungsi untuk metrik matematis untuk mengukur kedekatan makna antara dua vektor embedding adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Polyglot Persistence",
+              "Anomali Insert & Delete",
+              "Collation & Encoding (UTF-8)",
+              "Cosine Similarity / L2 Distance"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Cosine Similarity / L2 Distance digunakan untuk metrik matematis untuk mengukur kedekatan makna antara dua vektor embedding."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #43: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Vector Database & AI Search), konsep atau sintaks yang berfungsi untuk indeks Approximate Nearest Neighbor (ANN) yang mempercepat pencarian kemiripan jutaan vektor adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "HNSW Index (pgvector)",
+              "Generated / Computed Column",
+              "InnoDB vs PostgreSQL Heap",
+              "PgBouncer / ProxySQL"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "HNSW Index (pgvector) digunakan untuk indeks Approximate Nearest Neighbor (ANN) yang mempercepat pencarian kemiripan jutaan vektor."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #44: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Vector Database & AI Search), konsep atau sintaks yang berfungsi untuk menggabungkan pencarian kata kunci eksak dan pencarian semantik agar akurasi RAG maksimal adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Biaya Koneksi Database",
+              "Hybrid Search (BM25 + Vector)",
+              "Read-Your-Own-Writes",
+              "Partition Key di Primary Key"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Hybrid Search (BM25 + Vector) digunakan untuk menggabungkan pencarian kata kunci eksak dan pencarian semantik agar akurasi RAG maksimal."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #45: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Vector Database & AI Search), konsep atau sintaks yang berfungsi untuk menyaring vektor berdasarkan tenant_id atau kategori agar hasil pencarian relevan dan aman adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Drop Old Partition O(1)",
+              "Dead Tuples (MVCC)",
+              "Metadata Filtering",
+              "Cache Invalidation"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Metadata Filtering digunakan untuk menyaring vektor berdasarkan tenant_id atau kategori agar hasil pencarian relevan dan aman."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #46: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Vector Embeddings` dalam topik Vector Database & AI Search (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "rumus konsistensi sistem terdistribusi agar pembacaan selalu beririsan dengan penulisan terbaru",
+              "partisi waktu otomatis dan kompresi tinggi untuk data metrik dan telemetri",
+              "representasi numerik berdimensi tinggi yang menangkap makna semantik teks atau gambar",
+              "menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Vector Embeddings berperan untuk representasi numerik berdimensi tinggi yang menangkap makna semantik teks atau gambar."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #47: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Cosine Similarity / L2 Distance` dalam topik Vector Database & AI Search (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "memisahkan model penulisan (Command) dari model pembacaan (Query) yang dioptimalkan terpisah",
+              "latihan berkala memindahkan trafik ke region cadangan agar prosedur darurat teruji nyata",
+              "memastikan kapasitas baca-tulis NVMe/SSD mencukupi beban puncak transaksi dan checkpoint",
+              "metrik matematis untuk mengukur kedekatan makna antara dua vektor embedding"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Cosine Similarity / L2 Distance berperan untuk metrik matematis untuk mengukur kedekatan makna antara dua vektor embedding."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #48: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `HNSW Index (pgvector)` dalam topik Vector Database & AI Search (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "indeks Approximate Nearest Neighbor (ANN) yang mempercepat pencarian kemiripan jutaan vektor",
+              "memastikan versi aplikasi lama dan baru dapat berjalan bersamaan pada skema yang sama saat rolling deploy",
+              "menjamin konsistensi transaksi finansial di bawah ribuan koneksi bersamaan",
+              "menyimpan satu nilai tunggal per sel alih-alih daftar dipisah koma agar mudah di-query"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "HNSW Index (pgvector) berperan untuk indeks Approximate Nearest Neighbor (ANN) yang mempercepat pencarian kemiripan jutaan vektor."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #49: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Hybrid Search (BM25 + Vector)` dalam topik Vector Database & AI Search (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "cetak biru struktur tabel, tipe kolom, relasi, dan batasan integritas basis data",
+              "menggabungkan pencarian kata kunci eksak dan pencarian semantik agar akurasi RAG maksimal",
+              "mengatur perilaku otomatis saat baris induk dihapus: ikut menghapus anak atau menolak penghapusan",
+              "menyimpan metadata relasi seperti tanggal_daftar atau peran di tabel penghubung"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Hybrid Search (BM25 + Vector) berperan untuk menggabungkan pencarian kata kunci eksak dan pencarian semantik agar akurasi RAG maksimal."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #50: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Metadata Filtering` dalam topik Vector Database & AI Search (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "tabel perantara (mis. enrollments) yang memecah relasi N:M menjadi dua relasi 1:N",
+              "menyimpan waktu lengkap zona waktu agar konsisten bagi pengguna di berbagai wilayah",
+              "menyaring vektor berdasarkan tenant_id atau kategori agar hasil pencarian relevan dan aman",
+              "menjaga kebersihan data walau aplikasi diakses dari banyak layanan atau skrip berbeda"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Metadata Filtering berperan untuk menyaring vektor berdasarkan tenant_id atau kategori agar hasil pencarian relevan dan aman."
           }
         ]
       },
       {
         "id": "db-27",
         "level": "Advance",
-        "title": "DB Lesson 27",
+        "title": "Time-Series & Event Sourcing",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #51: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Time-Series & Event Sourcing), konsep atau sintaks yang berfungsi untuk menyimpan urutan kejadian (event) imutabel alih-alih hanya menimpa state terakhir adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Checkpoint",
+              "Event Sourcing",
+              "Index Bloat & REINDEX",
+              "Replication Lag"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Event Sourcing digunakan untuk menyimpan urutan kejadian (event) imutabel alih-alih hanya menimpa state terakhir."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #52: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Time-Series & Event Sourcing), konsep atau sintaks yang berfungsi untuk memisahkan model penulisan (Command) dari model pembacaan (Query) yang dioptimalkan terpisah adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Primary-Replica Architecture",
+              "List & Hash Partitioning",
+              "CQRS Pattern",
+              "Kapan Meilisearch / Elasticsearch"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "CQRS Pattern digunakan untuk memisahkan model penulisan (Command) dari model pembacaan (Query) yang dioptimalkan terpisah."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #53: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Time-Series & Event Sourcing), konsep atau sintaks yang berfungsi untuk partisi waktu otomatis dan kompresi tinggi untuk data metrik dan telemetri adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Stop Words & Stemming",
+              "Cache-Aside (Lazy Loading)",
+              "Phantom Read",
+              "Hypertable (TimescaleDB)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Hypertable (TimescaleDB) digunakan untuk partisi waktu otomatis dan kompresi tinggi untuk data metrik dan telemetri."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #54: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Time-Series & Event Sourcing), konsep atau sintaks yang berfungsi untuk menghapus atau memampatkan data sensor lama sesuai aturan usia penyimpanan adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Retention Policy Otomatis",
+              "Non-Repeatable Read",
+              "Duplicate Redundant Index",
+              "CAP Theorem"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Retention Policy Otomatis digunakan untuk menghapus atau memampatkan data sensor lama sesuai aturan usia penyimpanan."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #55: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Time-Series & Event Sourcing), konsep atau sintaks yang berfungsi untuk pola tabel akuntansi/audit yang tidak pernah di-UPDATE, melainkan menambah entri koreksi baru adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Vitess / Citus",
+              "Append-Only Ledger",
+              "OLAP (Analytical)",
+              "Hybrid Search (BM25 + Vector)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Append-Only Ledger digunakan untuk pola tabel akuntansi/audit yang tidak pernah di-UPDATE, melainkan menambah entri koreksi baru."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #56: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Event Sourcing` dalam topik Time-Series & Event Sourcing (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "memproyeksikan pertumbuhan ukuran tabel dan indeks 6–12 bulan ke depan berdasarkan tren trafik",
+              "menyimpan urutan kejadian (event) imutabel alih-alih hanya menimpa state terakhir",
+              "satu baris data utuh yang mewakili satu instance entitas di dalam tabel",
+              "jaminan database bahwa setiap Foreign Key selalu menunjuk ke Primary Key yang valid"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Event Sourcing berperan untuk menyimpan urutan kejadian (event) imutabel alih-alih hanya menimpa state terakhir."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #57: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `CQRS Pattern` dalam topik Time-Series & Event Sourcing (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "gabungan dua kolom (mis. user_id + role_id) sebagai pengenal unik pada tabel penghubung",
+              "diagram visual untuk merancang entitas, atribut, dan kardinalitas relasi sebelum membuat tabel",
+              "memisahkan model penulisan (Command) dari model pembacaan (Query) yang dioptimalkan terpisah",
+              "memilih teks berbatas panjang eksplisit vs teks panjang bebas tanpa penalti performa di Postgres"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "CQRS Pattern berperan untuk memisahkan model penulisan (Command) dari model pembacaan (Query) yang dioptimalkan terpisah."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #58: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Hypertable (TimescaleDB)` dalam topik Time-Series & Event Sourcing (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "menyimpan nilai mata uang secara presisi eksak tanpa galat pembulatan biner FLOAT",
+              "memvalidasi aturan domain seperti stok >= 0 atau diskon BETWEEN 0 AND 100",
+              "praktik wajib mengindeks kolom Foreign Key agar JOIN dan ON DELETE CASCADE cepat",
+              "partisi waktu otomatis dan kompresi tinggi untuk data metrik dan telemetri"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Hypertable (TimescaleDB) berperan untuk partisi waktu otomatis dan kompresi tinggi untuk data metrik dan telemetri."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #59: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Retention Policy Otomatis` dalam topik Time-Series & Event Sourcing (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "menghapus atau memampatkan data sensor lama sesuai aturan usia penyimpanan",
+              "indeks unik yang otomatis dibuat oleh RDBMS pada setiap kolom Primary Key",
+              "unggul untuk data terstruktur berelasi kuat, transaksi ACID ketat, dan query analitik kompleks",
+              "memverifikasi berkas cadangan secara rutin karena backup yang tak pernah diuji belum terjamin"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Retention Policy Otomatis berperan untuk menghapus atau memampatkan data sensor lama sesuai aturan usia penyimpanan."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #60: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Append-Only Ledger` dalam topik Time-Series & Event Sourcing (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "memulihkan database ke detik tepat sebelum kesalahan hapus data menggunakan arsip WAL",
+              "pola tabel akuntansi/audit yang tidak pernah di-UPDATE, melainkan menambah entri koreksi baru",
+              "titik keseimbangan ideal antara bebas duplikasi dan kemudahan query aplikasi",
+              "mencatat setiap perubahan ke log sekuensial di disk dulu agar data tahan mati listrik (Durability)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Append-Only Ledger berperan untuk pola tabel akuntansi/audit yang tidak pernah di-UPDATE, melainkan menambah entri koreksi baru."
           }
         ]
       },
       {
         "id": "db-28",
         "level": "Advance",
-        "title": "DB Lesson 28",
+        "title": "Multi-Region & Disaster Recovery DB",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #61: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Multi-Region & Disaster Recovery DB), konsep atau sintaks yang berfungsi untuk menyiapkan replika siaga di wilayah cloud lain yang siap dipromosikan bila wilayah utama padam adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Active-Passive DR",
+              "Slow Query Log",
+              "Dirty Read",
+              "Unused Index Audit"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Active-Passive DR digunakan untuk menyiapkan replika siaga di wilayah cloud lain yang siap dipromosikan bila wilayah utama padam."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #62: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Multi-Region & Disaster Recovery DB), konsep atau sintaks yang berfungsi untuk memilih nol kehilangan data (RPO=0, latensi lebih tinggi) vs latensi tulis rendah adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Summary / Rollup Table",
+              "Synchronous vs Asynchronous Replication",
+              "Consistent Hashing",
+              "OLTP (Transactional)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Synchronous vs Asynchronous Replication digunakan untuk memilih nol kehilangan data (RPO=0, latensi lebih tinggi) vs latensi tulis rendah."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #63: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Multi-Region & Disaster Recovery DB), konsep atau sintaks yang berfungsi untuk menempatkan data pengguna tiap negara di wilayah server lokal demi kepatuhan regulasi privasi adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Vector Clocks & CRDT",
+              "Cosine Similarity / L2 Distance",
+              "Geo-Partitioning (Data Residency)",
+              "Retention Policy Otomatis"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Geo-Partitioning (Data Residency) digunakan untuk menempatkan data pengguna tiap negara di wilayah server lokal demi kepatuhan regulasi privasi."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #64: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Multi-Region & Disaster Recovery DB), konsep atau sintaks yang berfungsi untuk latihan berkala memindahkan trafik ke region cadangan agar prosedur darurat teruji nyata adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Hypertable (TimescaleDB)",
+              "Cross-Region Encrypted Backups",
+              "Query N+1 Problem",
+              "Automated Failover Drill"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Automated Failover Drill digunakan untuk latihan berkala memindahkan trafik ke region cadangan agar prosedur darurat teruji nyata."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #65: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Multi-Region & Disaster Recovery DB), konsep atau sintaks yang berfungsi untuk menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Cross-Region Encrypted Backups",
+              "IOPS & Throughput Disk",
+              "EXPLAIN ANALYZE + pg_stat_statements",
+              "Naming Convention (snake_case)"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Cross-Region Encrypted Backups digunakan untuk menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #66: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Active-Passive DR` dalam topik Multi-Region & Disaster Recovery DB (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "menyiapkan replika siaga di wilayah cloud lain yang siap dipromosikan bila wilayah utama padam",
+              "memastikan kolom wajib tidak pernah menerima nilai kosong saat INSERT atau UPDATE",
+              "indeks paling efektif pada kolom bernilai sangat beragam (seperti email), bukan boolean 2 nilai",
+              "menyimpan kunci unik permintaan pembayaran agar retry jaringan tidak menagih dua kali"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Active-Passive DR berperan untuk menyiapkan replika siaga di wilayah cloud lain yang siap dipromosikan bila wilayah utama padam."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #67: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Synchronous vs Asynchronous Replication` dalam topik Multi-Region & Disaster Recovery DB (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "mempertahankan riwayat transaksi finansial demi kepatuhan hukum ketimbang menghapus permanen",
+              "memilih nol kehilangan data (RPO=0, latensi lebih tinggi) vs latensi tulis rendah",
+              "mengekspor skema dan data menjadi berkas SQL portabel untuk pemulihan atau migrasi",
+              "hubungan di mana nilai satu kolom menentukan secara unik nilai kolom lainnya"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Synchronous vs Asynchronous Replication berperan untuk memilih nol kehilangan data (RPO=0, latensi lebih tinggi) vs latensi tulis rendah."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #68: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Geo-Partitioning (Data Residency)` dalam topik Multi-Region & Disaster Recovery DB (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "kesulitan menambah atau menghapus data independen karena tercampur dalam satu tabel",
+              "memastikan penyimpanan emoji, karakter internasional, dan aturan penyortiran akurat",
+              "menempatkan data pengguna tiap negara di wilayah server lokal demi kepatuhan regulasi privasi",
+              "mempercepat pencarian teks penuh (Full-Text Search), array, dan isi JSONB"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Geo-Partitioning (Data Residency) berperan untuk menempatkan data pengguna tiap negara di wilayah server lokal demi kepatuhan regulasi privasi."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #69: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Automated Failover Drill` dalam topik Multi-Region & Disaster Recovery DB (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "perbedaan tabel terklaster berdasarkan PK (InnoDB) vs heap terpisah dari indeks (PostgreSQL)",
+              "lapisan connection pooler ringan yang menyalurkan ribuan koneksi aplikasi ke puluhan koneksi DB nyata",
+              "pengiriman catatan WAL secara kontinyu dari Primary ke Replica",
+              "latihan berkala memindahkan trafik ke region cadangan agar prosedur darurat teruji nyata"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Automated Failover Drill berperan untuk latihan berkala memindahkan trafik ke region cadangan agar prosedur darurat teruji nyata."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #70: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Cross-Region Encrypted Backups` dalam topik Multi-Region & Disaster Recovery DB (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region",
+              "mengarahkan pembacaan segera setelah mutasi tetap ke Primary agar pengguna melihat data terbarunya",
+              "syarat menyertakan kolom partisi pada kunci unik agar keunikan terjamin lintas partisi",
+              "proses latar belakang otomatis yang membersihkan dead tuples dan memperbarui statistik planner"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Cross-Region Encrypted Backups berperan untuk menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region."
           }
         ]
       },
       {
         "id": "db-29",
         "level": "Advance",
-        "title": "DB Lesson 29",
+        "title": "Zero-Downtime Migration & Schema Evolution",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #71: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Zero-Downtime Migration & Schema Evolution), konsep atau sintaks yang berfungsi untuk menulis ke skema lama dan baru bersamaan selama proses pemindahan data antar tabel atau engine adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "CDC (Change Data Capture)",
+              "CQRS Pattern",
+              "Automated Failover Drill",
+              "Dual-Write Migration"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Dual-Write Migration digunakan untuk menulis ke skema lama dan baru bersamaan selama proses pemindahan data antar tabel atau engine."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #72: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Zero-Downtime Migration & Schema Evolution), konsep atau sintaks yang berfungsi untuk mengisi nilai kolom baru per 1.000 baris dengan jeda agar tidak mengunci tabel dan memicu replication lag adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Backfill Bertahap (Chunked)",
+              "Geo-Partitioning (Data Residency)",
+              "Backward-Compatible Schema",
+              "ACID + MVCC + Pooling"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Backfill Bertahap (Chunked) digunakan untuk mengisi nilai kolom baru per 1.000 baris dengan jeda agar tidak mengunci tabel dan memicu replication lag."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #73: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Zero-Downtime Migration & Schema Evolution), konsep atau sintaks yang berfungsi untuk menetapkan lock_timeout pendek saat ALTER TABLE agar tidak mengantrekan seluruh trafik aplikasi adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Normalisasi 3NF + Indeks Tepat",
+              "Lock Timeout Guard",
+              "Schema Database",
+              "ON DELETE CASCADE / RESTRICT"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Lock Timeout Guard digunakan untuk menetapkan lock_timeout pendek saat ALTER TABLE agar tidak mengantrekan seluruh trafik aplikasi."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #74: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Zero-Downtime Migration & Schema Evolution), konsep atau sintaks yang berfungsi untuk membandingkan hasil baca database baru dengan lama secara senyap sebelum memindahkan trafik adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Referential Integrity",
+              "Junction / Pivot Table",
+              "Shadow Read Verification",
+              "TIMESTAMPTZ (UTC)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Shadow Read Verification digunakan untuk membandingkan hasil baca database baru dengan lama secara senyap sebelum memindahkan trafik."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #75: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Zero-Downtime Migration & Schema Evolution), konsep atau sintaks yang berfungsi untuk memastikan versi aplikasi lama dan baru dapat berjalan bersamaan pada skema yang sama saat rolling deploy adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "VARCHAR vs TEXT",
+              "DEFAULT Value",
+              "Snapshot Harga di order_items",
+              "Backward-Compatible Schema"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Backward-Compatible Schema digunakan untuk memastikan versi aplikasi lama dan baru dapat berjalan bersamaan pada skema yang sama saat rolling deploy."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #76: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Dual-Write Migration` dalam topik Zero-Downtime Migration & Schema Evolution (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "mencegah tumpang tindih rentang jadwal pemesanan ruang atau kamar di PostgreSQL",
+              "satuan baca-tulis terkecil yang dipindahkan database antara disk dan memori",
+              "setiap koneksi langsung memakan proses/RAM server sehingga ratusan serverless function bisa melumpuhkan DB",
+              "menulis ke skema lama dan baru bersamaan selama proses pemindahan data antar tabel atau engine"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Dual-Write Migration berperan untuk menulis ke skema lama dan baru bersamaan selama proses pemindahan data antar tabel atau engine."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #77: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Backfill Bertahap (Chunked)` dalam topik Zero-Downtime Migration & Schema Evolution (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "mengisi nilai kolom baru per 1.000 baris dengan jeda agar tidak mengunci tabel dan memicu replication lag",
+              "penumpukan ruang kosong pada indeks akibat banyak UPDATE/DELETE yang perlu perawatan berkala",
+              "jeda singkat (milidetik–detik) sebelum perubahan di Primary muncul pada Read Replica",
+              "menghapus data log lama seketika lewat DROP TABLE partisi tanpa memicu beban VACUUM"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Backfill Bertahap (Chunked) berperan untuk mengisi nilai kolom baru per 1.000 baris dengan jeda agar tidak mengunci tabel dan memicu replication lag."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #78: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Lock Timeout Guard` dalam topik Zero-Downtime Migration & Schema Evolution (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "membagi baris berdasarkan wilayah/tenant (List) atau sebaran merata hash ID (Hash)",
+              "menetapkan lock_timeout pendek saat ALTER TABLE agar tidak mengantrekan seluruh trafik aplikasi",
+              "beralih ke mesin pencari khusus saat butuh facet kompleks, sinonim kaya, dan skala sangat besar",
+              "menulis data ke cache dan database bersamaan agar cache selalu segar"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Lock Timeout Guard berperan untuk menetapkan lock_timeout pendek saat ALTER TABLE agar tidak mengantrekan seluruh trafik aplikasi."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #79: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Shadow Read Verification` dalam topik Zero-Downtime Migration & Schema Evolution (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "aplikasi cek Redis dulu; jika miss baru baca DB lalu simpan hasilnya ke cache dengan TTL",
+              "munculnya baris baru yang memenuhi kondisi WHERE saat query diulang dalam transaksi sama",
+              "membandingkan hasil baca database baru dengan lama secara senyap sebelum memindahkan trafik",
+              "menerima duplikasi terkendali hanya setelah profil query membuktikan JOIN menjadi bottleneck"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Shadow Read Verification berperan untuk membandingkan hasil baca database baru dengan lama secara senyap sebelum memindahkan trafik."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #80: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Backward-Compatible Schema` dalam topik Zero-Downtime Migration & Schema Evolution (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "menghapus indeks (a) bila indeks komposit (a, b) sudah ada dan melayaninya",
+              "saat terjadi partisi jaringan (P), sistem terdistribusi harus memilih antara Consistency (C) atau Availability (A)",
+              "menyimpan data per kolom sehingga kompresi sangat tinggi dan agregasi SUM/AVG super cepat",
+              "memastikan versi aplikasi lama dan baru dapat berjalan bersamaan pada skema yang sama saat rolling deploy"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Backward-Compatible Schema berperan untuk memastikan versi aplikasi lama dan baru dapat berjalan bersamaan pada skema yang sama saat rolling deploy."
           }
         ]
       },
       {
         "id": "db-30",
         "level": "Advance",
-        "title": "DB Lesson 30",
+        "title": "Tuning Performa & Kapasitas Produksi",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #81: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Tuning Performa & Kapasitas Produksi), konsep atau sintaks yang berfungsi untuk memastikan kapasitas baca-tulis NVMe/SSD mencukupi beban puncak transaksi dan checkpoint adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Entitas & Atribut",
+              "Composite Primary Key",
+              "IOPS & Throughput Disk",
+              "ERD (Entity Relationship Diagram)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "IOPS & Throughput Disk digunakan untuk memastikan kapasitas baca-tulis NVMe/SSD mencukupi beban puncak transaksi dan checkpoint."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #82: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Tuning Performa & Kapasitas Produksi), konsep atau sintaks yang berfungsi untuk masalah klasik ORM menjalankan 1 query induk lalu N query terpisah dalam loop — diatasi dengan JOIN/IN adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Orphan Record",
+              "DECIMAL / NUMERIC untuk Uang",
+              "CHECK Constraint",
+              "Query N+1 Problem"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Query N+1 Problem digunakan untuk masalah klasik ORM menjalankan 1 query induk lalu N query terpisah dalam loop — diatasi dengan JOIN/IN."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #83: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Tuning Performa & Kapasitas Produksi), konsep atau sintaks yang berfungsi untuk mengatur memori sortir agar ORDER BY/Hash Join berlangsung di RAM, bukan meluber ke disk adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Work Mem & Sort Spill",
+              "UNIQUE Constraint",
+              "Primary Key Auto-Index",
+              "RDBMS (PostgreSQL/MySQL)"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Work Mem & Sort Spill digunakan untuk mengatur memori sortir agar ORDER BY/Hash Join berlangsung di RAM, bukan meluber ke disk."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #84: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Tuning Performa & Kapasitas Produksi), konsep atau sintaks yang berfungsi untuk memantau persentase pemakaian koneksi aktif guna mencegah error \"too many connections\" adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Idempotency Key Table",
+              "Connection Saturation Alert",
+              "Point-in-Time Recovery (PITR)",
+              "Kapan Berhenti di 3NF/BCNF"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Connection Saturation Alert digunakan untuk memantau persentase pemakaian koneksi aktif guna mencegah error \"too many connections\"."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #85: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Tuning Performa & Kapasitas Produksi), konsep atau sintaks yang berfungsi untuk memproyeksikan pertumbuhan ukuran tabel dan indeks 6–12 bulan ke depan berdasarkan tren trafik adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Functional Dependency",
+              "Deferrable Constraint",
+              "Capacity Planning",
+              "Hash Index"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Capacity Planning digunakan untuk memproyeksikan pertumbuhan ukuran tabel dan indeks 6–12 bulan ke depan berdasarkan tren trafik."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #86: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `IOPS & Throughput Disk` dalam topik Tuning Performa & Kapasitas Produksi (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "mengurutkan hasil pencarian berdasarkan kecocokan judul dan frekuensi kata kunci",
+              "persentase pembacaan dari RAM buffer pool (target produksi sehat > 99%)",
+              "memastikan kapasitas baca-tulis NVMe/SSD mencukupi beban puncak transaksi dan checkpoint",
+              "membaca baris yang sama dua kali dalam satu transaksi namun nilainya berubah di tengah jalan"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "IOPS & Throughput Disk berperan untuk memastikan kapasitas baca-tulis NVMe/SSD mencukupi beban puncak transaksi dan checkpoint."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #87: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Query N+1 Problem` dalam topik Tuning Performa & Kapasitas Produksi (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "anomali membaca data dari transaksi lain yang belum di-COMMIT dan bisa saja di-ROLLBACK",
+              "menghapus indeks yang nol kali dipakai di produksi agar kecepatan tulis dan ruang disk meningkat",
+              "middleware dan ekstensi yang mengotomatiskan sharding untuk MySQL dan PostgreSQL",
+              "masalah klasik ORM menjalankan 1 query induk lalu N query terpisah dalam loop — diatasi dengan JOIN/IN"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "Query N+1 Problem berperan untuk masalah klasik ORM menjalankan 1 query induk lalu N query terpisah dalam loop — diatasi dengan JOIN/IN."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #88: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Work Mem & Sort Spill` dalam topik Tuning Performa & Kapasitas Produksi (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "mengatur memori sortir agar ORDER BY/Hash Join berlangsung di RAM, bukan meluber ke disk",
+              "meminimalkan pemindahan data ketika jumlah node shard ditambah atau dikurangi",
+              "dioptimalkan untuk ribuan transaksi baca/tulis singkat harian seperti e-commerce (row-oriented)",
+              "indeks Approximate Nearest Neighbor (ANN) yang mempercepat pencarian kemiripan jutaan vektor"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "Work Mem & Sort Spill berperan untuk mengatur memori sortir agar ORDER BY/Hash Join berlangsung di RAM, bukan meluber ke disk."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #89: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Connection Saturation Alert` dalam topik Tuning Performa & Kapasitas Produksi (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "metrik matematis untuk mengukur kedekatan makna antara dua vektor embedding",
+              "memantau persentase pemakaian koneksi aktif guna mencegah error \"too many connections\"",
+              "menghapus atau memampatkan data sensor lama sesuai aturan usia penyimpanan",
+              "menulis ke skema lama dan baru bersamaan selama proses pemindahan data antar tabel atau engine"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Connection Saturation Alert berperan untuk memantau persentase pemakaian koneksi aktif guna mencegah error \"too many connections\"."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #90: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Apa fungsi utama dari `Capacity Planning` dalam topik Tuning Performa & Kapasitas Produksi (Database)?",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "menyimpan salinan cadangan di wilayah terpisah untuk melindungi dari bencana tingkat region",
+              "masalah klasik ORM menjalankan 1 query induk lalu N query terpisah dalam loop — diatasi dengan JOIN/IN",
+              "memproyeksikan pertumbuhan ukuran tabel dan indeks 6–12 bulan ke depan berdasarkan tren trafik",
+              "strategi keandalan, pemulihan bencana, dan skalabilitas data jangka panjang"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "Capacity Planning berperan untuk memproyeksikan pertumbuhan ukuran tabel dan indeks 6–12 bulan ke depan berdasarkan tren trafik."
           }
         ]
       },
       {
         "id": "db-31",
         "level": "Advance",
-        "title": "DB Lesson 31",
+        "title": "Master Review Database",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #91: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Master Review Database), konsep atau sintaks yang berfungsi untuk fondasi desain tabel bebas anomali dengan pembacaan tetap kencang adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Trade-off Read vs Write",
+              "Normalisasi 3NF + Indeks Tepat",
+              "Soft Delete vs Hard Delete",
+              "Logical Backup (pg_dump/mysqldump)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Normalisasi 3NF + Indeks Tepat digunakan untuk fondasi desain tabel bebas anomali dengan pembacaan tetap kencang."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #92: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Master Review Database), konsep atau sintaks yang berfungsi untuk menjamin konsistensi transaksi finansial di bawah ribuan koneksi bersamaan adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Polyglot Persistence",
+              "Anomali Insert & Delete",
+              "ACID + MVCC + Pooling",
+              "Collation & Encoding (UTF-8)"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 2,
+            "explain": "ACID + MVCC + Pooling digunakan untuk menjamin konsistensi transaksi finansial di bawah ribuan koneksi bersamaan."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #93: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Master Review Database), konsep atau sintaks yang berfungsi untuk pendekatan berbasis data untuk mengoptimalkan query produksi yang benar-benar lambat adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Generated / Computed Column",
+              "InnoDB vs PostgreSQL Heap",
+              "PgBouncer / ProxySQL",
+              "EXPLAIN ANALYZE + pg_stat_statements"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 3,
+            "explain": "EXPLAIN ANALYZE + pg_stat_statements digunakan untuk pendekatan berbasis data untuk mengoptimalkan query produksi yang benar-benar lambat."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #94: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Master Review Database), konsep atau sintaks yang berfungsi untuk strategi keandalan, pemulihan bencana, dan skalabilitas data jangka panjang adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "PITR + Read Replica + Partitioning",
+              "Biaya Koneksi Database",
+              "Read-Your-Own-Writes",
+              "Partition Key di Primary Key"
             ],
             "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "explain": "PITR + Read Replica + Partitioning digunakan untuk strategi keandalan, pemulihan bencana, dan skalabilitas data jangka panjang."
           },
           {
             "type": "mc",
-            "q": "Arsitektur Database Advance #95: Replikasi Read-Replica pada basis data bertugas untuk:",
+            "q": "Pada Database (Master Review Database), konsep atau sintaks yang berfungsi untuk mengubah struktur tabel produksi besar tanpa menghentikan layanan pengguna adalah",
             "options": [
-              "Membagi beban pembacaan data (SELECT query) ke beberapa node salinan server",
-              "Menghapus transaksi gagal",
-              "Mengunci seluruh tabel",
-              "Membuat tabel sementara"
+              "Drop Old Partition O(1)",
+              "Zero-Downtime Expand-Contract",
+              "Dead Tuples (MVCC)",
+              "Cache Invalidation"
             ],
-            "a": 0,
-            "explain": "Read replica meningkatkan throughput baca secara horizontal."
+            "a": 1,
+            "explain": "Zero-Downtime Expand-Contract digunakan untuk mengubah struktur tabel produksi besar tanpa menghentikan layanan pengguna."
           }
         ]
       }
@@ -7744,63 +7654,63 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Fondasi API #1: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Konsep Dasar), konsep atau sintaks yang berfungsi untuk pemisahan peminta data (browser/mobile) dari penyedia layanan backend lewat protokol jaringan adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Access-Control-Allow-Origin",
+              "Max Limit Cap",
+              "OpenAPI Specification (YAML/JSON)",
+              "Client-Server Architecture"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Client-Server Architecture digunakan untuk pemisahan peminta data (browser/mobile) dari penyedia layanan backend lewat protokol jaringan."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #2: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Konsep Dasar), konsep atau sintaks yang berfungsi untuk alamat spesifik sumber daya pada server seperti https://api.contoh.com/v1/users adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Endpoint & Base URL",
+              "Request ID di Error",
+              "304 Not Modified",
+              "Accept-Encoding: br, gzip"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Endpoint & Base URL digunakan untuk alamat spesifik sumber daya pada server seperti https://api.contoh.com/v1/users."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #3: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Konsep Dasar), konsep atau sintaks yang berfungsi untuk format pertukaran data teks ringan berbasis pasangan kunci-nilai yang didukung semua bahasa adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "multipart/form-data",
+              "JSON Payload",
+              "Token Revocation",
+              "Sliding Window Counter"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "JSON Payload digunakan untuk format pertukaran data teks ringan berbasis pasangan kunci-nilai yang didukung semua bahasa."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #4: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Konsep Dasar), konsep atau sintaks yang berfungsi untuk kesepakatan format request, respons, dan kode galat antara tim frontend dan backend adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Token Bucket Algorithm",
+              "Fast 2xx Acknowledge",
+              "API Contract",
+              "Stale-While-Revalidate HTTP"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "API Contract digunakan untuk kesepakatan format request, respons, dan kode galat antara tim frontend dan backend."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #5: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Konsep Dasar), konsep atau sintaks yang berfungsi untuk setiap permintaan membawa seluruh informasi konteks dan autentikasi yang dibutuhkan server adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Vary Header",
+              "Presigned URL Direct Upload",
+              "Contract Testing (Pact/OpenAPI)",
+              "Stateless Request"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Stateless Request digunakan untuk setiap permintaan membawa seluruh informasi konteks dan autentikasi yang dibutuhkan server."
           }
         ]
       },
@@ -7865,1079 +7775,1070 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Fondasi API #6: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (HTTP Method), konsep atau sintaks yang berfungsi untuk metode yang hanya membaca data dan tidak boleh mengubah state di server adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Cookie HttpOnly + SameSite",
+              "JWKS Public Key Verification",
+              "Safe Method (GET/HEAD)",
+              "HMAC Signature Verification"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Safe Method (GET/HEAD) digunakan untuk metode yang hanya membaca data dan tidak boleh mengubah state di server."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #7: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (HTTP Method), konsep atau sintaks yang berfungsi untuk metode yang menghasilkan state akhir sama meski dipanggil berulang kali adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Webhook Push Model",
+              "Cache-Control: no-store",
+              "Breaking Change Policy",
+              "Idempotent Method (PUT/DELETE)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Idempotent Method (PUT/DELETE) digunakan untuk metode yang menghasilkan state akhir sama meski dipanggil berulang kali."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #8: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (HTTP Method), konsep atau sintaks yang berfungsi untuk POST membuat data baru, PUT mengganti utuh, dan PATCH mengubah sebagian field saja adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "POST vs PUT vs PATCH",
+              "Expand-Contract API",
+              "Integration Test HTTP",
+              "mTLS (Mutual TLS)"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "POST vs PUT vs PATCH digunakan untuk POST membuat data baru, PUT mengganti utuh, dan PATCH mengubah sebagian field saja."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #9: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (HTTP Method), konsep atau sintaks yang berfungsi untuk metode yang dipakai browser mengecek izin CORS sebelum mengirim request lintas origin adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "RBAC vs ABAC",
+              "OPTIONS Preflight",
+              "Consistent Naming & Timestamps",
+              "API Gateway"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "OPTIONS Preflight digunakan untuk metode yang dipakai browser mengecek izin CORS sebelum mengirim request lintas origin."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #10: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (HTTP Method), konsep atau sintaks yang berfungsi untuk meminta hanya header respons tanpa body untuk mengecek ketersediaan atau ukuran file adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Pemilihan Protokol Tepat",
+              "Half-Open State",
+              "HEAD Method",
+              "PII Redaction di Logs"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "HEAD Method digunakan untuk meminta hanya header respons tanpa body untuk mengecek ketersediaan atau ukuran file."
           }
         ]
       },
       {
         "id": "api-3",
         "level": "Dasar",
-        "title": "API Lesson 3",
+        "title": "URL, Query Params & Path Params",
         "exercises": [
           {
             "type": "mc",
-            "q": "Fondasi API #11: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (URL, Query Params & Path Params), konsep atau sintaks yang berfungsi untuk mengidentifikasi satu sumber daya spesifik di dalam jalur URL adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "HTTP Range Requests (206)",
+              "Path Parameter (/users/:id)",
+              "BOLA / IDOR Prevention",
+              "Payload Size & Field Selection"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Path Parameter (/users/:id) digunakan untuk mengidentifikasi satu sumber daya spesifik di dalam jalur URL."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #12: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (URL, Query Params & Path Params), konsep atau sintaks yang berfungsi untuk mengatur penyaringan, pengurutan, dan paginasi pada koleksi data adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Graceful Timeout & Retries",
+              "GraphQL N+1 & DataLoader",
+              "Query Parameter (?page=2&limit=10)",
+              "Circuit Breaker Pattern"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Query Parameter (?page=2&limit=10) digunakan untuk mengatur penyaringan, pengurutan, dan paginasi pada koleksi data."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #13: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (URL, Query Params & Path Params), konsep atau sintaks yang berfungsi untuk mengamankan karakter khusus seperti spasi dan & di dalam nilai parameter query adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "DDoS & WAF Layer",
+              "RED Metrics",
+              "SSRF (Server-Side Request Forgery)",
+              "URL Encoding (encodeURIComponent)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "URL Encoding (encodeURIComponent) digunakan untuk mengamankan karakter khusus seperti spasi dan & di dalam nilai parameter query."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #14: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (URL, Query Params & Path Params), konsep atau sintaks yang berfungsi untuk menyatakan kepemilikan hierarkis seperti /projects/5/tasks adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Nested Resource Path",
+              "Unrestricted Resource Consumption (API4)",
+              "Typed Client SDK",
+              "Database Read/Write Splitting"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Nested Resource Path digunakan untuk menyatakan kepemilikan hierarkis seperti /projects/5/tasks."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #15: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (URL, Query Params & Path Params), konsep atau sintaks yang berfungsi untuk memakai kata benda jamak huruf kecil (/products) agar endpoint intuitif adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Async Write Queue",
+              "Konsistensi Penamaan Plural",
+              "Caching ETag + Cursor Pagination",
+              "Safe Method (GET/HEAD)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Konsistensi Penamaan Plural digunakan untuk memakai kata benda jamak huruf kecil (/products) agar endpoint intuitif."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #16: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Path Parameter (/users/:id)` dalam topik URL, Query Params & Path Params (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menandakan permintaan berhasil (200) atau sumber daya baru berhasil dibuat (201)",
+              "mengidentifikasi satu sumber daya spesifik di dalam jalur URL",
+              "opsi fetch untuk menyertakan cookie HttpOnly pada permintaan lintas origin (butuh origin eksplisit, bukan *)",
+              "menyertakan nextCursor atau totalPages agar UI tahu kapan tombol \"Muat Lagi\" disembunyikan"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Path Parameter (/users/:id) berperan untuk mengidentifikasi satu sumber daya spesifik di dalam jalur URL."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #17: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Query Parameter (?page=2&limit=10)` dalam topik URL, Query Params & Path Params (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "membatasi nilai limit maksimum (mis. 100) agar klien tidak meminta jutaan baris sekaligus",
+              "standar deskripsi kontrak endpoint, skema body, autentikasi, dan contoh respons API",
+              "mengatur penyaringan, pengurutan, dan paginasi pada koleksi data",
+              "menandakan bentrok state seperti mendaftar email yang sudah dipakai atau konflik versi edit"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Query Parameter (?page=2&limit=10) berperan untuk mengatur penyaringan, pengurutan, dan paginasi pada koleksi data."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #18: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `URL Encoding (encodeURIComponent)` dalam topik URL, Query Params & Path Params (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "memberi tahu klien untuk memakai salinan cache lokal karena ETag belum berubah",
+              "memberi tahu server bahwa klien mendukung kompresi respons agar transfer lebih cepat",
+              "alur otorisasi paling aman untuk aplikasi web SPA dan mobile modern",
+              "mengamankan karakter khusus seperti spasi dan & di dalam nilai parameter query"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "URL Encoding (encodeURIComponent) berperan untuk mengamankan karakter khusus seperti spasi dan & di dalam nilai parameter query."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #19: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Nested Resource Path` dalam topik URL, Query Params & Path Params (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menyatakan kepemilikan hierarkis seperti /projects/5/tasks",
+              "mekanisme daftar blokir atau rotasi refresh token untuk mencabut akses saat user logout/diretas",
+              "menghitung permintaan akurat lintas batas menit tanpa celah lonjakan di pergantian jendela",
+              "mengulang pengiriman webhook gagal dengan jeda makin panjang (1m, 5m, 30m)"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Nested Resource Path berperan untuk menyatakan kepemilikan hierarkis seperti /projects/5/tasks."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #20: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Konsistensi Penamaan Plural` dalam topik URL, Query Params & Path Params (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "segera membalas 200 OK lalu memproses payload di antrean latar belakang agar pengirim tidak timeout",
+              "memakai kata benda jamak huruf kecil (/products) agar endpoint intuitif",
+              "menyajikan respons cache instan sambil menyegarkan salinan baru di belakang layar",
+              "memeriksa isi byte awal berkas alih-alih percaya ekstensi nama file demi keamanan"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Konsistensi Penamaan Plural berperan untuk memakai kata benda jamak huruf kecil (/products) agar endpoint intuitif."
           }
         ]
       },
       {
         "id": "api-4",
         "level": "Dasar",
-        "title": "API Lesson 4",
+        "title": "JSON & Serialisasi Data",
         "exercises": [
           {
             "type": "mc",
-            "q": "Fondasi API #21: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (JSON & Serialisasi Data), konsep atau sintaks yang berfungsi untuk mengonversi teks JSON menjadi objek JavaScript dan sebaliknya adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "JSON.parse() & JSON.stringify()",
+              "Fallback Cached Response",
+              "Mass Assignment (API3)",
+              "Backpressure & Heartbeat"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "JSON.parse() & JSON.stringify() digunakan untuk mengonversi teks JSON menjadi objek JavaScript dan sebaliknya."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #22: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (JSON & Serialisasi Data), konsep atau sintaks yang berfungsi untuk format standar internasional tanggal/waktu (2026-12-04T02:00:00Z) pada payload API adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Pub/Sub Backplane (Redis)",
+              "ISO 8601 Timestamp",
+              "Edge Caching API Read",
+              "Idempotency + Circuit Breaker"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "ISO 8601 Timestamp digunakan untuk format standar internasional tanggal/waktu (2026-12-04T02:00:00Z) pada payload API."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #23: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (JSON & Serialisasi Data), konsep atau sintaks yang berfungsi untuk pilihan membungkus data dengan metadata { data, meta } atau langsung mengembalikan objek adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Auth Aman + Anti-BOLA + Rate Limit",
+              "API Contract",
+              "Envelope vs Direct Payload",
+              "Path Parameter (/users/:id)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Envelope vs Direct Payload digunakan untuk pilihan membungkus data dengan metadata { data, meta } atau langsung mengembalikan objek."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #24: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (JSON & Serialisasi Data), konsep atau sintaks yang berfungsi untuk kesepakatan apakah properti kosong dikirim bernilai null atau dihilangkan dari JSON adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "HEAD Method",
+              "ISO 8601 Timestamp",
+              "Error Handling !res.ok",
+              "Null vs Omitted Field"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Null vs Omitted Field digunakan untuk kesepakatan apakah properti kosong dikirim bernilai null atau dihilangkan dari JSON."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #25: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (JSON & Serialisasi Data), konsep atau sintaks yang berfungsi untuk memeriksa tipe dan batasan body JSON masuk sebelum diproses oleh logika bisnis adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Validasi Skema (Zod/Joi)",
+              "Content-Type: application/json",
+              "429 Too Many Requests & 503",
+              "Cursor Pagination (?after=cursor)"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Validasi Skema (Zod/Joi) digunakan untuk memeriksa tipe dan batasan body JSON masuk sebelum diproses oleh logika bisnis."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode API berikut agar dapat mengonversi teks JSON menjadi objek JavaScript dan sebaliknya:",
+            "code": "const obj = JSON.___(teks);",
+            "accept": [
+              "parse"
+            ],
+            "explain": "Gunakan parse untuk mengonversi teks JSON menjadi objek JavaScript dan sebaliknya."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #26: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `ISO 8601 Timestamp` dalam topik JSON & Serialisasi Data (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "memverifikasi tanda tangan JWT menggunakan kunci publik penyedia identitas secara otomatis",
+              "format standar internasional tanggal/waktu (2026-12-04T02:00:00Z) pada payload API",
+              "memeriksa tanda tangan kriptografis header webhook agar payload tidak bisa dipalsukan penyerang",
+              "memberi tahu CDN memisahkan salinan cache berdasarkan header tertentu seperti Accept-Language"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "ISO 8601 Timestamp berperan untuk format standar internasional tanggal/waktu (2026-12-04T02:00:00Z) pada payload API."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #27: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Envelope vs Direct Payload` dalam topik JSON & Serialisasi Data (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "melarang penyimpanan respons sensitif (seperti saldo bank/token) di cache mana pun",
+              "mengubah struktur wajib atau makna status code hanya pada versi mayor baru",
+              "pilihan membungkus data dengan metadata { data, meta } atau langsung mengembalikan objek",
+              "meniru respons layanan pihak ketiga secara deterministik agar pengujian cepat dan offline"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Envelope vs Direct Payload berperan untuk pilihan membungkus data dengan metadata { data, meta } atau langsung mengembalikan objek."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #28: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Null vs Omitted Field` dalam topik JSON & Serialisasi Data (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menguji siklus penuh routing, middleware, validasi, dan database memakai Supertest atau fetch lokal",
+              "autentikasi sertifikat dua arah untuk komunikasi aman antar layanan backend internal",
+              "menyediakan /health dan /ready untuk orkestrator dan load balancer",
+              "kesepakatan apakah properti kosong dikirim bernilai null atau dihilangkan dari JSON"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Null vs Omitted Field berperan untuk kesepakatan apakah properti kosong dikirim bernilai null atau dihilangkan dari JSON."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #29: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Validasi Skema (Zod/Joi)` dalam topik JSON & Serialisasi Data (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "memeriksa tipe dan batasan body JSON masuk sebelum diproses oleh logika bisnis",
+              "memakai satu gaya penamaan (camelCase/snake_case) dan format waktu UTC di seluruh endpoint",
+              "pintu masuk tunggal yang menangani autentikasi terpusat, rate limiting, routing, dan logging",
+              "memisahkan pool thread/koneksi tiap dependensi agar gangguan satu vendor tidak melumpuhkan semua fitur"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
-          },
-          {
-            "type": "mc",
-            "q": "Fondasi API #30: Status code HTTP 200 melambangkan:",
-            "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
-            ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Validasi Skema (Zod/Joi) berperan untuk memeriksa tipe dan batasan body JSON masuk sebelum diproses oleh logika bisnis."
           }
         ]
       },
       {
         "id": "api-5",
         "level": "Dasar",
-        "title": "API Lesson 5",
+        "title": "Fetch API di JavaScript",
         "exercises": [
           {
             "type": "mc",
-            "q": "Fondasi API #31: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Fetch API di JavaScript), konsep atau sintaks yang berfungsi untuk API standar browser & Node.js untuk mengirim permintaan HTTP asinkron adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Endpoint & Base URL",
+              "OPTIONS Preflight",
+              "JSON.parse() & JSON.stringify()",
+              "fetch(url, options)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "fetch(url, options) digunakan untuk API standar browser & Node.js untuk mengirim permintaan HTTP asinkron."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #32: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Fetch API di JavaScript), konsep atau sintaks yang berfungsi untuk membaca dan mengurai body respons HTTP sebagai Promise objek JSON adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "res.json()",
+              "Konsistensi Penamaan Plural",
+              "401 Unauthorized vs 403 Forbidden",
+              "Offset Pagination (?page=2&limit=20)"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "res.json() digunakan untuk membaca dan mengurai body respons HTTP sebagai Promise objek JSON."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #33: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Fetch API di JavaScript), konsep atau sintaks yang berfungsi untuk header wajib saat mengirim body JSON agar server tahu cara mem-parsing-nya adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "400 Bad Request & 422 Unprocessable",
+              "Content-Type: application/json",
+              "Proxy Backend (BFF)",
+              "Machine-Readable Error Code"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Content-Type: application/json digunakan untuk header wajib saat mengirim body JSON agar server tahu cara mem-parsing-nya."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #34: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Fetch API di JavaScript), konsep atau sintaks yang berfungsi untuk memeriksa kode 4xx/5xx secara eksplisit karena fetch hanya throw pada error jaringan adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Problem Details (application/problem+json)",
+              "Schema-First / Type Generation",
+              "Error Handling !res.ok",
+              "202 Accepted"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Error Handling !res.ok digunakan untuk memeriksa kode 4xx/5xx secara eksplisit karena fetch hanya throw pada error jaringan."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #35: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Fetch API di JavaScript), konsep atau sintaks yang berfungsi untuk membatalkan permintaan yang terlalu lama menggantung agar UI tetap responsif adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "502 Bad Gateway & 504 Timeout",
+              "JWT (Header.Payload.Signature)",
+              "OAuth Scopes",
+              "AbortSignal Timeout"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "AbortSignal Timeout digunakan untuk membatalkan permintaan yang terlalu lama menggantung agar UI tetap responsif."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode API berikut agar dapat API standar browser & Node.js untuk mengirim permintaan HTTP asinkron:",
+            "code": "const res = await ___(url, { method: \"POST\" });",
+            "accept": [
+              "fetch"
+            ],
+            "explain": "Gunakan fetch untuk API standar browser & Node.js untuk mengirim permintaan HTTP asinkron."
+          },
+          {
+            "type": "fill",
+            "q": "Lengkapi potongan kode API berikut agar dapat membaca dan mengurai body respons HTTP sebagai Promise objek JSON:",
+            "code": "const data = await res.___();",
+            "accept": [
+              "json"
+            ],
+            "explain": "Gunakan json untuk membaca dan mengurai body respons HTTP sebagai Promise objek JSON."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #36: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Content-Type: application/json` dalam topik Fetch API di JavaScript (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menggabungkan banyak lookup database berulang menjadi satu batch query efisien",
+              "header wajib saat mengirim body JSON agar server tahu cara mem-parsing-nya",
+              "memutus sementara panggilan ke layanan eksternal yang sedang rusak agar sistem tidak ikut macet",
+              "mencatat method, path, status, durasi, dan userId dalam format JSON yang mudah di-query"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Content-Type: application/json berperan untuk header wajib saat mengirim body JSON agar server tahu cara mem-parsing-nya."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #37: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Error Handling !res.ok` dalam topik Fetch API di JavaScript (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "memantau tiga indikator utama API: Rate (RPS), Errors (% 5xx), dan Duration (latensi p95/p99)",
+              "mencegah server mengambil URL internal (169.254.169.254) saat memproses tautan kiriman user",
+              "memeriksa kode 4xx/5xx secara eksplisit karena fetch hanya throw pada error jaringan",
+              "menyediakan pustaka klien ber-autocomplete dan retry bawaan agar integrasi mitra cepat"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Error Handling !res.ok berperan untuk memeriksa kode 4xx/5xx secara eksplisit karena fetch hanya throw pada error jaringan."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #38: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `AbortSignal Timeout` dalam topik Fetch API di JavaScript (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis",
+              "menerima permintaan tulis cepat ke antrean pesan lalu memprosesnya secara terkontrol di worker",
+              "memberikan performa baca kencang dan stabil pada skala data besar",
+              "membatalkan permintaan yang terlalu lama menggantung agar UI tetap responsif"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
-          },
-          {
-            "type": "mc",
-            "q": "Fondasi API #39: Status code HTTP 200 melambangkan:",
-            "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
-            ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
-          },
-          {
-            "type": "mc",
-            "q": "Fondasi API #40: Status code HTTP 200 melambangkan:",
-            "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
-            ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "AbortSignal Timeout berperan untuk membatalkan permintaan yang terlalu lama menggantung agar UI tetap responsif."
           }
         ]
       },
       {
         "id": "api-6",
         "level": "Dasar",
-        "title": "API Lesson 6",
+        "title": "Status Code HTTP Lengkap",
         "exercises": [
           {
             "type": "mc",
-            "q": "Fondasi API #41: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Status Code HTTP Lengkap), konsep atau sintaks yang berfungsi untuk menandakan permintaan berhasil (200) atau sumber daya baru berhasil dibuat (201) adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "credentials: \"include\"",
+              "Metadata Paginasi",
+              "200 OK & 201 Created",
+              "Interactive Docs (Swagger/Scalar)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "200 OK & 201 Created digunakan untuk menandakan permintaan berhasil (200) atau sumber daya baru berhasil dibuat (201)."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #42: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Status Code HTTP Lengkap), konsep atau sintaks yang berfungsi untuk respons sukses tanpa body, umum dipakai setelah operasi DELETE berhasil adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "OpenAPI Specification (YAML/JSON)",
+              "409 Conflict",
+              "Custom Headers & Idempotency-Key",
+              "204 No Content"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "204 No Content digunakan untuk respons sukses tanpa body, umum dipakai setelah operasi DELETE berhasil."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #43: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Status Code HTTP Lengkap), konsep atau sintaks yang berfungsi untuk menandakan kesalahan format permintaan atau validasi input dari sisi klien adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "400 Bad Request & 422 Unprocessable",
+              "Accept-Encoding: br, gzip",
+              "OAuth 2.0 Authorization Code + PKCE",
+              "Retry-After Header"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "400 Bad Request & 422 Unprocessable digunakan untuk menandakan kesalahan format permintaan atau validasi input dari sisi klien."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #44: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Status Code HTTP Lengkap), konsep atau sintaks yang berfungsi untuk 401 berarti belum terautentikasi (login), 403 berarti sudah login tetapi tidak punya izin adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Sliding Window Counter",
+              "401 Unauthorized vs 403 Forbidden",
+              "Exponential Backoff Retry",
+              "URI Versioning (/v1/users)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "401 Unauthorized vs 403 Forbidden digunakan untuk 401 berarti belum terautentikasi (login), 403 berarti sudah login tetapi tidak punya izin."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #45: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Status Code HTTP Lengkap), konsep atau sintaks yang berfungsi untuk menandakan batas rate limit terlampaui (429) atau layanan sementara penuh/perawatan (503) adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Stale-While-Revalidate HTTP",
+              "MIME & Magic Bytes Validation",
+              "429 Too Many Requests & 503",
+              "Load Testing (k6/Artillery)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "429 Too Many Requests & 503 digunakan untuk menandakan batas rate limit terlampaui (429) atau layanan sementara penuh/perawatan (503)."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #46: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `200 OK & 201 Created` dalam topik Status Code HTTP Lengkap (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "mengarahkan 5% trafik ke layanan versi baru untuk validasi produksi berisiko rendah",
+              "meneruskan ID jejak terdistribusi melintasi gateway dan seluruh microservice terkait",
+              "menandakan permintaan berhasil (200) atau sumber daya baru berhasil dibuat (201)",
+              "serangan yang menghabiskan CPU/RAM melalui limit terlalu besar atau query bersarang ekstrem"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "200 OK & 201 Created berperan untuk menandakan permintaan berhasil (200) atau sumber daya baru berhasil dibuat (201)."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #47: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `204 No Content` dalam topik Status Code HTTP Lengkap (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "kerentanan saat body JSON langsung diteruskan ke model DB sehingga attacker bisa menyisipkan role: \"admin\"",
+              "menyelaraskan pesan WebSocket lintas banyak server backend di belakang load balancer",
+              "menyajikan respons publik ber-cache dari PoP edge terdekat demi TTFB sub-50ms",
+              "respons sukses tanpa body, umum dipakai setelah operasi DELETE berhasil"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "204 No Content berperan untuk respons sukses tanpa body, umum dipakai setelah operasi DELETE berhasil."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #48: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `400 Bad Request & 422 Unprocessable` dalam topik Status Code HTTP Lengkap (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menandakan kesalahan format permintaan atau validasi input dari sisi klien",
+              "memudahkan developer membuat kunci uji dan melihat log permintaan mereka di portal",
+              "melindungi data pengguna dari akses tak sah dan penyalahgunaan trafik",
+              "kesepakatan format request, respons, dan kode galat antara tim frontend dan backend"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "400 Bad Request & 422 Unprocessable berperan untuk menandakan kesalahan format permintaan atau validasi input dari sisi klien."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #49: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `401 Unauthorized vs 403 Forbidden` dalam topik Status Code HTTP Lengkap (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "format pertukaran data teks ringan berbasis pasangan kunci-nilai yang didukung semua bahasa",
+              "401 berarti belum terautentikasi (login), 403 berarti sudah login tetapi tidak punya izin",
+              "meminta hanya header respons tanpa body untuk mengecek ketersediaan atau ukuran file",
+              "format standar internasional tanggal/waktu (2026-12-04T02:00:00Z) pada payload API"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "401 Unauthorized vs 403 Forbidden berperan untuk 401 berarti belum terautentikasi (login), 403 berarti sudah login tetapi tidak punya izin."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #50: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `429 Too Many Requests & 503` dalam topik Status Code HTTP Lengkap (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "mengonversi teks JSON menjadi objek JavaScript dan sebaliknya",
+              "header wajib saat mengirim body JSON agar server tahu cara mem-parsing-nya",
+              "menandakan batas rate limit terlampaui (429) atau layanan sementara penuh/perawatan (503)",
+              "paginasi stabil berkecepatan O(1) yang mencegah duplikasi/skip item pada feed real-time"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "429 Too Many Requests & 503 berperan untuk menandakan batas rate limit terlampaui (429) atau layanan sementara penuh/perawatan (503)."
           }
         ]
       },
       {
         "id": "api-7",
         "level": "Dasar",
-        "title": "API Lesson 7",
+        "title": "CORS & Keamanan Browser",
         "exercises": [
           {
             "type": "mc",
-            "q": "Fondasi API #51: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (CORS & Keamanan Browser), konsep atau sintaks yang berfungsi untuk kebijakan keamanan browser yang membatasi skrip membaca respons dari domain/port berbeda adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "API Key Hashing",
+              "Same-Origin Policy",
+              "Token Bucket Algorithm",
+              "Fast 2xx Acknowledge"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Same-Origin Policy digunakan untuk kebijakan keamanan browser yang membatasi skrip membaca respons dari domain/port berbeda."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #52: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (CORS & Keamanan Browser), konsep atau sintaks yang berfungsi untuk header respons server yang menentukan origin frontend mana yang diizinkan mengakses API adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "HMAC Signature Verification",
+              "Vary Header",
+              "Access-Control-Allow-Origin",
+              "Presigned URL Direct Upload"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Access-Control-Allow-Origin digunakan untuk header respons server yang menentukan origin frontend mana yang diizinkan mengakses API."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #53: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (CORS & Keamanan Browser), konsep atau sintaks yang berfungsi untuk opsi fetch untuk menyertakan cookie HttpOnly pada permintaan lintas origin (butuh origin eksplisit, bukan *) adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Breaking Change Policy",
+              "Mocking External APIs (MSW)",
+              "Short-Lived Scoped Tokens",
+              "credentials: \"include\""
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "credentials: \"include\" digunakan untuk opsi fetch untuk menyertakan cookie HttpOnly pada permintaan lintas origin (butuh origin eksplisit, bukan *)."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #54: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (CORS & Keamanan Browser), konsep atau sintaks yang berfungsi untuk meng-cache hasil preflight OPTIONS di browser agar tidak mengirim dua request tiap panggilan adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Access-Control-Max-Age",
+              "mTLS (Mutual TLS)",
+              "Health & Readiness Endpoints",
+              "TLS Termination"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Access-Control-Max-Age digunakan untuk meng-cache hasil preflight OPTIONS di browser agar tidak mengirim dua request tiap panggilan."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #55: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (CORS & Keamanan Browser), konsep atau sintaks yang berfungsi untuk meneruskan panggilan ke API pihak ketiga lewat server sendiri guna menghindari CORS dan menyembunyikan API key adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "API Gateway",
+              "Proxy Backend (BFF)",
+              "Bulkhead Isolation",
+              "SLO & Alerting Berbasis Burn Rate"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Proxy Backend (BFF) digunakan untuk meneruskan panggilan ke API pihak ketiga lewat server sendiri guna menghindari CORS dan menyembunyikan API key."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #56: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Same-Origin Policy` dalam topik CORS & Keamanan Browser (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menolak permintaan berprioritas rendah dengan 503 saat beban puncak demi menyelamatkan fitur inti",
+              "kebijakan keamanan browser yang membatasi skrip membaca respons dari domain/port berbeda",
+              "alamat spesifik sumber daya pada server seperti https://api.contoh.com/v1/users",
+              "metode yang dipakai browser mengecek izin CORS sebelum mengirim request lintas origin"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Same-Origin Policy berperan untuk kebijakan keamanan browser yang membatasi skrip membaca respons dari domain/port berbeda."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #57: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Access-Control-Allow-Origin` dalam topik CORS & Keamanan Browser (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "POST membuat data baru, PUT mengganti utuh, dan PATCH mengubah sebagian field saja",
+              "memakai kata benda jamak huruf kecil (/products) agar endpoint intuitif",
+              "header respons server yang menentukan origin frontend mana yang diizinkan mengakses API",
+              "membaca dan mengurai body respons HTTP sebagai Promise objek JSON"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Access-Control-Allow-Origin berperan untuk header respons server yang menentukan origin frontend mana yang diizinkan mengakses API."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #58: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `credentials: \"include\"` dalam topik CORS & Keamanan Browser (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "API standar browser & Node.js untuk mengirim permintaan HTTP asinkron",
+              "menandakan kesalahan format permintaan atau validasi input dari sisi klien",
+              "meneruskan panggilan ke API pihak ketiga lewat server sendiri guna menghindari CORS dan menyembunyikan API key",
+              "opsi fetch untuk menyertakan cookie HttpOnly pada permintaan lintas origin (butuh origin eksplisit, bukan *)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "credentials: \"include\" berperan untuk opsi fetch untuk menyertakan cookie HttpOnly pada permintaan lintas origin (butuh origin eksplisit, bukan *)."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #59: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Access-Control-Max-Age` dalam topik CORS & Keamanan Browser (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "meng-cache hasil preflight OPTIONS di browser agar tidak mengirim dua request tiap panggilan",
+              "format standar industri berisi type, title, status, detail, dan instance untuk error API",
+              "menghasilkan tipe TypeScript klien otomatis dari berkas OpenAPI agar bebas salah ketik",
+              "menerima tugas berat untuk diproses secara asinkron di latar belakang dan mengembalikan ID pekerjaan"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Access-Control-Max-Age berperan untuk meng-cache hasil preflight OPTIONS di browser agar tidak mengirim dua request tiap panggilan."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #60: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Proxy Backend (BFF)` dalam topik CORS & Keamanan Browser (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "antarmuka web otomatis tempat pengembang bisa mencoba endpoint langsung dari browser",
+              "meneruskan panggilan ke API pihak ketiga lewat server sendiri guna menghindari CORS dan menyembunyikan API key",
+              "galat pada lapisan reverse proxy ketika server backend hulu gagal atau terlalu lambat menjawab",
+              "token terstruktur bertanda tangan kriptografis untuk autentikasi stateless"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Proxy Backend (BFF) berperan untuk meneruskan panggilan ke API pihak ketiga lewat server sendiri guna menghindari CORS dan menyembunyikan API key."
           }
         ]
       },
       {
         "id": "api-8",
         "level": "Dasar",
-        "title": "API Lesson 8",
+        "title": "Pagination, Filtering & Sorting",
         "exercises": [
           {
             "type": "mc",
-            "q": "Fondasi API #61: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Pagination, Filtering & Sorting), konsep atau sintaks yang berfungsi untuk paginasi sederhana berbasis nomor halaman yang cocok untuk tabel admin berhalaman adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Offset Pagination (?page=2&limit=20)",
+              "Server-Sent Events (SSE)",
+              "RBAC vs ABAC",
+              "Consistent Naming & Timestamps"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Offset Pagination (?page=2&limit=20) digunakan untuk paginasi sederhana berbasis nomor halaman yang cocok untuk tabel admin berhalaman."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #62: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Pagination, Filtering & Sorting), konsep atau sintaks yang berfungsi untuk paginasi stabil berkecepatan O(1) yang mencegah duplikasi/skip item pada feed real-time adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Payload Size & Field Selection",
+              "Cursor Pagination (?after=cursor)",
+              "Pemilihan Protokol Tepat",
+              "Half-Open State"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Cursor Pagination (?after=cursor) digunakan untuk paginasi stabil berkecepatan O(1) yang mencegah duplikasi/skip item pada feed real-time."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #63: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Pagination, Filtering & Sorting), konsep atau sintaks yang berfungsi untuk hanya mengizinkan nama kolom terdaftar pada ?sort= agar aman dari SQL Injection adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Circuit Breaker Pattern",
+              "Structured Request Logging",
+              "Whitelist Kolom Sort",
+              "Inventory & Shadow APIs"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Whitelist Kolom Sort digunakan untuk hanya mengizinkan nama kolom terdaftar pada ?sort= agar aman dari SQL Injection."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #64: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Pagination, Filtering & Sorting), konsep atau sintaks yang berfungsi untuk membatasi nilai limit maksimum (mis. 100) agar klien tidak meminta jutaan baris sekaligus adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "SSRF (Server-Side Request Forgery)",
+              "Sandbox Environment",
+              "Compression & HTTP/3",
+              "Max Limit Cap"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Max Limit Cap digunakan untuk membatasi nilai limit maksimum (mis. 100) agar klien tidak meminta jutaan baris sekaligus."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #65: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Pagination, Filtering & Sorting), konsep atau sintaks yang berfungsi untuk menyertakan nextCursor atau totalPages agar UI tahu kapan tombol \"Muat Lagi\" disembunyikan adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Metadata Paginasi",
+              "Database Read/Write Splitting",
+              "RED Metrics + Distributed Tracing",
+              "Idempotent Method (PUT/DELETE)"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Metadata Paginasi digunakan untuk menyertakan nextCursor atau totalPages agar UI tahu kapan tombol \"Muat Lagi\" disembunyikan."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #66: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Offset Pagination (?page=2&limit=20)` dalam topik Pagination, Filtering & Sorting (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "paginasi sederhana berbasis nomor halaman yang cocok untuk tabel admin berhalaman",
+              "menandakan permintaan berhasil (200) atau sumber daya baru berhasil dibuat (201)",
+              "opsi fetch untuk menyertakan cookie HttpOnly pada permintaan lintas origin (butuh origin eksplisit, bukan *)",
+              "menyertakan nextCursor atau totalPages agar UI tahu kapan tombol \"Muat Lagi\" disembunyikan"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Offset Pagination (?page=2&limit=20) berperan untuk paginasi sederhana berbasis nomor halaman yang cocok untuk tabel admin berhalaman."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #67: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Cursor Pagination (?after=cursor)` dalam topik Pagination, Filtering & Sorting (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "membatasi nilai limit maksimum (mis. 100) agar klien tidak meminta jutaan baris sekaligus",
+              "paginasi stabil berkecepatan O(1) yang mencegah duplikasi/skip item pada feed real-time",
+              "standar deskripsi kontrak endpoint, skema body, autentikasi, dan contoh respons API",
+              "menandakan bentrok state seperti mendaftar email yang sudah dipakai atau konflik versi edit"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Cursor Pagination (?after=cursor) berperan untuk paginasi stabil berkecepatan O(1) yang mencegah duplikasi/skip item pada feed real-time."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #68: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Whitelist Kolom Sort` dalam topik Pagination, Filtering & Sorting (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "memberi tahu klien untuk memakai salinan cache lokal karena ETag belum berubah",
+              "memberi tahu server bahwa klien mendukung kompresi respons agar transfer lebih cepat",
+              "hanya mengizinkan nama kolom terdaftar pada ?sort= agar aman dari SQL Injection",
+              "alur otorisasi paling aman untuk aplikasi web SPA dan mobile modern"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Whitelist Kolom Sort berperan untuk hanya mengizinkan nama kolom terdaftar pada ?sort= agar aman dari SQL Injection."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #69: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Max Limit Cap` dalam topik Pagination, Filtering & Sorting (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "mekanisme daftar blokir atau rotasi refresh token untuk mencabut akses saat user logout/diretas",
+              "menghitung permintaan akurat lintas batas menit tanpa celah lonjakan di pergantian jendela",
+              "mengulang pengiriman webhook gagal dengan jeda makin panjang (1m, 5m, 30m)",
+              "membatasi nilai limit maksimum (mis. 100) agar klien tidak meminta jutaan baris sekaligus"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Max Limit Cap berperan untuk membatasi nilai limit maksimum (mis. 100) agar klien tidak meminta jutaan baris sekaligus."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #70: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Metadata Paginasi` dalam topik Pagination, Filtering & Sorting (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menyertakan nextCursor atau totalPages agar UI tahu kapan tombol \"Muat Lagi\" disembunyikan",
+              "segera membalas 200 OK lalu memproses payload di antrean latar belakang agar pengirim tidak timeout",
+              "menyajikan respons cache instan sambil menyegarkan salinan baru di belakang layar",
+              "memeriksa isi byte awal berkas alih-alih percaya ekstensi nama file demi keamanan"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Metadata Paginasi berperan untuk menyertakan nextCursor atau totalPages agar UI tahu kapan tombol \"Muat Lagi\" disembunyikan."
           }
         ]
       },
       {
         "id": "api-9",
         "level": "Dasar",
-        "title": "API Lesson 9",
+        "title": "Error Format Standar (RFC 9457)",
         "exercises": [
           {
             "type": "mc",
-            "q": "Fondasi API #71: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Error Format Standar (RFC 9457)), konsep atau sintaks yang berfungsi untuk format standar industri berisi type, title, status, detail, dan instance untuk error API adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "W3C Traceparent Header",
+              "Unrestricted Resource Consumption (API4)",
+              "Typed Client SDK",
+              "Problem Details (application/problem+json)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Problem Details (application/problem+json) digunakan untuk format standar industri berisi type, title, status, detail, dan instance untuk error API."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #72: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Error Format Standar (RFC 9457)), konsep atau sintaks yang berfungsi untuk menyertakan kode stabil (mis. INSUFFICIENT_BALANCE) agar klien tidak bergantung pada teks pesan adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Machine-Readable Error Code",
+              "Backpressure & Heartbeat",
+              "Async Write Queue",
+              "Caching ETag + Cursor Pagination"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Machine-Readable Error Code digunakan untuk menyertakan kode stabil (mis. INSUFFICIENT_BALANCE) agar klien tidak bergantung pada teks pesan."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #73: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Error Format Standar (RFC 9457)), konsep atau sintaks yang berfungsi untuk mengembalikan daftar error spesifik per field form agar UI bisa menyorot input yang salah adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Idempotency + Circuit Breaker",
+              "Field Validation Errors",
+              "Stateless Request",
+              "Query Parameter (?page=2&limit=10)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Field Validation Errors digunakan untuk mengembalikan daftar error spesifik per field form agar UI bisa menyorot input yang salah."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #74: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Error Format Standar (RFC 9457)), konsep atau sintaks yang berfungsi untuk mencegah kebocoran struktur folder dan query database pada respons 500 di produksi adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Path Parameter (/users/:id)",
+              "Envelope vs Direct Payload",
+              "Sembunyikan Stack Trace",
+              "AbortSignal Timeout"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Sembunyikan Stack Trace digunakan untuk mencegah kebocoran struktur folder dan query database pada respons 500 di produksi."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #75: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Error Format Standar (RFC 9457)), konsep atau sintaks yang berfungsi untuk menyertakan X-Request-Id agar tim support mudah menemukan log server terkait error pengguna adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Error Handling !res.ok",
+              "Same-Origin Policy",
+              "Whitelist Kolom Sort",
+              "Request ID di Error"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Request ID di Error digunakan untuk menyertakan X-Request-Id agar tim support mudah menemukan log server terkait error pengguna."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #76: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Problem Details (application/problem+json)` dalam topik Error Format Standar (RFC 9457) (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "header standar pengiriman token akses JWT atau OAuth2 pada setiap permintaan API",
+              "menyimpan hanya hash API key di database seperti password agar aman bila database bocor",
+              "mengizinkan lonjakan singkat (burst) sambil menjaga rata-rata laju permintaan tetap terkendali",
+              "format standar industri berisi type, title, status, detail, dan instance untuk error API"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Problem Details (application/problem+json) berperan untuk format standar industri berisi type, title, status, detail, dan instance untuk error API."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #77: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Machine-Readable Error Code` dalam topik Error Format Standar (RFC 9457) (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menyertakan kode stabil (mis. INSUFFICIENT_BALANCE) agar klien tidak bergantung pada teks pesan",
+              "memverifikasi tanda tangan JWT menggunakan kunci publik penyedia identitas secara otomatis",
+              "memeriksa tanda tangan kriptografis header webhook agar payload tidak bisa dipalsukan penyerang",
+              "memberi tahu CDN memisahkan salinan cache berdasarkan header tertentu seperti Accept-Language"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Machine-Readable Error Code berperan untuk menyertakan kode stabil (mis. INSUFFICIENT_BALANCE) agar klien tidak bergantung pada teks pesan."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #78: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Field Validation Errors` dalam topik Error Format Standar (RFC 9457) (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "melarang penyimpanan respons sensitif (seperti saldo bank/token) di cache mana pun",
+              "mengembalikan daftar error spesifik per field form agar UI bisa menyorot input yang salah",
+              "mengubah struktur wajib atau makna status code hanya pada versi mayor baru",
+              "meniru respons layanan pihak ketiga secara deterministik agar pengujian cepat dan offline"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Field Validation Errors berperan untuk mengembalikan daftar error spesifik per field form agar UI bisa menyorot input yang salah."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #79: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Sembunyikan Stack Trace` dalam topik Error Format Standar (RFC 9457) (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menguji siklus penuh routing, middleware, validasi, dan database memakai Supertest atau fetch lokal",
+              "autentikasi sertifikat dua arah untuk komunikasi aman antar layanan backend internal",
+              "mencegah kebocoran struktur folder dan query database pada respons 500 di produksi",
+              "menyediakan /health dan /ready untuk orkestrator dan load balancer"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Sembunyikan Stack Trace berperan untuk mencegah kebocoran struktur folder dan query database pada respons 500 di produksi."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #80: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Request ID di Error` dalam topik Error Format Standar (RFC 9457) (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "memakai satu gaya penamaan (camelCase/snake_case) dan format waktu UTC di seluruh endpoint",
+              "pintu masuk tunggal yang menangani autentikasi terpusat, rate limiting, routing, dan logging",
+              "memisahkan pool thread/koneksi tiap dependensi agar gangguan satu vendor tidak melumpuhkan semua fitur",
+              "menyertakan X-Request-Id agar tim support mudah menemukan log server terkait error pengguna"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Request ID di Error berperan untuk menyertakan X-Request-Id agar tim support mudah menemukan log server terkait error pengguna."
           }
         ]
       },
       {
         "id": "api-10",
         "level": "Dasar",
-        "title": "API Lesson 10",
+        "title": "Dokumentasi OpenAPI / Swagger",
         "exercises": [
           {
             "type": "mc",
-            "q": "Fondasi API #81: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Dokumentasi OpenAPI / Swagger), konsep atau sintaks yang berfungsi untuk standar deskripsi kontrak endpoint, skema body, autentikasi, dan contoh respons API adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "JSON Payload",
+              "HEAD Method",
+              "OpenAPI Specification (YAML/JSON)",
+              "ISO 8601 Timestamp"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "OpenAPI Specification (YAML/JSON) digunakan untuk standar deskripsi kontrak endpoint, skema body, autentikasi, dan contoh respons API."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #82: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Dokumentasi OpenAPI / Swagger), konsep atau sintaks yang berfungsi untuk antarmuka web otomatis tempat pengembang bisa mencoba endpoint langsung dari browser adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "JSON.parse() & JSON.stringify()",
+              "Content-Type: application/json",
+              "429 Too Many Requests & 503",
+              "Interactive Docs (Swagger/Scalar)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Interactive Docs (Swagger/Scalar) digunakan untuk antarmuka web otomatis tempat pengembang bisa mencoba endpoint langsung dari browser."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #83: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Dokumentasi OpenAPI / Swagger), konsep atau sintaks yang berfungsi untuk menghasilkan tipe TypeScript klien otomatis dari berkas OpenAPI agar bebas salah ketik adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Schema-First / Type Generation",
+              "401 Unauthorized vs 403 Forbidden",
+              "Offset Pagination (?page=2&limit=20)",
+              "Field Validation Errors"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Schema-First / Type Generation digunakan untuk menghasilkan tipe TypeScript klien otomatis dari berkas OpenAPI agar bebas salah ketik."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #84: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Dokumentasi OpenAPI / Swagger), konsep atau sintaks yang berfungsi untuk menyertakan contoh nyata respons sukses dan error untuk mempercepat integrasi frontend adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "Machine-Readable Error Code",
+              "Example Payloads",
+              "Accept & Content-Type",
+              "Cookie HttpOnly + SameSite"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Example Payloads digunakan untuk menyertakan contoh nyata respons sukses dan error untuk mempercepat integrasi frontend."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #85: Status code HTTP 200 melambangkan:",
+            "q": "Pada API (Dokumentasi OpenAPI / Swagger), konsep atau sintaks yang berfungsi untuk memvalidasi implementasi API terhadap spesifikasi OpenAPI di dalam pipeline CI adalah",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "202 Accepted",
+              "Access Token vs Refresh Token",
+              "Contract Drift Prevention",
+              "State Parameter CSRF"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Contract Drift Prevention digunakan untuk memvalidasi implementasi API terhadap spesifikasi OpenAPI di dalam pipeline CI."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #86: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `OpenAPI Specification (YAML/JSON)` dalam topik Dokumentasi OpenAPI / Swagger (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "memberi peringatan terstandar tanggal penghentian endpoint lama kepada konsumen API",
+              "mendorong pembaruan teks/notifikasi satu arah secara streaming melalui koneksi HTTP standar",
+              "standar deskripsi kontrak endpoint, skema body, autentikasi, dan contoh respons API",
+              "otorisasi berbasis peran (admin/editor) vs atribut dinamis (pemilik dokumen di departemen sama)"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "OpenAPI Specification (YAML/JSON) berperan untuk standar deskripsi kontrak endpoint, skema body, autentikasi, dan contoh respons API."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #87: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Interactive Docs (Swagger/Scalar)` dalam topik Dokumentasi OpenAPI / Swagger (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "memverifikasi kepemilikan resource pada setiap query agar user A tidak bisa membaca data user B",
+              "memperkecil ukuran respons dengan memilih kolom yang benar-benar dipakai klien",
+              "memakai REST untuk API publik/cacheable, gRPC untuk internal berlatensi rendah, GraphQL untuk UI kompleks",
+              "antarmuka web otomatis tempat pengembang bisa mencoba endpoint langsung dari browser"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 3,
+            "explain": "Interactive Docs (Swagger/Scalar) berperan untuk antarmuka web otomatis tempat pengembang bisa mencoba endpoint langsung dari browser."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #88: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Schema-First / Type Generation` dalam topik Dokumentasi OpenAPI / Swagger (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menghasilkan tipe TypeScript klien otomatis dari berkas OpenAPI agar bebas salah ketik",
+              "menggabungkan banyak lookup database berulang menjadi satu batch query efisien",
+              "memutus sementara panggilan ke layanan eksternal yang sedang rusak agar sistem tidak ikut macet",
+              "mencatat method, path, status, durasi, dan userId dalam format JSON yang mudah di-query"
             ],
             "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "explain": "Schema-First / Type Generation berperan untuk menghasilkan tipe TypeScript klien otomatis dari berkas OpenAPI agar bebas salah ketik."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #89: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Example Payloads` dalam topik Dokumentasi OpenAPI / Swagger (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "memantau tiga indikator utama API: Rate (RPS), Errors (% 5xx), dan Duration (latensi p95/p99)",
+              "menyertakan contoh nyata respons sukses dan error untuk mempercepat integrasi frontend",
+              "mencegah server mengambil URL internal (169.254.169.254) saat memproses tautan kiriman user",
+              "menyediakan pustaka klien ber-autocomplete dan retry bawaan agar integrasi mitra cepat"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 1,
+            "explain": "Example Payloads berperan untuk menyertakan contoh nyata respons sukses dan error untuk mempercepat integrasi frontend."
           },
           {
             "type": "mc",
-            "q": "Fondasi API #90: Status code HTTP 200 melambangkan:",
+            "q": "Apa fungsi utama dari `Contract Drift Prevention` dalam topik Dokumentasi OpenAPI / Swagger (API)?",
             "options": [
-              "OK - Permintaan berhasil diproses oleh server",
-              "Created",
-              "Not Found",
-              "Internal Server Error"
+              "menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis",
+              "menerima permintaan tulis cepat ke antrean pesan lalu memprosesnya secara terkontrol di worker",
+              "memvalidasi implementasi API terhadap spesifikasi OpenAPI di dalam pipeline CI",
+              "memberikan performa baca kencang dan stabil pada skala data besar"
             ],
-            "a": 0,
-            "explain": "200 OK adalah kode status keberhasilan standar protokol HTTP."
+            "a": 2,
+            "explain": "Contract Drift Prevention berperan untuk memvalidasi implementasi API terhadap spesifikasi OpenAPI di dalam pipeline CI."
           }
         ]
       },
@@ -9005,63 +8906,63 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #1: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Status Code), konsep atau sintaks yang berfungsi untuk membedakan pengalihan permanen, sementara, dan pengalihan yang mempertahankan metode HTTP adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Access-Control-Max-Age",
+              "301 vs 302 vs 307 Redirect",
+              "Problem Details (application/problem+json)",
+              "Schema-First / Type Generation"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "301 vs 302 vs 307 Redirect digunakan untuk membedakan pengalihan permanen, sementara, dan pengalihan yang mempertahankan metode HTTP."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #2: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Status Code), konsep atau sintaks yang berfungsi untuk memberi tahu klien untuk memakai salinan cache lokal karena ETag belum berubah adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Interactive Docs (Swagger/Scalar)",
+              "502 Bad Gateway & 504 Timeout",
+              "304 Not Modified",
+              "JWT (Header.Payload.Signature)"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "304 Not Modified digunakan untuk memberi tahu klien untuk memakai salinan cache lokal karena ETag belum berubah."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #3: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Status Code), konsep atau sintaks yang berfungsi untuk menandakan bentrok state seperti mendaftar email yang sudah dipakai atau konflik versi edit adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Custom Headers & Idempotency-Key",
+              "OpenID Connect (ID Token)",
+              "Per-User vs Per-IP Limit",
+              "409 Conflict"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "409 Conflict digunakan untuk menandakan bentrok state seperti mendaftar email yang sudah dipakai atau konflik versi edit."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #4: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Status Code), konsep atau sintaks yang berfungsi untuk galat pada lapisan reverse proxy ketika server backend hulu gagal atau terlalu lambat menjawab adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "502 Bad Gateway & 504 Timeout",
+              "Retry-After Header",
+              "Webhook Idempotency (event_id)",
+              "Additive Changes Only"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "502 Bad Gateway & 504 Timeout digunakan untuk galat pada lapisan reverse proxy ketika server backend hulu gagal atau terlalu lambat menjawab."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #5: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Status Code), konsep atau sintaks yang berfungsi untuk menerima tugas berat untuk diproses secara asinkron di latar belakang dan mengembalikan ID pekerjaan adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "URI Versioning (/v1/users)",
+              "202 Accepted",
+              "Max File Size Limit",
+              "Negative & Edge-Case Testing"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "202 Accepted digunakan untuk menerima tugas berat untuk diproses secara asinkron di latar belakang dan mengembalikan ID pekerjaan."
           }
         ]
       },
@@ -9128,1079 +9029,1079 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #6: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Header & Body), konsep atau sintaks yang berfungsi untuk negosiasi format data yang diinginkan klien (Accept) dan format data yang dikirim (Content-Type) adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Accept & Content-Type",
+              "Token Revocation",
+              "Sliding Window Counter",
+              "Exponential Backoff Retry"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Accept & Content-Type digunakan untuk negosiasi format data yang diinginkan klien (Accept) dan format data yang dikirim (Content-Type)."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #7: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Header & Body), konsep atau sintaks yang berfungsi untuk header standar pengiriman token akses JWT atau OAuth2 pada setiap permintaan API adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Fast 2xx Acknowledge",
+              "Authorization: Bearer <token>",
+              "Stale-While-Revalidate HTTP",
+              "MIME & Magic Bytes Validation"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Authorization: Bearer <token> digunakan untuk header standar pengiriman token akses JWT atau OAuth2 pada setiap permintaan API."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #8: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Header & Body), konsep atau sintaks yang berfungsi untuk format body HTTP yang dipakai untuk mengunggah berkas biner seperti foto atau PDF adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Presigned URL Direct Upload",
+              "Contract Testing (Pact/OpenAPI)",
+              "multipart/form-data",
+              "Zero-Trust Internal API"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "multipart/form-data digunakan untuk format body HTTP yang dipakai untuk mengunggah berkas biner seperti foto atau PDF."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #9: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Header & Body), konsep atau sintaks yang berfungsi untuk memberi tahu server bahwa klien mendukung kompresi respons agar transfer lebih cepat adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Short-Lived Scoped Tokens",
+              "GraphQL Single Endpoint",
+              "Request Transformation",
+              "Accept-Encoding: br, gzip"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Accept-Encoding: br, gzip digunakan untuk memberi tahu server bahwa klien mendukung kompresi respons agar transfer lebih cepat."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #10: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Header & Body), konsep atau sintaks yang berfungsi untuk mengirim kunci unik per aksi transaksi agar retry aman dari eksekusi ganda adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Custom Headers & Idempotency-Key",
+              "TLS Termination",
+              "Exponential Backoff + Jitter",
+              "Broken Object Level Authorization (API1)"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Custom Headers & Idempotency-Key digunakan untuk mengirim kunci unik per aksi transaksi agar retry aman dari eksekusi ganda."
           }
         ]
       },
       {
         "id": "api-13",
         "level": "Menengah",
-        "title": "API Lesson 13",
+        "title": "Autentikasi: API Key, Session & JWT",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #11: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Autentikasi: API Key, Session & JWT), konsep atau sintaks yang berfungsi untuk token terstruktur bertanda tangan kriptografis untuk autentikasi stateless adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Integration Test HTTP",
+              "mTLS (Mutual TLS)",
+              "Health & Readiness Endpoints",
+              "JWT (Header.Payload.Signature)"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "JWT (Header.Payload.Signature) digunakan untuk token terstruktur bertanda tangan kriptografis untuk autentikasi stateless."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #12: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Autentikasi: API Key, Session & JWT), konsep atau sintaks yang berfungsi untuk memakai token akses berumur pendek (15 menit) dan refresh token aman untuk memperbaruinya adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Access Token vs Refresh Token",
+              "Consistent Naming & Timestamps",
+              "API Gateway",
+              "Bulkhead Isolation"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Access Token vs Refresh Token digunakan untuk memakai token akses berumur pendek (15 menit) dan refresh token aman untuk memperbaruinya."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #13: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Autentikasi: API Key, Session & JWT), konsep atau sintaks yang berfungsi untuk menyimpan token sesi di cookie yang tak terbaca JavaScript demi perlindungan dari pencurian XSS adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Half-Open State",
+              "Cookie HttpOnly + SameSite",
+              "PII Redaction di Logs",
+              "Short vs Long Polling"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Cookie HttpOnly + SameSite digunakan untuk menyimpan token sesi di cookie yang tak terbaca JavaScript demi perlindungan dari pencurian XSS."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #14: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Autentikasi: API Key, Session & JWT), konsep atau sintaks yang berfungsi untuk menyimpan hanya hash API key di database seperti password agar aman bila database bocor adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Inventory & Shadow APIs",
+              "Clear Pagination & Cursor Helpers",
+              "API Key Hashing",
+              "Graceful Load Shedding"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "API Key Hashing digunakan untuk menyimpan hanya hash API key di database seperti password agar aman bila database bocor."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #15: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Autentikasi: API Key, Session & JWT), konsep atau sintaks yang berfungsi untuk mekanisme daftar blokir atau rotasi refresh token untuk mencabut akses saat user logout/diretas adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Compression & HTTP/3",
+              "Client-Server Architecture",
+              "POST vs PUT vs PATCH",
+              "Token Revocation"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Token Revocation digunakan untuk mekanisme daftar blokir atau rotasi refresh token untuk mencabut akses saat user logout/diretas."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #16: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `JWT (Header.Payload.Signature)` dalam topik Autentikasi: API Key, Session & JWT (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menandakan permintaan berhasil (200) atau sumber daya baru berhasil dibuat (201)",
+              "opsi fetch untuk menyertakan cookie HttpOnly pada permintaan lintas origin (butuh origin eksplisit, bukan *)",
+              "menyertakan nextCursor atau totalPages agar UI tahu kapan tombol \"Muat Lagi\" disembunyikan",
+              "token terstruktur bertanda tangan kriptografis untuk autentikasi stateless"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "JWT (Header.Payload.Signature) berperan untuk token terstruktur bertanda tangan kriptografis untuk autentikasi stateless."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #17: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Access Token vs Refresh Token` dalam topik Autentikasi: API Key, Session & JWT (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memakai token akses berumur pendek (15 menit) dan refresh token aman untuk memperbaruinya",
+              "membatasi nilai limit maksimum (mis. 100) agar klien tidak meminta jutaan baris sekaligus",
+              "standar deskripsi kontrak endpoint, skema body, autentikasi, dan contoh respons API",
+              "menandakan bentrok state seperti mendaftar email yang sudah dipakai atau konflik versi edit"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Access Token vs Refresh Token berperan untuk memakai token akses berumur pendek (15 menit) dan refresh token aman untuk memperbaruinya."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #18: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Cookie HttpOnly + SameSite` dalam topik Autentikasi: API Key, Session & JWT (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memberi tahu klien untuk memakai salinan cache lokal karena ETag belum berubah",
+              "menyimpan token sesi di cookie yang tak terbaca JavaScript demi perlindungan dari pencurian XSS",
+              "memberi tahu server bahwa klien mendukung kompresi respons agar transfer lebih cepat",
+              "alur otorisasi paling aman untuk aplikasi web SPA dan mobile modern"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Cookie HttpOnly + SameSite berperan untuk menyimpan token sesi di cookie yang tak terbaca JavaScript demi perlindungan dari pencurian XSS."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #19: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `API Key Hashing` dalam topik Autentikasi: API Key, Session & JWT (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "mekanisme daftar blokir atau rotasi refresh token untuk mencabut akses saat user logout/diretas",
+              "menghitung permintaan akurat lintas batas menit tanpa celah lonjakan di pergantian jendela",
+              "menyimpan hanya hash API key di database seperti password agar aman bila database bocor",
+              "mengulang pengiriman webhook gagal dengan jeda makin panjang (1m, 5m, 30m)"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "API Key Hashing berperan untuk menyimpan hanya hash API key di database seperti password agar aman bila database bocor."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #20: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Token Revocation` dalam topik Autentikasi: API Key, Session & JWT (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "segera membalas 200 OK lalu memproses payload di antrean latar belakang agar pengirim tidak timeout",
+              "menyajikan respons cache instan sambil menyegarkan salinan baru di belakang layar",
+              "memeriksa isi byte awal berkas alih-alih percaya ekstensi nama file demi keamanan",
+              "mekanisme daftar blokir atau rotasi refresh token untuk mencabut akses saat user logout/diretas"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Token Revocation berperan untuk mekanisme daftar blokir atau rotasi refresh token untuk mencabut akses saat user logout/diretas."
           }
         ]
       },
       {
         "id": "api-14",
         "level": "Menengah",
-        "title": "API Lesson 14",
+        "title": "OAuth 2.0 & OpenID Connect (OIDC)",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #21: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (OAuth 2.0 & OpenID Connect (OIDC)), konsep atau sintaks yang berfungsi untuk alur otorisasi paling aman untuk aplikasi web SPA dan mobile modern adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "RED Metrics",
+              "SSRF (Server-Side Request Forgery)",
+              "OAuth 2.0 Authorization Code + PKCE",
+              "Sandbox Environment"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "OAuth 2.0 Authorization Code + PKCE digunakan untuk alur otorisasi paling aman untuk aplikasi web SPA dan mobile modern."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #22: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (OAuth 2.0 & OpenID Connect (OIDC)), konsep atau sintaks yang berfungsi untuk lapisan identitas di atas OAuth 2.0 untuk fitur \"Masuk dengan Google/GitHub\" adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Typed Client SDK",
+              "Database Read/Write Splitting",
+              "RED Metrics + Distributed Tracing",
+              "OpenID Connect (ID Token)"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "OpenID Connect (ID Token) digunakan untuk lapisan identitas di atas OAuth 2.0 untuk fitur \"Masuk dengan Google/GitHub\"."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #23: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (OAuth 2.0 & OpenID Connect (OIDC)), konsep atau sintaks yang berfungsi untuk meminta izin granular terbatas (mis. read:email) sesuai prinsip hak akses minimal adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "OAuth Scopes",
+              "Caching ETag + Cursor Pagination",
+              "Safe Method (GET/HEAD)",
+              "URL Encoding (encodeURIComponent)"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "OAuth Scopes digunakan untuk meminta izin granular terbatas (mis. read:email) sesuai prinsip hak akses minimal."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #24: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (OAuth 2.0 & OpenID Connect (OIDC)), konsep atau sintaks yang berfungsi untuk nilai acak yang diverifikasi saat callback OAuth untuk mencegah serangan CSRF login adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Query Parameter (?page=2&limit=10)",
+              "State Parameter CSRF",
+              "Null vs Omitted Field",
+              "200 OK & 201 Created"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "State Parameter CSRF digunakan untuk nilai acak yang diverifikasi saat callback OAuth untuk mencegah serangan CSRF login."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #25: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (OAuth 2.0 & OpenID Connect (OIDC)), konsep atau sintaks yang berfungsi untuk memverifikasi tanda tangan JWT menggunakan kunci publik penyedia identitas secara otomatis adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "AbortSignal Timeout",
+              "Access-Control-Allow-Origin",
+              "JWKS Public Key Verification",
+              "Max Limit Cap"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "JWKS Public Key Verification digunakan untuk memverifikasi tanda tangan JWT menggunakan kunci publik penyedia identitas secara otomatis."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #26: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `OAuth 2.0 Authorization Code + PKCE` dalam topik OAuth 2.0 & OpenID Connect (OIDC) (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "header standar pengiriman token akses JWT atau OAuth2 pada setiap permintaan API",
+              "menyimpan hanya hash API key di database seperti password agar aman bila database bocor",
+              "alur otorisasi paling aman untuk aplikasi web SPA dan mobile modern",
+              "mengizinkan lonjakan singkat (burst) sambil menjaga rata-rata laju permintaan tetap terkendali"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "OAuth 2.0 Authorization Code + PKCE berperan untuk alur otorisasi paling aman untuk aplikasi web SPA dan mobile modern."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #27: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `OpenID Connect (ID Token)` dalam topik OAuth 2.0 & OpenID Connect (OIDC) (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memverifikasi tanda tangan JWT menggunakan kunci publik penyedia identitas secara otomatis",
+              "memeriksa tanda tangan kriptografis header webhook agar payload tidak bisa dipalsukan penyerang",
+              "memberi tahu CDN memisahkan salinan cache berdasarkan header tertentu seperti Accept-Language",
+              "lapisan identitas di atas OAuth 2.0 untuk fitur \"Masuk dengan Google/GitHub\""
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "OpenID Connect (ID Token) berperan untuk lapisan identitas di atas OAuth 2.0 untuk fitur \"Masuk dengan Google/GitHub\"."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #28: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `OAuth Scopes` dalam topik OAuth 2.0 & OpenID Connect (OIDC) (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "meminta izin granular terbatas (mis. read:email) sesuai prinsip hak akses minimal",
+              "melarang penyimpanan respons sensitif (seperti saldo bank/token) di cache mana pun",
+              "mengubah struktur wajib atau makna status code hanya pada versi mayor baru",
+              "meniru respons layanan pihak ketiga secara deterministik agar pengujian cepat dan offline"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "OAuth Scopes berperan untuk meminta izin granular terbatas (mis. read:email) sesuai prinsip hak akses minimal."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #29: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `State Parameter CSRF` dalam topik OAuth 2.0 & OpenID Connect (OIDC) (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menguji siklus penuh routing, middleware, validasi, dan database memakai Supertest atau fetch lokal",
+              "nilai acak yang diverifikasi saat callback OAuth untuk mencegah serangan CSRF login",
+              "autentikasi sertifikat dua arah untuk komunikasi aman antar layanan backend internal",
+              "menyediakan /health dan /ready untuk orkestrator dan load balancer"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "State Parameter CSRF berperan untuk nilai acak yang diverifikasi saat callback OAuth untuk mencegah serangan CSRF login."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #30: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `JWKS Public Key Verification` dalam topik OAuth 2.0 & OpenID Connect (OIDC) (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memakai satu gaya penamaan (camelCase/snake_case) dan format waktu UTC di seluruh endpoint",
+              "pintu masuk tunggal yang menangani autentikasi terpusat, rate limiting, routing, dan logging",
+              "memverifikasi tanda tangan JWT menggunakan kunci publik penyedia identitas secara otomatis",
+              "memisahkan pool thread/koneksi tiap dependensi agar gangguan satu vendor tidak melumpuhkan semua fitur"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "JWKS Public Key Verification berperan untuk memverifikasi tanda tangan JWT menggunakan kunci publik penyedia identitas secara otomatis."
           }
         ]
       },
       {
         "id": "api-15",
         "level": "Menengah",
-        "title": "API Lesson 15",
+        "title": "Rate Limiting & Throttling",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #31: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Rate Limiting & Throttling), konsep atau sintaks yang berfungsi untuk mengizinkan lonjakan singkat (burst) sambil menjaga rata-rata laju permintaan tetap terkendali adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "API Contract",
+              "Token Bucket Algorithm",
+              "Path Parameter (/users/:id)",
+              "Envelope vs Direct Payload"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Token Bucket Algorithm digunakan untuk mengizinkan lonjakan singkat (burst) sambil menjaga rata-rata laju permintaan tetap terkendali."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #32: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Rate Limiting & Throttling), konsep atau sintaks yang berfungsi untuk menghitung permintaan akurat lintas batas menit tanpa celah lonjakan di pergantian jendela adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "ISO 8601 Timestamp",
+              "Error Handling !res.ok",
+              "Sliding Window Counter",
+              "Same-Origin Policy"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "Sliding Window Counter digunakan untuk menghitung permintaan akurat lintas batas menit tanpa celah lonjakan di pergantian jendela."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #33: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Rate Limiting & Throttling), konsep atau sintaks yang berfungsi untuk memberi tahu klien berapa detik harus menunggu sebelum mencoba lagi saat menerima 429 adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "429 Too Many Requests & 503",
+              "Cursor Pagination (?after=cursor)",
+              "Sembunyikan Stack Trace",
+              "Retry-After Header"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Retry-After Header digunakan untuk memberi tahu klien berapa detik harus menunggu sebelum mencoba lagi saat menerima 429."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #34: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Rate Limiting & Throttling), konsep atau sintaks yang berfungsi untuk menerapkan batas ketat per akun autentikasi agar pengguna di balik satu NAT kantor tak saling blokir adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Per-User vs Per-IP Limit",
+              "Field Validation Errors",
+              "Contract Drift Prevention",
+              "Authorization: Bearer <token>"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Per-User vs Per-IP Limit digunakan untuk menerapkan batas ketat per akun autentikasi agar pengguna di balik satu NAT kantor tak saling blokir."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #35: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Rate Limiting & Throttling), konsep atau sintaks yang berfungsi untuk menyimpan counter rate limit terpusat agar akurat di banyak instance server backend adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Accept & Content-Type",
+              "Redis Atomic Rate Limiter",
+              "Cookie HttpOnly + SameSite",
+              "JWKS Public Key Verification"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Redis Atomic Rate Limiter digunakan untuk menyimpan counter rate limit terpusat agar akurat di banyak instance server backend."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #36: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Token Bucket Algorithm` dalam topik Rate Limiting & Throttling (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memberi peringatan terstandar tanggal penghentian endpoint lama kepada konsumen API",
+              "mengizinkan lonjakan singkat (burst) sambil menjaga rata-rata laju permintaan tetap terkendali",
+              "mendorong pembaruan teks/notifikasi satu arah secara streaming melalui koneksi HTTP standar",
+              "otorisasi berbasis peran (admin/editor) vs atribut dinamis (pemilik dokumen di departemen sama)"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Token Bucket Algorithm berperan untuk mengizinkan lonjakan singkat (burst) sambil menjaga rata-rata laju permintaan tetap terkendali."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #37: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Sliding Window Counter` dalam topik Rate Limiting & Throttling (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memverifikasi kepemilikan resource pada setiap query agar user A tidak bisa membaca data user B",
+              "memperkecil ukuran respons dengan memilih kolom yang benar-benar dipakai klien",
+              "menghitung permintaan akurat lintas batas menit tanpa celah lonjakan di pergantian jendela",
+              "memakai REST untuk API publik/cacheable, gRPC untuk internal berlatensi rendah, GraphQL untuk UI kompleks"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "Sliding Window Counter berperan untuk menghitung permintaan akurat lintas batas menit tanpa celah lonjakan di pergantian jendela."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #38: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Retry-After Header` dalam topik Rate Limiting & Throttling (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menggabungkan banyak lookup database berulang menjadi satu batch query efisien",
+              "memutus sementara panggilan ke layanan eksternal yang sedang rusak agar sistem tidak ikut macet",
+              "mencatat method, path, status, durasi, dan userId dalam format JSON yang mudah di-query",
+              "memberi tahu klien berapa detik harus menunggu sebelum mencoba lagi saat menerima 429"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Retry-After Header berperan untuk memberi tahu klien berapa detik harus menunggu sebelum mencoba lagi saat menerima 429."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #39: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Per-User vs Per-IP Limit` dalam topik Rate Limiting & Throttling (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menerapkan batas ketat per akun autentikasi agar pengguna di balik satu NAT kantor tak saling blokir",
+              "memantau tiga indikator utama API: Rate (RPS), Errors (% 5xx), dan Duration (latensi p95/p99)",
+              "mencegah server mengambil URL internal (169.254.169.254) saat memproses tautan kiriman user",
+              "menyediakan pustaka klien ber-autocomplete dan retry bawaan agar integrasi mitra cepat"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Per-User vs Per-IP Limit berperan untuk menerapkan batas ketat per akun autentikasi agar pengguna di balik satu NAT kantor tak saling blokir."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #40: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Redis Atomic Rate Limiter` dalam topik Rate Limiting & Throttling (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis",
+              "menyimpan counter rate limit terpusat agar akurat di banyak instance server backend",
+              "menerima permintaan tulis cepat ke antrean pesan lalu memprosesnya secara terkontrol di worker",
+              "memberikan performa baca kencang dan stabil pada skala data besar"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Redis Atomic Rate Limiter berperan untuk menyimpan counter rate limit terpusat agar akurat di banyak instance server backend."
           }
         ]
       },
       {
         "id": "api-16",
         "level": "Menengah",
-        "title": "API Lesson 16",
+        "title": "Webhooks & Event-Driven API",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #41: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Webhooks & Event-Driven API), konsep atau sintaks yang berfungsi untuk server penyedia mengirim HTTP POST otomatis saat event terjadi (mis. pembayaran lunas) tanpa polling adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Webhook Push Model",
+              "Proxy Backend (BFF)",
+              "Machine-Readable Error Code",
+              "Example Payloads"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Webhook Push Model digunakan untuk server penyedia mengirim HTTP POST otomatis saat event terjadi (mis. pembayaran lunas) tanpa polling."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #42: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Webhooks & Event-Driven API), konsep atau sintaks yang berfungsi untuk memeriksa tanda tangan kriptografis header webhook agar payload tidak bisa dipalsukan penyerang adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Schema-First / Type Generation",
+              "HMAC Signature Verification",
+              "202 Accepted",
+              "Access Token vs Refresh Token"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "HMAC Signature Verification digunakan untuk memeriksa tanda tangan kriptografis header webhook agar payload tidak bisa dipalsukan penyerang."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #43: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Webhooks & Event-Driven API), konsep atau sintaks yang berfungsi untuk segera membalas 200 OK lalu memproses payload di antrean latar belakang agar pengirim tidak timeout adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "JWT (Header.Payload.Signature)",
+              "OAuth Scopes",
+              "Fast 2xx Acknowledge",
+              "Redis Atomic Rate Limiter"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "Fast 2xx Acknowledge digunakan untuk segera membalas 200 OK lalu memproses payload di antrean latar belakang agar pengirim tidak timeout."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #44: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Webhooks & Event-Driven API), konsep atau sintaks yang berfungsi untuk mengulang pengiriman webhook gagal dengan jeda makin panjang (1m, 5m, 30m) adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Per-User vs Per-IP Limit",
+              "ETag & If-None-Match",
+              "Deprecation & Sunset Header",
+              "Exponential Backoff Retry"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Exponential Backoff Retry digunakan untuk mengulang pengiriman webhook gagal dengan jeda makin panjang (1m, 5m, 30m)."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #45: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Webhooks & Event-Driven API), konsep atau sintaks yang berfungsi untuk mencatat ID event yang sudah diproses agar pengiriman ulang tidak menggandakan pesanan adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Webhook Idempotency (event_id)",
+              "Additive Changes Only",
+              "HTTP Range Requests (206)",
+              "BOLA / IDOR Prevention"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Webhook Idempotency (event_id) digunakan untuk mencatat ID event yang sudah diproses agar pengiriman ulang tidak menggandakan pesanan."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #46: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Webhook Push Model` dalam topik Webhooks & Event-Driven API (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "server penyedia mengirim HTTP POST otomatis saat event terjadi (mis. pembayaran lunas) tanpa polling",
+              "mengarahkan 5% trafik ke layanan versi baru untuk validasi produksi berisiko rendah",
+              "meneruskan ID jejak terdistribusi melintasi gateway dan seluruh microservice terkait",
+              "serangan yang menghabiskan CPU/RAM melalui limit terlalu besar atau query bersarang ekstrem"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Webhook Push Model berperan untuk server penyedia mengirim HTTP POST otomatis saat event terjadi (mis. pembayaran lunas) tanpa polling."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #47: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `HMAC Signature Verification` dalam topik Webhooks & Event-Driven API (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "kerentanan saat body JSON langsung diteruskan ke model DB sehingga attacker bisa menyisipkan role: \"admin\"",
+              "memeriksa tanda tangan kriptografis header webhook agar payload tidak bisa dipalsukan penyerang",
+              "menyelaraskan pesan WebSocket lintas banyak server backend di belakang load balancer",
+              "menyajikan respons publik ber-cache dari PoP edge terdekat demi TTFB sub-50ms"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "HMAC Signature Verification berperan untuk memeriksa tanda tangan kriptografis header webhook agar payload tidak bisa dipalsukan penyerang."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #48: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Fast 2xx Acknowledge` dalam topik Webhooks & Event-Driven API (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memudahkan developer membuat kunci uji dan melihat log permintaan mereka di portal",
+              "melindungi data pengguna dari akses tak sah dan penyalahgunaan trafik",
+              "segera membalas 200 OK lalu memproses payload di antrean latar belakang agar pengirim tidak timeout",
+              "kesepakatan format request, respons, dan kode galat antara tim frontend dan backend"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "Fast 2xx Acknowledge berperan untuk segera membalas 200 OK lalu memproses payload di antrean latar belakang agar pengirim tidak timeout."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #49: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Exponential Backoff Retry` dalam topik Webhooks & Event-Driven API (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "format pertukaran data teks ringan berbasis pasangan kunci-nilai yang didukung semua bahasa",
+              "meminta hanya header respons tanpa body untuk mengecek ketersediaan atau ukuran file",
+              "format standar internasional tanggal/waktu (2026-12-04T02:00:00Z) pada payload API",
+              "mengulang pengiriman webhook gagal dengan jeda makin panjang (1m, 5m, 30m)"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Exponential Backoff Retry berperan untuk mengulang pengiriman webhook gagal dengan jeda makin panjang (1m, 5m, 30m)."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #50: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Webhook Idempotency (event_id)` dalam topik Webhooks & Event-Driven API (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "mencatat ID event yang sudah diproses agar pengiriman ulang tidak menggandakan pesanan",
+              "mengonversi teks JSON menjadi objek JavaScript dan sebaliknya",
+              "header wajib saat mengirim body JSON agar server tahu cara mem-parsing-nya",
+              "menandakan batas rate limit terlampaui (429) atau layanan sementara penuh/perawatan (503)"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Webhook Idempotency (event_id) berperan untuk mencatat ID event yang sudah diproses agar pengiriman ulang tidak menggandakan pesanan."
           }
         ]
       },
       {
         "id": "api-17",
         "level": "Menengah",
-        "title": "API Lesson 17",
+        "title": "Caching HTTP & Conditional Requests",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #51: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Caching HTTP & Conditional Requests), konsep atau sintaks yang berfungsi untuk membandingkan sidik jari versi konten agar server cukup membalas 304 tanpa kirim ulang body adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "OAuth 2.0 Authorization Code + PKCE",
+              "Retry-After Header",
+              "Webhook Idempotency (event_id)",
+              "ETag & If-None-Match"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "ETag & If-None-Match digunakan untuk membandingkan sidik jari versi konten agar server cukup membalas 304 tanpa kirim ulang body."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #52: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Caching HTTP & Conditional Requests), konsep atau sintaks yang berfungsi untuk menandai respons data personal sebagai private agar tidak pernah di-cache oleh CDN bersama adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Cache-Control: private vs public",
+              "Exponential Backoff Retry",
+              "URI Versioning (/v1/users)",
+              "Max File Size Limit"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Cache-Control: private vs public digunakan untuk menandai respons data personal sebagai private agar tidak pernah di-cache oleh CDN bersama."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #53: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Caching HTTP & Conditional Requests), konsep atau sintaks yang berfungsi untuk melarang penyimpanan respons sensitif (seperti saldo bank/token) di cache mana pun adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "MIME & Magic Bytes Validation",
+              "Cache-Control: no-store",
+              "Load Testing (k6/Artillery)",
+              "Idempotency-Key untuk Transaksi"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Cache-Control: no-store digunakan untuk melarang penyimpanan respons sensitif (seperti saldo bank/token) di cache mana pun."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #54: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Caching HTTP & Conditional Requests), konsep atau sintaks yang berfungsi untuk memberi tahu CDN memisahkan salinan cache berdasarkan header tertentu seperti Accept-Language adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Zero-Trust Internal API",
+              "gRPC + Protocol Buffers",
+              "Vary Header",
+              "Canary Routing di Gateway"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "Vary Header digunakan untuk memberi tahu CDN memisahkan salinan cache berdasarkan header tertentu seperti Accept-Language."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #55: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Caching HTTP & Conditional Requests), konsep atau sintaks yang berfungsi untuk menyajikan respons cache instan sambil menyegarkan salinan baru di belakang layar adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Request Transformation",
+              "Fallback Cached Response",
+              "Mass Assignment (API3)",
+              "Stale-While-Revalidate HTTP"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Stale-While-Revalidate HTTP digunakan untuk menyajikan respons cache instan sambil menyegarkan salinan baru di belakang layar."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #56: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `ETag & If-None-Match` dalam topik Caching HTTP & Conditional Requests (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menolak permintaan berprioritas rendah dengan 503 saat beban puncak demi menyelamatkan fitur inti",
+              "alamat spesifik sumber daya pada server seperti https://api.contoh.com/v1/users",
+              "metode yang dipakai browser mengecek izin CORS sebelum mengirim request lintas origin",
+              "membandingkan sidik jari versi konten agar server cukup membalas 304 tanpa kirim ulang body"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "ETag & If-None-Match berperan untuk membandingkan sidik jari versi konten agar server cukup membalas 304 tanpa kirim ulang body."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #57: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Cache-Control: private vs public` dalam topik Caching HTTP & Conditional Requests (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menandai respons data personal sebagai private agar tidak pernah di-cache oleh CDN bersama",
+              "POST membuat data baru, PUT mengganti utuh, dan PATCH mengubah sebagian field saja",
+              "memakai kata benda jamak huruf kecil (/products) agar endpoint intuitif",
+              "membaca dan mengurai body respons HTTP sebagai Promise objek JSON"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Cache-Control: private vs public berperan untuk menandai respons data personal sebagai private agar tidak pernah di-cache oleh CDN bersama."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #58: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Cache-Control: no-store` dalam topik Caching HTTP & Conditional Requests (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "API standar browser & Node.js untuk mengirim permintaan HTTP asinkron",
+              "melarang penyimpanan respons sensitif (seperti saldo bank/token) di cache mana pun",
+              "menandakan kesalahan format permintaan atau validasi input dari sisi klien",
+              "meneruskan panggilan ke API pihak ketiga lewat server sendiri guna menghindari CORS dan menyembunyikan API key"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Cache-Control: no-store berperan untuk melarang penyimpanan respons sensitif (seperti saldo bank/token) di cache mana pun."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #59: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Vary Header` dalam topik Caching HTTP & Conditional Requests (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "meng-cache hasil preflight OPTIONS di browser agar tidak mengirim dua request tiap panggilan",
+              "format standar industri berisi type, title, status, detail, dan instance untuk error API",
+              "memberi tahu CDN memisahkan salinan cache berdasarkan header tertentu seperti Accept-Language",
+              "menghasilkan tipe TypeScript klien otomatis dari berkas OpenAPI agar bebas salah ketik"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "Vary Header berperan untuk memberi tahu CDN memisahkan salinan cache berdasarkan header tertentu seperti Accept-Language."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #60: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Stale-While-Revalidate HTTP` dalam topik Caching HTTP & Conditional Requests (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "antarmuka web otomatis tempat pengembang bisa mencoba endpoint langsung dari browser",
+              "galat pada lapisan reverse proxy ketika server backend hulu gagal atau terlalu lambat menjawab",
+              "token terstruktur bertanda tangan kriptografis untuk autentikasi stateless",
+              "menyajikan respons cache instan sambil menyegarkan salinan baru di belakang layar"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Stale-While-Revalidate HTTP berperan untuk menyajikan respons cache instan sambil menyegarkan salinan baru di belakang layar."
           }
         ]
       },
       {
         "id": "api-18",
         "level": "Menengah",
-        "title": "API Lesson 18",
+        "title": "Versioning & Backward Compatibility",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #61: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Versioning & Backward Compatibility), konsep atau sintaks yang berfungsi untuk strategi versi paling eksplisit dan mudah dipahami pengembang maupun CDN adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Mocking External APIs (MSW)",
+              "Short-Lived Scoped Tokens",
+              "URI Versioning (/v1/users)",
+              "GraphQL Single Endpoint"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "URI Versioning (/v1/users) digunakan untuk strategi versi paling eksplisit dan mudah dipahami pengembang maupun CDN."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #62: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Versioning & Backward Compatibility), konsep atau sintaks yang berfungsi untuk menambah field opsional baru tanpa menghapus/mengubah tipe field lama agar klien lama tak rusak adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Health & Readiness Endpoints",
+              "TLS Termination",
+              "Exponential Backoff + Jitter",
+              "Additive Changes Only"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Additive Changes Only digunakan untuk menambah field opsional baru tanpa menghapus/mengubah tipe field lama agar klien lama tak rusak."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #63: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Versioning & Backward Compatibility), konsep atau sintaks yang berfungsi untuk memberi peringatan terstandar tanggal penghentian endpoint lama kepada konsumen API adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Deprecation & Sunset Header",
+              "Bulkhead Isolation",
+              "SLO & Alerting Berbasis Burn Rate",
+              "WebSocket Full-Duplex"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Deprecation & Sunset Header digunakan untuk memberi peringatan terstandar tanggal penghentian endpoint lama kepada konsumen API."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #64: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Versioning & Backward Compatibility), konsep atau sintaks yang berfungsi untuk menjalankan versi lama dan baru berdampingan selama masa migrasi klien mobile adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Short vs Long Polling",
+              "Expand-Contract API",
+              "Changelog & Migration Guides",
+              "Kontrak OpenAPI + Validasi Ketat"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Expand-Contract API digunakan untuk menjalankan versi lama dan baru berdampingan selama masa migrasi klien mobile."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #65: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Versioning & Backward Compatibility), konsep atau sintaks yang berfungsi untuk mengubah struktur wajib atau makna status code hanya pada versi mayor baru adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Graceful Load Shedding",
+              "Endpoint & Base URL",
+              "Breaking Change Policy",
+              "OPTIONS Preflight"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "Breaking Change Policy digunakan untuk mengubah struktur wajib atau makna status code hanya pada versi mayor baru."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #66: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `URI Versioning (/v1/users)` dalam topik Versioning & Backward Compatibility (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menandakan permintaan berhasil (200) atau sumber daya baru berhasil dibuat (201)",
+              "opsi fetch untuk menyertakan cookie HttpOnly pada permintaan lintas origin (butuh origin eksplisit, bukan *)",
+              "strategi versi paling eksplisit dan mudah dipahami pengembang maupun CDN",
+              "menyertakan nextCursor atau totalPages agar UI tahu kapan tombol \"Muat Lagi\" disembunyikan"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "URI Versioning (/v1/users) berperan untuk strategi versi paling eksplisit dan mudah dipahami pengembang maupun CDN."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #67: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Additive Changes Only` dalam topik Versioning & Backward Compatibility (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "membatasi nilai limit maksimum (mis. 100) agar klien tidak meminta jutaan baris sekaligus",
+              "standar deskripsi kontrak endpoint, skema body, autentikasi, dan contoh respons API",
+              "menandakan bentrok state seperti mendaftar email yang sudah dipakai atau konflik versi edit",
+              "menambah field opsional baru tanpa menghapus/mengubah tipe field lama agar klien lama tak rusak"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Additive Changes Only berperan untuk menambah field opsional baru tanpa menghapus/mengubah tipe field lama agar klien lama tak rusak."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #68: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Deprecation & Sunset Header` dalam topik Versioning & Backward Compatibility (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memberi peringatan terstandar tanggal penghentian endpoint lama kepada konsumen API",
+              "memberi tahu klien untuk memakai salinan cache lokal karena ETag belum berubah",
+              "memberi tahu server bahwa klien mendukung kompresi respons agar transfer lebih cepat",
+              "alur otorisasi paling aman untuk aplikasi web SPA dan mobile modern"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Deprecation & Sunset Header berperan untuk memberi peringatan terstandar tanggal penghentian endpoint lama kepada konsumen API."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #69: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Expand-Contract API` dalam topik Versioning & Backward Compatibility (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "mekanisme daftar blokir atau rotasi refresh token untuk mencabut akses saat user logout/diretas",
+              "menjalankan versi lama dan baru berdampingan selama masa migrasi klien mobile",
+              "menghitung permintaan akurat lintas batas menit tanpa celah lonjakan di pergantian jendela",
+              "mengulang pengiriman webhook gagal dengan jeda makin panjang (1m, 5m, 30m)"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Expand-Contract API berperan untuk menjalankan versi lama dan baru berdampingan selama masa migrasi klien mobile."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #70: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Breaking Change Policy` dalam topik Versioning & Backward Compatibility (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "segera membalas 200 OK lalu memproses payload di antrean latar belakang agar pengirim tidak timeout",
+              "menyajikan respons cache instan sambil menyegarkan salinan baru di belakang layar",
+              "mengubah struktur wajib atau makna status code hanya pada versi mayor baru",
+              "memeriksa isi byte awal berkas alih-alih percaya ekstensi nama file demi keamanan"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "Breaking Change Policy berperan untuk mengubah struktur wajib atau makna status code hanya pada versi mayor baru."
           }
         ]
       },
       {
         "id": "api-19",
         "level": "Menengah",
-        "title": "API Lesson 19",
+        "title": "File Upload & Streaming API",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #71: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (File Upload & Streaming API), konsep atau sintaks yang berfungsi untuk klien mengunggah berkas besar langsung ke S3/R2 agar server API tidak terbebani RAM/bandwidth adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Structured Request Logging",
+              "Presigned URL Direct Upload",
+              "Inventory & Shadow APIs",
+              "Clear Pagination & Cursor Helpers"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Presigned URL Direct Upload digunakan untuk klien mengunggah berkas besar langsung ke S3/R2 agar server API tidak terbebani RAM/bandwidth."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #72: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (File Upload & Streaming API), konsep atau sintaks yang berfungsi untuk memeriksa isi byte awal berkas alih-alih percaya ekstensi nama file demi keamanan adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Sandbox Environment",
+              "Compression & HTTP/3",
+              "MIME & Magic Bytes Validation",
+              "Client-Server Architecture"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "MIME & Magic Bytes Validation digunakan untuk memeriksa isi byte awal berkas alih-alih percaya ekstensi nama file demi keamanan."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #73: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (File Upload & Streaming API), konsep atau sintaks yang berfungsi untuk menolak unggahan melampaui batas ukuran di lapisan proxy/middleware sebelum memenuhi disk adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "RED Metrics + Distributed Tracing",
+              "Idempotent Method (PUT/DELETE)",
+              "Nested Resource Path",
+              "Max File Size Limit"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Max File Size Limit digunakan untuk menolak unggahan melampaui batas ukuran di lapisan proxy/middleware sebelum memenuhi disk."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #74: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (File Upload & Streaming API), konsep atau sintaks yang berfungsi untuk mengalirkan sebagian byte video/audio agar pemutar media bisa melompat (seek) instan adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "HTTP Range Requests (206)",
+              "URL Encoding (encodeURIComponent)",
+              "Validasi Skema (Zod/Joi)",
+              "204 No Content"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "HTTP Range Requests (206) digunakan untuk mengalirkan sebagian byte video/audio agar pemutar media bisa melompat (seek) instan."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #75: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (File Upload & Streaming API), konsep atau sintaks yang berfungsi untuk mendorong pembaruan teks/notifikasi satu arah secara streaming melalui koneksi HTTP standar adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "200 OK & 201 Created",
+              "Server-Sent Events (SSE)",
+              "credentials: \"include\"",
+              "Metadata Paginasi"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Server-Sent Events (SSE) digunakan untuk mendorong pembaruan teks/notifikasi satu arah secara streaming melalui koneksi HTTP standar."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #76: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Presigned URL Direct Upload` dalam topik File Upload & Streaming API (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "header standar pengiriman token akses JWT atau OAuth2 pada setiap permintaan API",
+              "klien mengunggah berkas besar langsung ke S3/R2 agar server API tidak terbebani RAM/bandwidth",
+              "menyimpan hanya hash API key di database seperti password agar aman bila database bocor",
+              "mengizinkan lonjakan singkat (burst) sambil menjaga rata-rata laju permintaan tetap terkendali"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Presigned URL Direct Upload berperan untuk klien mengunggah berkas besar langsung ke S3/R2 agar server API tidak terbebani RAM/bandwidth."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #77: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `MIME & Magic Bytes Validation` dalam topik File Upload & Streaming API (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memverifikasi tanda tangan JWT menggunakan kunci publik penyedia identitas secara otomatis",
+              "memeriksa tanda tangan kriptografis header webhook agar payload tidak bisa dipalsukan penyerang",
+              "memeriksa isi byte awal berkas alih-alih percaya ekstensi nama file demi keamanan",
+              "memberi tahu CDN memisahkan salinan cache berdasarkan header tertentu seperti Accept-Language"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "MIME & Magic Bytes Validation berperan untuk memeriksa isi byte awal berkas alih-alih percaya ekstensi nama file demi keamanan."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #78: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Max File Size Limit` dalam topik File Upload & Streaming API (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "melarang penyimpanan respons sensitif (seperti saldo bank/token) di cache mana pun",
+              "mengubah struktur wajib atau makna status code hanya pada versi mayor baru",
+              "meniru respons layanan pihak ketiga secara deterministik agar pengujian cepat dan offline",
+              "menolak unggahan melampaui batas ukuran di lapisan proxy/middleware sebelum memenuhi disk"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Max File Size Limit berperan untuk menolak unggahan melampaui batas ukuran di lapisan proxy/middleware sebelum memenuhi disk."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #79: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `HTTP Range Requests (206)` dalam topik File Upload & Streaming API (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "mengalirkan sebagian byte video/audio agar pemutar media bisa melompat (seek) instan",
+              "menguji siklus penuh routing, middleware, validasi, dan database memakai Supertest atau fetch lokal",
+              "autentikasi sertifikat dua arah untuk komunikasi aman antar layanan backend internal",
+              "menyediakan /health dan /ready untuk orkestrator dan load balancer"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "HTTP Range Requests (206) berperan untuk mengalirkan sebagian byte video/audio agar pemutar media bisa melompat (seek) instan."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #80: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Server-Sent Events (SSE)` dalam topik File Upload & Streaming API (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memakai satu gaya penamaan (camelCase/snake_case) dan format waktu UTC di seluruh endpoint",
+              "mendorong pembaruan teks/notifikasi satu arah secara streaming melalui koneksi HTTP standar",
+              "pintu masuk tunggal yang menangani autentikasi terpusat, rate limiting, routing, dan logging",
+              "memisahkan pool thread/koneksi tiap dependensi agar gangguan satu vendor tidak melumpuhkan semua fitur"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Server-Sent Events (SSE) berperan untuk mendorong pembaruan teks/notifikasi satu arah secara streaming melalui koneksi HTTP standar."
           }
         ]
       },
       {
         "id": "api-20",
         "level": "Menengah",
-        "title": "API Lesson 20",
+        "title": "Testing API: Unit, Integration & Contract",
         "exercises": [
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #81: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Testing API: Unit, Integration & Contract), konsep atau sintaks yang berfungsi untuk menguji siklus penuh routing, middleware, validasi, dan database memakai Supertest atau fetch lokal adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Integration Test HTTP",
+              "Stateless Request",
+              "Query Parameter (?page=2&limit=10)",
+              "Null vs Omitted Field"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Integration Test HTTP digunakan untuk menguji siklus penuh routing, middleware, validasi, dan database memakai Supertest atau fetch lokal."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #82: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Testing API: Unit, Integration & Contract), konsep atau sintaks yang berfungsi untuk meniru respons layanan pihak ketiga secara deterministik agar pengujian cepat dan offline adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Envelope vs Direct Payload",
+              "Mocking External APIs (MSW)",
+              "AbortSignal Timeout",
+              "Access-Control-Allow-Origin"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Mocking External APIs (MSW) digunakan untuk meniru respons layanan pihak ketiga secara deterministik agar pengujian cepat dan offline."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #83: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Testing API: Unit, Integration & Contract), konsep atau sintaks yang berfungsi untuk memastikan perubahan backend tidak melanggar ekspektasi struktur data tim frontend adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Same-Origin Policy",
+              "Whitelist Kolom Sort",
+              "Contract Testing (Pact/OpenAPI)",
+              "Request ID di Error"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "Contract Testing (Pact/OpenAPI) digunakan untuk memastikan perubahan backend tidak melanggar ekspektasi struktur data tim frontend."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #84: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Testing API: Unit, Integration & Contract), konsep atau sintaks yang berfungsi untuk mensimulasikan ribuan pengguna bersamaan guna mengukur batas RPS dan latensi p99 adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Sembunyikan Stack Trace",
+              "301 vs 302 vs 307 Redirect",
+              "multipart/form-data",
+              "Load Testing (k6/Artillery)"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Load Testing (k6/Artillery) digunakan untuk mensimulasikan ribuan pengguna bersamaan guna mengukur batas RPS dan latensi p99."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #85: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Pada API (Testing API: Unit, Integration & Contract), konsep atau sintaks yang berfungsi untuk menguji input kosong, tipe salah, token kedaluwarsa, dan akses lintas user (IDOR) adalah",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "Negative & Edge-Case Testing",
+              "Authorization: Bearer <token>",
+              "API Key Hashing",
+              "Token Bucket Algorithm"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Negative & Edge-Case Testing digunakan untuk menguji input kosong, tipe salah, token kedaluwarsa, dan akses lintas user (IDOR)."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #86: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Integration Test HTTP` dalam topik Testing API: Unit, Integration & Contract (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menguji siklus penuh routing, middleware, validasi, dan database memakai Supertest atau fetch lokal",
+              "memberi peringatan terstandar tanggal penghentian endpoint lama kepada konsumen API",
+              "mendorong pembaruan teks/notifikasi satu arah secara streaming melalui koneksi HTTP standar",
+              "otorisasi berbasis peran (admin/editor) vs atribut dinamis (pemilik dokumen di departemen sama)"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Integration Test HTTP berperan untuk menguji siklus penuh routing, middleware, validasi, dan database memakai Supertest atau fetch lokal."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #87: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Mocking External APIs (MSW)` dalam topik Testing API: Unit, Integration & Contract (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memverifikasi kepemilikan resource pada setiap query agar user A tidak bisa membaca data user B",
+              "meniru respons layanan pihak ketiga secara deterministik agar pengujian cepat dan offline",
+              "memperkecil ukuran respons dengan memilih kolom yang benar-benar dipakai klien",
+              "memakai REST untuk API publik/cacheable, gRPC untuk internal berlatensi rendah, GraphQL untuk UI kompleks"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 1,
+            "explain": "Mocking External APIs (MSW) berperan untuk meniru respons layanan pihak ketiga secara deterministik agar pengujian cepat dan offline."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #88: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Contract Testing (Pact/OpenAPI)` dalam topik Testing API: Unit, Integration & Contract (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menggabungkan banyak lookup database berulang menjadi satu batch query efisien",
+              "memutus sementara panggilan ke layanan eksternal yang sedang rusak agar sistem tidak ikut macet",
+              "memastikan perubahan backend tidak melanggar ekspektasi struktur data tim frontend",
+              "mencatat method, path, status, durasi, dan userId dalam format JSON yang mudah di-query"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 2,
+            "explain": "Contract Testing (Pact/OpenAPI) berperan untuk memastikan perubahan backend tidak melanggar ekspektasi struktur data tim frontend."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #89: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Load Testing (k6/Artillery)` dalam topik Testing API: Unit, Integration & Contract (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "memantau tiga indikator utama API: Rate (RPS), Errors (% 5xx), dan Duration (latensi p95/p99)",
+              "mencegah server mengambil URL internal (169.254.169.254) saat memproses tautan kiriman user",
+              "menyediakan pustaka klien ber-autocomplete dan retry bawaan agar integrasi mitra cepat",
+              "mensimulasikan ribuan pengguna bersamaan guna mengukur batas RPS dan latensi p99"
             ],
-            "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "a": 3,
+            "explain": "Load Testing (k6/Artillery) berperan untuk mensimulasikan ribuan pengguna bersamaan guna mengukur batas RPS dan latensi p99."
           },
           {
             "type": "mc",
-            "q": "Arsitektur API Menengah #90: Header HTTP Content-Type: application/json memberitahu penerima bahwa:",
+            "q": "Apa fungsi utama dari `Negative & Edge-Case Testing` dalam topik Testing API: Unit, Integration & Contract (API)?",
             "options": [
-              "Format muatan data (payload) request atau response berupa dokumen JSON",
-              "Data berupa file gambar",
-              "Data berupa teks mentah",
-              "Data berupa HTML"
+              "menguji input kosong, tipe salah, token kedaluwarsa, dan akses lintas user (IDOR)",
+              "menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis",
+              "menerima permintaan tulis cepat ke antrean pesan lalu memprosesnya secara terkontrol di worker",
+              "memberikan performa baca kencang dan stabil pada skala data besar"
             ],
             "a": 0,
-            "explain": "Content-Type menentukan format serialisasi data payload."
+            "explain": "Negative & Edge-Case Testing berperan untuk menguji input kosong, tipe salah, token kedaluwarsa, dan akses lintas user (IDOR)."
           }
         ]
       },
@@ -10269,63 +10170,63 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #1: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Autentikasi), konsep atau sintaks yang berfungsi untuk memverifikasi kepemilikan resource pada setiap query agar user A tidak bisa membaca data user B adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Offset Pagination (?page=2&limit=20)",
+              "Field Validation Errors",
+              "Contract Drift Prevention",
+              "BOLA / IDOR Prevention"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "BOLA / IDOR Prevention digunakan untuk memverifikasi kepemilikan resource pada setiap query agar user A tidak bisa membaca data user B."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #2: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Autentikasi), konsep atau sintaks yang berfungsi untuk otorisasi berbasis peran (admin/editor) vs atribut dinamis (pemilik dokumen di departemen sama) adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "RBAC vs ABAC",
+              "Example Payloads",
+              "Accept & Content-Type",
+              "Cookie HttpOnly + SameSite"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "RBAC vs ABAC digunakan untuk otorisasi berbasis peran (admin/editor) vs atribut dinamis (pemilik dokumen di departemen sama)."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #3: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Autentikasi), konsep atau sintaks yang berfungsi untuk autentikasi sertifikat dua arah untuk komunikasi aman antar layanan backend internal adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Access Token vs Refresh Token",
+              "mTLS (Mutual TLS)",
+              "State Parameter CSRF",
+              "Webhook Push Model"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "mTLS (Mutual TLS) digunakan untuk autentikasi sertifikat dua arah untuk komunikasi aman antar layanan backend internal."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #4: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Autentikasi), konsep atau sintaks yang berfungsi untuk membatasi dampak kebocoran token dengan masa berlaku singkat dan cakupan aksi sempit adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Redis Atomic Rate Limiter",
+              "Cache-Control: private vs public",
+              "Short-Lived Scoped Tokens",
+              "Expand-Contract API"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Short-Lived Scoped Tokens digunakan untuk membatasi dampak kebocoran token dengan masa berlaku singkat dan cakupan aksi sempit."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #5: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Autentikasi), konsep atau sintaks yang berfungsi untuk tetap memverifikasi identitas panggilan antar microservice di dalam jaringan privat adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Deprecation & Sunset Header",
+              "Server-Sent Events (SSE)",
+              "RBAC vs ABAC",
+              "Zero-Trust Internal API"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Zero-Trust Internal API digunakan untuk tetap memverifikasi identitas panggilan antar microservice di dalam jaringan privat."
           }
         ]
       },
@@ -10395,1146 +10296,1146 @@ const CONTENT_SQL = [
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #6: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Praktik Terbaik), konsep atau sintaks yang berfungsi untuk memastikan retry klik tombol bayar tidak menciptakan dua transaksi penagihan adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "OpenID Connect (ID Token)",
+              "Per-User vs Per-IP Limit",
+              "Idempotency-Key untuk Transaksi",
+              "ETag & If-None-Match"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Idempotency-Key untuk Transaksi digunakan untuk memastikan retry klik tombol bayar tidak menciptakan dua transaksi penagihan."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #7: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Praktik Terbaik), konsep atau sintaks yang berfungsi untuk menetapkan batas waktu panggilan downstream dan hanya mengulang galat sementara (503/network) adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Webhook Idempotency (event_id)",
+              "Additive Changes Only",
+              "HTTP Range Requests (206)",
+              "Graceful Timeout & Retries"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Graceful Timeout & Retries digunakan untuk menetapkan batas waktu panggilan downstream dan hanya mengulang galat sementara (503/network)."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #8: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Praktik Terbaik), konsep atau sintaks yang berfungsi untuk memperkecil ukuran respons dengan memilih kolom yang benar-benar dipakai klien adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Payload Size & Field Selection",
+              "Max File Size Limit",
+              "Negative & Edge-Case Testing",
+              "Graceful Timeout & Retries"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Payload Size & Field Selection digunakan untuk memperkecil ukuran respons dengan memilih kolom yang benar-benar dipakai klien."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #9: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Praktik Terbaik), konsep atau sintaks yang berfungsi untuk memakai satu gaya penamaan (camelCase/snake_case) dan format waktu UTC di seluruh endpoint adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Idempotency-Key untuk Transaksi",
+              "Consistent Naming & Timestamps",
+              "tRPC End-to-End Type Safety",
+              "DDoS & WAF Layer"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Consistent Naming & Timestamps digunakan untuk memakai satu gaya penamaan (camelCase/snake_case) dan format waktu UTC di seluruh endpoint."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #10: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Praktik Terbaik), konsep atau sintaks yang berfungsi untuk menyediakan /health dan /ready untuk orkestrator dan load balancer adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Canary Routing di Gateway",
+              "W3C Traceparent Header",
+              "Health & Readiness Endpoints",
+              "Unrestricted Resource Consumption (API4)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Health & Readiness Endpoints digunakan untuk menyediakan /health dan /ready untuk orkestrator dan load balancer."
           }
         ]
       },
       {
         "id": "api-23",
         "level": "Advance",
-        "title": "API Lesson 23",
+        "title": "GraphQL vs REST vs gRPC",
         "exercises": [
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #11: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (GraphQL vs REST vs gRPC), konsep atau sintaks yang berfungsi untuk mengizinkan klien memilih tepat field yang dibutuhkan dalam satu query tanpa over-fetching adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Contract Testing (Pact/OpenAPI)",
+              "GraphQL Single Endpoint",
+              "Zero-Trust Internal API",
+              "gRPC + Protocol Buffers"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "GraphQL Single Endpoint digunakan untuk mengizinkan klien memilih tepat field yang dibutuhkan dalam satu query tanpa over-fetching."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #12: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (GraphQL vs REST vs gRPC), konsep atau sintaks yang berfungsi untuk komunikasi biner berkinerja sangat tinggi di atas HTTP/2 ideal untuk antar microservice internal adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "GraphQL Single Endpoint",
+              "Request Transformation",
+              "gRPC + Protocol Buffers",
+              "Fallback Cached Response"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "gRPC + Protocol Buffers digunakan untuk komunikasi biner berkinerja sangat tinggi di atas HTTP/2 ideal untuk antar microservice internal."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #13: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (GraphQL vs REST vs gRPC), konsep atau sintaks yang berfungsi untuk berbagi tipe TypeScript langsung antara server dan klien dalam satu monorepo adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Exponential Backoff + Jitter",
+              "Broken Object Level Authorization (API1)",
+              "Pub/Sub Backplane (Redis)",
+              "tRPC End-to-End Type Safety"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "tRPC End-to-End Type Safety digunakan untuk berbagi tipe TypeScript langsung antara server dan klien dalam satu monorepo."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #14: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (GraphQL vs REST vs gRPC), konsep atau sintaks yang berfungsi untuk menggabungkan banyak lookup database berulang menjadi satu batch query efisien adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "GraphQL N+1 & DataLoader",
+              "WebSocket Full-Duplex",
+              "Self-Service API Keys & Logs",
+              "Auth Aman + Anti-BOLA + Rate Limit"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "GraphQL N+1 & DataLoader digunakan untuk menggabungkan banyak lookup database berulang menjadi satu batch query efisien."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #15: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (GraphQL vs REST vs gRPC), konsep atau sintaks yang berfungsi untuk memakai REST untuk API publik/cacheable, gRPC untuk internal berlatensi rendah, GraphQL untuk UI kompleks adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Kontrak OpenAPI + Validasi Ketat",
+              "Pemilihan Protokol Tepat",
+              "JSON Payload",
+              "HEAD Method"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Pemilihan Protokol Tepat digunakan untuk memakai REST untuk API publik/cacheable, gRPC untuk internal berlatensi rendah, GraphQL untuk UI kompleks."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #16: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `GraphQL Single Endpoint` dalam topik GraphQL vs REST vs gRPC (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menandakan permintaan berhasil (200) atau sumber daya baru berhasil dibuat (201)",
+              "mengizinkan klien memilih tepat field yang dibutuhkan dalam satu query tanpa over-fetching",
+              "opsi fetch untuk menyertakan cookie HttpOnly pada permintaan lintas origin (butuh origin eksplisit, bukan *)",
+              "menyertakan nextCursor atau totalPages agar UI tahu kapan tombol \"Muat Lagi\" disembunyikan"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "GraphQL Single Endpoint berperan untuk mengizinkan klien memilih tepat field yang dibutuhkan dalam satu query tanpa over-fetching."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #17: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `gRPC + Protocol Buffers` dalam topik GraphQL vs REST vs gRPC (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "membatasi nilai limit maksimum (mis. 100) agar klien tidak meminta jutaan baris sekaligus",
+              "standar deskripsi kontrak endpoint, skema body, autentikasi, dan contoh respons API",
+              "komunikasi biner berkinerja sangat tinggi di atas HTTP/2 ideal untuk antar microservice internal",
+              "menandakan bentrok state seperti mendaftar email yang sudah dipakai atau konflik versi edit"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "gRPC + Protocol Buffers berperan untuk komunikasi biner berkinerja sangat tinggi di atas HTTP/2 ideal untuk antar microservice internal."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #18: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `tRPC End-to-End Type Safety` dalam topik GraphQL vs REST vs gRPC (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "memberi tahu klien untuk memakai salinan cache lokal karena ETag belum berubah",
+              "memberi tahu server bahwa klien mendukung kompresi respons agar transfer lebih cepat",
+              "alur otorisasi paling aman untuk aplikasi web SPA dan mobile modern",
+              "berbagi tipe TypeScript langsung antara server dan klien dalam satu monorepo"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "tRPC End-to-End Type Safety berperan untuk berbagi tipe TypeScript langsung antara server dan klien dalam satu monorepo."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #19: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `GraphQL N+1 & DataLoader` dalam topik GraphQL vs REST vs gRPC (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menggabungkan banyak lookup database berulang menjadi satu batch query efisien",
+              "mekanisme daftar blokir atau rotasi refresh token untuk mencabut akses saat user logout/diretas",
+              "menghitung permintaan akurat lintas batas menit tanpa celah lonjakan di pergantian jendela",
+              "mengulang pengiriman webhook gagal dengan jeda makin panjang (1m, 5m, 30m)"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "GraphQL N+1 & DataLoader berperan untuk menggabungkan banyak lookup database berulang menjadi satu batch query efisien."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #20: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Pemilihan Protokol Tepat` dalam topik GraphQL vs REST vs gRPC (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "segera membalas 200 OK lalu memproses payload di antrean latar belakang agar pengirim tidak timeout",
+              "memakai REST untuk API publik/cacheable, gRPC untuk internal berlatensi rendah, GraphQL untuk UI kompleks",
+              "menyajikan respons cache instan sambil menyegarkan salinan baru di belakang layar",
+              "memeriksa isi byte awal berkas alih-alih percaya ekstensi nama file demi keamanan"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Pemilihan Protokol Tepat berperan untuk memakai REST untuk API publik/cacheable, gRPC untuk internal berlatensi rendah, GraphQL untuk UI kompleks."
           }
         ]
       },
       {
         "id": "api-24",
         "level": "Advance",
-        "title": "API Lesson 24",
+        "title": "API Gateway & Reverse Proxy",
         "exercises": [
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #21: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (API Gateway & Reverse Proxy), konsep atau sintaks yang berfungsi untuk pintu masuk tunggal yang menangani autentikasi terpusat, rate limiting, routing, dan logging adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "API Gateway",
+              "PII Redaction di Logs",
+              "Short vs Long Polling",
+              "Changelog & Migration Guides"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "API Gateway digunakan untuk pintu masuk tunggal yang menangani autentikasi terpusat, rate limiting, routing, dan logging."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #22: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (API Gateway & Reverse Proxy), konsep atau sintaks yang berfungsi untuk mendekripsi HTTPS di lapisan edge/gateway agar layanan internal fokus pada logika bisnis adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Clear Pagination & Cursor Helpers",
+              "TLS Termination",
+              "Graceful Load Shedding",
+              "Endpoint & Base URL"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "TLS Termination digunakan untuk mendekripsi HTTPS di lapisan edge/gateway agar layanan internal fokus pada logika bisnis."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #23: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (API Gateway & Reverse Proxy), konsep atau sintaks yang berfungsi untuk menambahkan header identitas terverifikasi sebelum meneruskan request ke microservice hilir adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Client-Server Architecture",
+              "POST vs PUT vs PATCH",
+              "Request Transformation",
+              "Konsistensi Penamaan Plural"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Request Transformation digunakan untuk menambahkan header identitas terverifikasi sebelum meneruskan request ke microservice hilir."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #24: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (API Gateway & Reverse Proxy), konsep atau sintaks yang berfungsi untuk mengarahkan 5% trafik ke layanan versi baru untuk validasi produksi berisiko rendah adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Nested Resource Path",
+              "fetch(url, options)",
+              "400 Bad Request & 422 Unprocessable",
+              "Canary Routing di Gateway"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Canary Routing di Gateway digunakan untuk mengarahkan 5% trafik ke layanan versi baru untuk validasi produksi berisiko rendah."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #25: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (API Gateway & Reverse Proxy), konsep atau sintaks yang berfungsi untuk menyaring payload berbahaya dan banjir request sebelum mencapai server aplikasi adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "DDoS & WAF Layer",
+              "204 No Content",
+              "Access-Control-Max-Age",
+              "Problem Details (application/problem+json)"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "DDoS & WAF Layer digunakan untuk menyaring payload berbahaya dan banjir request sebelum mencapai server aplikasi."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #26: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `API Gateway` dalam topik API Gateway & Reverse Proxy (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "pintu masuk tunggal yang menangani autentikasi terpusat, rate limiting, routing, dan logging",
+              "header standar pengiriman token akses JWT atau OAuth2 pada setiap permintaan API",
+              "menyimpan hanya hash API key di database seperti password agar aman bila database bocor",
+              "mengizinkan lonjakan singkat (burst) sambil menjaga rata-rata laju permintaan tetap terkendali"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "API Gateway berperan untuk pintu masuk tunggal yang menangani autentikasi terpusat, rate limiting, routing, dan logging."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #27: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `TLS Termination` dalam topik API Gateway & Reverse Proxy (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "memverifikasi tanda tangan JWT menggunakan kunci publik penyedia identitas secara otomatis",
+              "mendekripsi HTTPS di lapisan edge/gateway agar layanan internal fokus pada logika bisnis",
+              "memeriksa tanda tangan kriptografis header webhook agar payload tidak bisa dipalsukan penyerang",
+              "memberi tahu CDN memisahkan salinan cache berdasarkan header tertentu seperti Accept-Language"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "TLS Termination berperan untuk mendekripsi HTTPS di lapisan edge/gateway agar layanan internal fokus pada logika bisnis."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #28: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Request Transformation` dalam topik API Gateway & Reverse Proxy (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "melarang penyimpanan respons sensitif (seperti saldo bank/token) di cache mana pun",
+              "mengubah struktur wajib atau makna status code hanya pada versi mayor baru",
+              "menambahkan header identitas terverifikasi sebelum meneruskan request ke microservice hilir",
+              "meniru respons layanan pihak ketiga secara deterministik agar pengujian cepat dan offline"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Request Transformation berperan untuk menambahkan header identitas terverifikasi sebelum meneruskan request ke microservice hilir."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #29: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Canary Routing di Gateway` dalam topik API Gateway & Reverse Proxy (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menguji siklus penuh routing, middleware, validasi, dan database memakai Supertest atau fetch lokal",
+              "autentikasi sertifikat dua arah untuk komunikasi aman antar layanan backend internal",
+              "menyediakan /health dan /ready untuk orkestrator dan load balancer",
+              "mengarahkan 5% trafik ke layanan versi baru untuk validasi produksi berisiko rendah"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Canary Routing di Gateway berperan untuk mengarahkan 5% trafik ke layanan versi baru untuk validasi produksi berisiko rendah."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #30: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `DDoS & WAF Layer` dalam topik API Gateway & Reverse Proxy (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menyaring payload berbahaya dan banjir request sebelum mencapai server aplikasi",
+              "memakai satu gaya penamaan (camelCase/snake_case) dan format waktu UTC di seluruh endpoint",
+              "pintu masuk tunggal yang menangani autentikasi terpusat, rate limiting, routing, dan logging",
+              "memisahkan pool thread/koneksi tiap dependensi agar gangguan satu vendor tidak melumpuhkan semua fitur"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "DDoS & WAF Layer berperan untuk menyaring payload berbahaya dan banjir request sebelum mencapai server aplikasi."
           }
         ]
       },
       {
         "id": "api-25",
         "level": "Advance",
-        "title": "API Lesson 25",
+        "title": "Resilience: Circuit Breaker & Bulkhead",
         "exercises": [
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #31: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Resilience: Circuit Breaker & Bulkhead), konsep atau sintaks yang berfungsi untuk memutus sementara panggilan ke layanan eksternal yang sedang rusak agar sistem tidak ikut macet adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Safe Method (GET/HEAD)",
+              "URL Encoding (encodeURIComponent)",
+              "Validasi Skema (Zod/Joi)",
+              "Circuit Breaker Pattern"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Circuit Breaker Pattern digunakan untuk memutus sementara panggilan ke layanan eksternal yang sedang rusak agar sistem tidak ikut macet."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #32: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Resilience: Circuit Breaker & Bulkhead), konsep atau sintaks yang berfungsi untuk menguji beberapa permintaan percobaan setelah jeda cooldown untuk melihat apakah layanan sudah pulih adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Half-Open State",
+              "Null vs Omitted Field",
+              "200 OK & 201 Created",
+              "credentials: \"include\""
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Half-Open State digunakan untuk menguji beberapa permintaan percobaan setelah jeda cooldown untuk melihat apakah layanan sudah pulih."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #33: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Resilience: Circuit Breaker & Bulkhead), konsep atau sintaks yang berfungsi untuk memisahkan pool thread/koneksi tiap dependensi agar gangguan satu vendor tidak melumpuhkan semua fitur adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Access-Control-Allow-Origin",
+              "Bulkhead Isolation",
+              "Max Limit Cap",
+              "OpenAPI Specification (YAML/JSON)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Bulkhead Isolation digunakan untuk memisahkan pool thread/koneksi tiap dependensi agar gangguan satu vendor tidak melumpuhkan semua fitur."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #34: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Resilience: Circuit Breaker & Bulkhead), konsep atau sintaks yang berfungsi untuk menambahkan variasi acak pada jeda retry agar ribuan klien tidak menyerang server bersamaan adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Request ID di Error",
+              "304 Not Modified",
+              "Exponential Backoff + Jitter",
+              "Accept-Encoding: br, gzip"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Exponential Backoff + Jitter digunakan untuk menambahkan variasi acak pada jeda retry agar ribuan klien tidak menyerang server bersamaan."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #35: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Resilience: Circuit Breaker & Bulkhead), konsep atau sintaks yang berfungsi untuk mengembalikan data terakhir yang diketahui sehat saat layanan rekomendasi sedang turun adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "multipart/form-data",
+              "Token Revocation",
+              "Sliding Window Counter",
+              "Fallback Cached Response"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Fallback Cached Response digunakan untuk mengembalikan data terakhir yang diketahui sehat saat layanan rekomendasi sedang turun."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #36: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Circuit Breaker Pattern` dalam topik Resilience: Circuit Breaker & Bulkhead (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "memberi peringatan terstandar tanggal penghentian endpoint lama kepada konsumen API",
+              "mendorong pembaruan teks/notifikasi satu arah secara streaming melalui koneksi HTTP standar",
+              "otorisasi berbasis peran (admin/editor) vs atribut dinamis (pemilik dokumen di departemen sama)",
+              "memutus sementara panggilan ke layanan eksternal yang sedang rusak agar sistem tidak ikut macet"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Circuit Breaker Pattern berperan untuk memutus sementara panggilan ke layanan eksternal yang sedang rusak agar sistem tidak ikut macet."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #37: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Half-Open State` dalam topik Resilience: Circuit Breaker & Bulkhead (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menguji beberapa permintaan percobaan setelah jeda cooldown untuk melihat apakah layanan sudah pulih",
+              "memverifikasi kepemilikan resource pada setiap query agar user A tidak bisa membaca data user B",
+              "memperkecil ukuran respons dengan memilih kolom yang benar-benar dipakai klien",
+              "memakai REST untuk API publik/cacheable, gRPC untuk internal berlatensi rendah, GraphQL untuk UI kompleks"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Half-Open State berperan untuk menguji beberapa permintaan percobaan setelah jeda cooldown untuk melihat apakah layanan sudah pulih."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #38: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Bulkhead Isolation` dalam topik Resilience: Circuit Breaker & Bulkhead (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menggabungkan banyak lookup database berulang menjadi satu batch query efisien",
+              "memisahkan pool thread/koneksi tiap dependensi agar gangguan satu vendor tidak melumpuhkan semua fitur",
+              "memutus sementara panggilan ke layanan eksternal yang sedang rusak agar sistem tidak ikut macet",
+              "mencatat method, path, status, durasi, dan userId dalam format JSON yang mudah di-query"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Bulkhead Isolation berperan untuk memisahkan pool thread/koneksi tiap dependensi agar gangguan satu vendor tidak melumpuhkan semua fitur."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #39: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Exponential Backoff + Jitter` dalam topik Resilience: Circuit Breaker & Bulkhead (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "memantau tiga indikator utama API: Rate (RPS), Errors (% 5xx), dan Duration (latensi p95/p99)",
+              "mencegah server mengambil URL internal (169.254.169.254) saat memproses tautan kiriman user",
+              "menambahkan variasi acak pada jeda retry agar ribuan klien tidak menyerang server bersamaan",
+              "menyediakan pustaka klien ber-autocomplete dan retry bawaan agar integrasi mitra cepat"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Exponential Backoff + Jitter berperan untuk menambahkan variasi acak pada jeda retry agar ribuan klien tidak menyerang server bersamaan."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #40: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Fallback Cached Response` dalam topik Resilience: Circuit Breaker & Bulkhead (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis",
+              "menerima permintaan tulis cepat ke antrean pesan lalu memprosesnya secara terkontrol di worker",
+              "memberikan performa baca kencang dan stabil pada skala data besar",
+              "mengembalikan data terakhir yang diketahui sehat saat layanan rekomendasi sedang turun"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Fallback Cached Response berperan untuk mengembalikan data terakhir yang diketahui sehat saat layanan rekomendasi sedang turun."
           }
         ]
       },
       {
         "id": "api-26",
         "level": "Advance",
-        "title": "API Lesson 26",
+        "title": "Observabilitas API & Distributed Tracing",
         "exercises": [
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #41: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Observabilitas API & Distributed Tracing), konsep atau sintaks yang berfungsi untuk meneruskan ID jejak terdistribusi melintasi gateway dan seluruh microservice terkait adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Cursor Pagination (?after=cursor)",
+              "Sembunyikan Stack Trace",
+              "W3C Traceparent Header",
+              "301 vs 302 vs 307 Redirect"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "W3C Traceparent Header digunakan untuk meneruskan ID jejak terdistribusi melintasi gateway dan seluruh microservice terkait."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #42: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Observabilitas API & Distributed Tracing), konsep atau sintaks yang berfungsi untuk memantau tiga indikator utama API: Rate (RPS), Errors (% 5xx), dan Duration (latensi p95/p99) adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Contract Drift Prevention",
+              "Authorization: Bearer <token>",
+              "API Key Hashing",
+              "RED Metrics"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "RED Metrics digunakan untuk memantau tiga indikator utama API: Rate (RPS), Errors (% 5xx), dan Duration (latensi p95/p99)."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #43: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Observabilitas API & Distributed Tracing), konsep atau sintaks yang berfungsi untuk mencatat method, path, status, durasi, dan userId dalam format JSON yang mudah di-query adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Structured Request Logging",
+              "Cookie HttpOnly + SameSite",
+              "JWKS Public Key Verification",
+              "HMAC Signature Verification"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Structured Request Logging digunakan untuk mencatat method, path, status, durasi, dan userId dalam format JSON yang mudah di-query."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #44: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Observabilitas API & Distributed Tracing), konsep atau sintaks yang berfungsi untuk menghapus token Authorization, nomor kartu, dan kata sandi sebelum menulis log adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Webhook Push Model",
+              "PII Redaction di Logs",
+              "Cache-Control: no-store",
+              "Breaking Change Policy"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "PII Redaction di Logs digunakan untuk menghapus token Authorization, nomor kartu, dan kata sandi sebelum menulis log."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #45: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Observabilitas API & Distributed Tracing), konsep atau sintaks yang berfungsi untuk memberi peringatan dini saat tingkat galat menggerus anggaran keandalan layanan adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Expand-Contract API",
+              "Integration Test HTTP",
+              "SLO & Alerting Berbasis Burn Rate",
+              "mTLS (Mutual TLS)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "SLO & Alerting Berbasis Burn Rate digunakan untuk memberi peringatan dini saat tingkat galat menggerus anggaran keandalan layanan."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #46: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `W3C Traceparent Header` dalam topik Observabilitas API & Distributed Tracing (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "mengarahkan 5% trafik ke layanan versi baru untuk validasi produksi berisiko rendah",
+              "serangan yang menghabiskan CPU/RAM melalui limit terlalu besar atau query bersarang ekstrem",
+              "meneruskan ID jejak terdistribusi melintasi gateway dan seluruh microservice terkait",
+              "menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "W3C Traceparent Header berperan untuk meneruskan ID jejak terdistribusi melintasi gateway dan seluruh microservice terkait."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #47: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `RED Metrics` dalam topik Observabilitas API & Distributed Tracing (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "kerentanan saat body JSON langsung diteruskan ke model DB sehingga attacker bisa menyisipkan role: \"admin\"",
+              "menyelaraskan pesan WebSocket lintas banyak server backend di belakang load balancer",
+              "menyajikan respons publik ber-cache dari PoP edge terdekat demi TTFB sub-50ms",
+              "memantau tiga indikator utama API: Rate (RPS), Errors (% 5xx), dan Duration (latensi p95/p99)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "RED Metrics berperan untuk memantau tiga indikator utama API: Rate (RPS), Errors (% 5xx), dan Duration (latensi p95/p99)."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #48: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Structured Request Logging` dalam topik Observabilitas API & Distributed Tracing (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "mencatat method, path, status, durasi, dan userId dalam format JSON yang mudah di-query",
+              "memudahkan developer membuat kunci uji dan melihat log permintaan mereka di portal",
+              "melindungi data pengguna dari akses tak sah dan penyalahgunaan trafik",
+              "kesepakatan format request, respons, dan kode galat antara tim frontend dan backend"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Structured Request Logging berperan untuk mencatat method, path, status, durasi, dan userId dalam format JSON yang mudah di-query."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #49: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `PII Redaction di Logs` dalam topik Observabilitas API & Distributed Tracing (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "format pertukaran data teks ringan berbasis pasangan kunci-nilai yang didukung semua bahasa",
+              "menghapus token Authorization, nomor kartu, dan kata sandi sebelum menulis log",
+              "meminta hanya header respons tanpa body untuk mengecek ketersediaan atau ukuran file",
+              "format standar internasional tanggal/waktu (2026-12-04T02:00:00Z) pada payload API"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "PII Redaction di Logs berperan untuk menghapus token Authorization, nomor kartu, dan kata sandi sebelum menulis log."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #50: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `SLO & Alerting Berbasis Burn Rate` dalam topik Observabilitas API & Distributed Tracing (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "mengonversi teks JSON menjadi objek JavaScript dan sebaliknya",
+              "header wajib saat mengirim body JSON agar server tahu cara mem-parsing-nya",
+              "memberi peringatan dini saat tingkat galat menggerus anggaran keandalan layanan",
+              "menandakan batas rate limit terlampaui (429) atau layanan sementara penuh/perawatan (503)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "SLO & Alerting Berbasis Burn Rate berperan untuk memberi peringatan dini saat tingkat galat menggerus anggaran keandalan layanan."
           }
         ]
       },
       {
         "id": "api-27",
         "level": "Advance",
-        "title": "API Lesson 27",
+        "title": "OWASP API Security Top 10",
         "exercises": [
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #51: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (OWASP API Security Top 10), konsep atau sintaks yang berfungsi untuk celah paling sering di mana endpoint tidak mengecek apakah objek milik pengguna yang login adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "OAuth Scopes",
+              "Broken Object Level Authorization (API1)",
+              "Redis Atomic Rate Limiter",
+              "Cache-Control: private vs public"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Broken Object Level Authorization (API1) digunakan untuk celah paling sering di mana endpoint tidak mengecek apakah objek milik pengguna yang login."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #52: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (OWASP API Security Top 10), konsep atau sintaks yang berfungsi untuk kerentanan saat body JSON langsung diteruskan ke model DB sehingga attacker bisa menyisipkan role: \"admin\" adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "ETag & If-None-Match",
+              "Deprecation & Sunset Header",
+              "Mass Assignment (API3)",
+              "Server-Sent Events (SSE)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Mass Assignment (API3) digunakan untuk kerentanan saat body JSON langsung diteruskan ke model DB sehingga attacker bisa menyisipkan role: \"admin\"."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #53: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (OWASP API Security Top 10), konsep atau sintaks yang berfungsi untuk serangan yang menghabiskan CPU/RAM melalui limit terlalu besar atau query bersarang ekstrem adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "HTTP Range Requests (206)",
+              "BOLA / IDOR Prevention",
+              "Payload Size & Field Selection",
+              "Unrestricted Resource Consumption (API4)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Unrestricted Resource Consumption (API4) digunakan untuk serangan yang menghabiskan CPU/RAM melalui limit terlalu besar atau query bersarang ekstrem."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #54: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (OWASP API Security Top 10), konsep atau sintaks yang berfungsi untuk mencegah server mengambil URL internal (169.254.169.254) saat memproses tautan kiriman user adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "SSRF (Server-Side Request Forgery)",
+              "Graceful Timeout & Retries",
+              "GraphQL N+1 & DataLoader",
+              "Circuit Breaker Pattern"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "SSRF (Server-Side Request Forgery) digunakan untuk mencegah server mengambil URL internal (169.254.169.254) saat memproses tautan kiriman user."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #55: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (OWASP API Security Top 10), konsep atau sintaks yang berfungsi untuk mematikan endpoint lama tak terawat yang sering luput dari tambalan keamanan adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "DDoS & WAF Layer",
+              "Inventory & Shadow APIs",
+              "RED Metrics",
+              "SSRF (Server-Side Request Forgery)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Inventory & Shadow APIs digunakan untuk mematikan endpoint lama tak terawat yang sering luput dari tambalan keamanan."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #56: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Broken Object Level Authorization (API1)` dalam topik OWASP API Security Top 10 (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menolak permintaan berprioritas rendah dengan 503 saat beban puncak demi menyelamatkan fitur inti",
+              "celah paling sering di mana endpoint tidak mengecek apakah objek milik pengguna yang login",
+              "alamat spesifik sumber daya pada server seperti https://api.contoh.com/v1/users",
+              "metode yang dipakai browser mengecek izin CORS sebelum mengirim request lintas origin"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Broken Object Level Authorization (API1) berperan untuk celah paling sering di mana endpoint tidak mengecek apakah objek milik pengguna yang login."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #57: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Mass Assignment (API3)` dalam topik OWASP API Security Top 10 (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "POST membuat data baru, PUT mengganti utuh, dan PATCH mengubah sebagian field saja",
+              "memakai kata benda jamak huruf kecil (/products) agar endpoint intuitif",
+              "kerentanan saat body JSON langsung diteruskan ke model DB sehingga attacker bisa menyisipkan role: \"admin\"",
+              "membaca dan mengurai body respons HTTP sebagai Promise objek JSON"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Mass Assignment (API3) berperan untuk kerentanan saat body JSON langsung diteruskan ke model DB sehingga attacker bisa menyisipkan role: \"admin\"."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #58: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Unrestricted Resource Consumption (API4)` dalam topik OWASP API Security Top 10 (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "API standar browser & Node.js untuk mengirim permintaan HTTP asinkron",
+              "menandakan kesalahan format permintaan atau validasi input dari sisi klien",
+              "meneruskan panggilan ke API pihak ketiga lewat server sendiri guna menghindari CORS dan menyembunyikan API key",
+              "serangan yang menghabiskan CPU/RAM melalui limit terlalu besar atau query bersarang ekstrem"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Unrestricted Resource Consumption (API4) berperan untuk serangan yang menghabiskan CPU/RAM melalui limit terlalu besar atau query bersarang ekstrem."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #59: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `SSRF (Server-Side Request Forgery)` dalam topik OWASP API Security Top 10 (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "mencegah server mengambil URL internal (169.254.169.254) saat memproses tautan kiriman user",
+              "meng-cache hasil preflight OPTIONS di browser agar tidak mengirim dua request tiap panggilan",
+              "format standar industri berisi type, title, status, detail, dan instance untuk error API",
+              "menghasilkan tipe TypeScript klien otomatis dari berkas OpenAPI agar bebas salah ketik"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "SSRF (Server-Side Request Forgery) berperan untuk mencegah server mengambil URL internal (169.254.169.254) saat memproses tautan kiriman user."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #60: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Inventory & Shadow APIs` dalam topik OWASP API Security Top 10 (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "antarmuka web otomatis tempat pengembang bisa mencoba endpoint langsung dari browser",
+              "mematikan endpoint lama tak terawat yang sering luput dari tambalan keamanan",
+              "galat pada lapisan reverse proxy ketika server backend hulu gagal atau terlalu lambat menjawab",
+              "token terstruktur bertanda tangan kriptografis untuk autentikasi stateless"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Inventory & Shadow APIs berperan untuk mematikan endpoint lama tak terawat yang sering luput dari tambalan keamanan."
           }
         ]
       },
       {
         "id": "api-28",
         "level": "Advance",
-        "title": "API Lesson 28",
+        "title": "Real-Time API: WebSocket, SSE & Polling",
         "exercises": [
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #61: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Real-Time API: WebSocket, SSE & Polling), konsep atau sintaks yang berfungsi untuk klien meminta ulang berkala; sederhana namun boros overhead dibanding koneksi persisten adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Short vs Long Polling",
+              "Load Testing (k6/Artillery)",
+              "Idempotency-Key untuk Transaksi",
+              "tRPC End-to-End Type Safety"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Short vs Long Polling digunakan untuk klien meminta ulang berkala; sederhana namun boros overhead dibanding koneksi persisten."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #62: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Real-Time API: WebSocket, SSE & Polling), konsep atau sintaks yang berfungsi untuk koneksi HTTP satu arah dari server ke klien dengan auto-reconnect bawaan — ideal untuk notifikasi & AI adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "gRPC + Protocol Buffers",
+              "Server-Sent Events (SSE)",
+              "Canary Routing di Gateway",
+              "W3C Traceparent Header"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Server-Sent Events (SSE) digunakan untuk koneksi HTTP satu arah dari server ke klien dengan auto-reconnect bawaan — ideal untuk notifikasi & AI."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #63: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Real-Time API: WebSocket, SSE & Polling), konsep atau sintaks yang berfungsi untuk komunikasi dua arah berlatensi sangat rendah untuk chat, game, dan kolaborasi dokumen adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Fallback Cached Response",
+              "Mass Assignment (API3)",
+              "WebSocket Full-Duplex",
+              "Backpressure & Heartbeat"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "WebSocket Full-Duplex digunakan untuk komunikasi dua arah berlatensi sangat rendah untuk chat, game, dan kolaborasi dokumen."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #64: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Real-Time API: WebSocket, SSE & Polling), konsep atau sintaks yang berfungsi untuk menyelaraskan pesan WebSocket lintas banyak server backend di belakang load balancer adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Edge Caching API Read",
+              "Idempotency + Circuit Breaker",
+              "Stateless Request",
+              "Pub/Sub Backplane (Redis)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Pub/Sub Backplane (Redis) digunakan untuk menyelaraskan pesan WebSocket lintas banyak server backend di belakang load balancer."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #65: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Real-Time API: WebSocket, SSE & Polling), konsep atau sintaks yang berfungsi untuk menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Backpressure & Heartbeat",
+              "Auth Aman + Anti-BOLA + Rate Limit",
+              "API Contract",
+              "Path Parameter (/users/:id)"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Backpressure & Heartbeat digunakan untuk menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #66: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Short vs Long Polling` dalam topik Real-Time API: WebSocket, SSE & Polling (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "klien meminta ulang berkala; sederhana namun boros overhead dibanding koneksi persisten",
+              "menandakan permintaan berhasil (200) atau sumber daya baru berhasil dibuat (201)",
+              "opsi fetch untuk menyertakan cookie HttpOnly pada permintaan lintas origin (butuh origin eksplisit, bukan *)",
+              "menyertakan nextCursor atau totalPages agar UI tahu kapan tombol \"Muat Lagi\" disembunyikan"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Short vs Long Polling berperan untuk klien meminta ulang berkala; sederhana namun boros overhead dibanding koneksi persisten."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #67: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Server-Sent Events (SSE)` dalam topik Real-Time API: WebSocket, SSE & Polling (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "membatasi nilai limit maksimum (mis. 100) agar klien tidak meminta jutaan baris sekaligus",
+              "koneksi HTTP satu arah dari server ke klien dengan auto-reconnect bawaan — ideal untuk notifikasi & AI",
+              "standar deskripsi kontrak endpoint, skema body, autentikasi, dan contoh respons API",
+              "menandakan bentrok state seperti mendaftar email yang sudah dipakai atau konflik versi edit"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Server-Sent Events (SSE) berperan untuk koneksi HTTP satu arah dari server ke klien dengan auto-reconnect bawaan — ideal untuk notifikasi & AI."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #68: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `WebSocket Full-Duplex` dalam topik Real-Time API: WebSocket, SSE & Polling (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "memberi tahu klien untuk memakai salinan cache lokal karena ETag belum berubah",
+              "memberi tahu server bahwa klien mendukung kompresi respons agar transfer lebih cepat",
+              "komunikasi dua arah berlatensi sangat rendah untuk chat, game, dan kolaborasi dokumen",
+              "alur otorisasi paling aman untuk aplikasi web SPA dan mobile modern"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "WebSocket Full-Duplex berperan untuk komunikasi dua arah berlatensi sangat rendah untuk chat, game, dan kolaborasi dokumen."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #69: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Pub/Sub Backplane (Redis)` dalam topik Real-Time API: WebSocket, SSE & Polling (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "mekanisme daftar blokir atau rotasi refresh token untuk mencabut akses saat user logout/diretas",
+              "menghitung permintaan akurat lintas batas menit tanpa celah lonjakan di pergantian jendela",
+              "mengulang pengiriman webhook gagal dengan jeda makin panjang (1m, 5m, 30m)",
+              "menyelaraskan pesan WebSocket lintas banyak server backend di belakang load balancer"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Pub/Sub Backplane (Redis) berperan untuk menyelaraskan pesan WebSocket lintas banyak server backend di belakang load balancer."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #70: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Backpressure & Heartbeat` dalam topik Real-Time API: WebSocket, SSE & Polling (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis",
+              "segera membalas 200 OK lalu memproses payload di antrean latar belakang agar pengirim tidak timeout",
+              "menyajikan respons cache instan sambil menyegarkan salinan baru di belakang layar",
+              "memeriksa isi byte awal berkas alih-alih percaya ekstensi nama file demi keamanan"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Backpressure & Heartbeat berperan untuk menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis."
           }
         ]
       },
       {
         "id": "api-29",
         "level": "Advance",
-        "title": "API Lesson 29",
+        "title": "Desain SDK & Developer Experience (DX)",
         "exercises": [
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #71: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Desain SDK & Developer Experience (DX)), konsep atau sintaks yang berfungsi untuk menyediakan pustaka klien ber-autocomplete dan retry bawaan agar integrasi mitra cepat adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "SLO & Alerting Berbasis Burn Rate",
+              "WebSocket Full-Duplex",
+              "Self-Service API Keys & Logs",
+              "Typed Client SDK"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Typed Client SDK digunakan untuk menyediakan pustaka klien ber-autocomplete dan retry bawaan agar integrasi mitra cepat."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #72: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Desain SDK & Developer Experience (DX)), konsep atau sintaks yang berfungsi untuk menyediakan lingkungan uji terpisah dengan kartu/data simulasi agar developer aman bereksperimen adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Sandbox Environment",
+              "Changelog & Migration Guides",
+              "Kontrak OpenAPI + Validasi Ketat",
+              "JSON Payload"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Sandbox Environment digunakan untuk menyediakan lingkungan uji terpisah dengan kartu/data simulasi agar developer aman bereksperimen."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #73: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Desain SDK & Developer Experience (DX)), konsep atau sintaks yang berfungsi untuk menyediakan async iterator di SDK untuk menelusuri seluruh halaman data tanpa boilerplate adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Endpoint & Base URL",
+              "Clear Pagination & Cursor Helpers",
+              "OPTIONS Preflight",
+              "JSON.parse() & JSON.stringify()"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Clear Pagination & Cursor Helpers digunakan untuk menyediakan async iterator di SDK untuk menelusuri seluruh halaman data tanpa boilerplate."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #74: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Desain SDK & Developer Experience (DX)), konsep atau sintaks yang berfungsi untuk mendokumentasikan setiap pembaruan API secara jelas bagi pengembang eksternal adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Konsistensi Penamaan Plural",
+              "res.json()",
+              "Changelog & Migration Guides",
+              "401 Unauthorized vs 403 Forbidden"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Changelog & Migration Guides digunakan untuk mendokumentasikan setiap pembaruan API secara jelas bagi pengembang eksternal."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #75: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Desain SDK & Developer Experience (DX)), konsep atau sintaks yang berfungsi untuk memudahkan developer membuat kunci uji dan melihat log permintaan mereka di portal adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "400 Bad Request & 422 Unprocessable",
+              "Proxy Backend (BFF)",
+              "Machine-Readable Error Code",
+              "Self-Service API Keys & Logs"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Self-Service API Keys & Logs digunakan untuk memudahkan developer membuat kunci uji dan melihat log permintaan mereka di portal."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #76: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Typed Client SDK` dalam topik Desain SDK & Developer Experience (DX) (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "header standar pengiriman token akses JWT atau OAuth2 pada setiap permintaan API",
+              "menyimpan hanya hash API key di database seperti password agar aman bila database bocor",
+              "mengizinkan lonjakan singkat (burst) sambil menjaga rata-rata laju permintaan tetap terkendali",
+              "menyediakan pustaka klien ber-autocomplete dan retry bawaan agar integrasi mitra cepat"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Typed Client SDK berperan untuk menyediakan pustaka klien ber-autocomplete dan retry bawaan agar integrasi mitra cepat."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #77: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Sandbox Environment` dalam topik Desain SDK & Developer Experience (DX) (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menyediakan lingkungan uji terpisah dengan kartu/data simulasi agar developer aman bereksperimen",
+              "memverifikasi tanda tangan JWT menggunakan kunci publik penyedia identitas secara otomatis",
+              "memeriksa tanda tangan kriptografis header webhook agar payload tidak bisa dipalsukan penyerang",
+              "memberi tahu CDN memisahkan salinan cache berdasarkan header tertentu seperti Accept-Language"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Sandbox Environment berperan untuk menyediakan lingkungan uji terpisah dengan kartu/data simulasi agar developer aman bereksperimen."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #78: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Clear Pagination & Cursor Helpers` dalam topik Desain SDK & Developer Experience (DX) (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "melarang penyimpanan respons sensitif (seperti saldo bank/token) di cache mana pun",
+              "menyediakan async iterator di SDK untuk menelusuri seluruh halaman data tanpa boilerplate",
+              "mengubah struktur wajib atau makna status code hanya pada versi mayor baru",
+              "meniru respons layanan pihak ketiga secara deterministik agar pengujian cepat dan offline"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Clear Pagination & Cursor Helpers berperan untuk menyediakan async iterator di SDK untuk menelusuri seluruh halaman data tanpa boilerplate."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #79: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Changelog & Migration Guides` dalam topik Desain SDK & Developer Experience (DX) (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menguji siklus penuh routing, middleware, validasi, dan database memakai Supertest atau fetch lokal",
+              "autentikasi sertifikat dua arah untuk komunikasi aman antar layanan backend internal",
+              "mendokumentasikan setiap pembaruan API secara jelas bagi pengembang eksternal",
+              "menyediakan /health dan /ready untuk orkestrator dan load balancer"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Changelog & Migration Guides berperan untuk mendokumentasikan setiap pembaruan API secara jelas bagi pengembang eksternal."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #80: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Self-Service API Keys & Logs` dalam topik Desain SDK & Developer Experience (DX) (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "memakai satu gaya penamaan (camelCase/snake_case) dan format waktu UTC di seluruh endpoint",
+              "pintu masuk tunggal yang menangani autentikasi terpusat, rate limiting, routing, dan logging",
+              "memisahkan pool thread/koneksi tiap dependensi agar gangguan satu vendor tidak melumpuhkan semua fitur",
+              "memudahkan developer membuat kunci uji dan melihat log permintaan mereka di portal"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Self-Service API Keys & Logs berperan untuk memudahkan developer membuat kunci uji dan melihat log permintaan mereka di portal."
           }
         ]
       },
       {
         "id": "api-30",
         "level": "Advance",
-        "title": "API Lesson 30",
+        "title": "Skalabilitas API Global & Edge",
         "exercises": [
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #81: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Skalabilitas API Global & Edge), konsep atau sintaks yang berfungsi untuk menyajikan respons publik ber-cache dari PoP edge terdekat demi TTFB sub-50ms adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Idempotent Method (PUT/DELETE)",
+              "Nested Resource Path",
+              "Edge Caching API Read",
+              "fetch(url, options)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Edge Caching API Read digunakan untuk menyajikan respons publik ber-cache dari PoP edge terdekat demi TTFB sub-50ms."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #82: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Skalabilitas API Global & Edge), konsep atau sintaks yang berfungsi untuk menerima permintaan tulis cepat ke antrean pesan lalu memprosesnya secara terkontrol di worker adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Validasi Skema (Zod/Joi)",
+              "204 No Content",
+              "Access-Control-Max-Age",
+              "Async Write Queue"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Async Write Queue digunakan untuk menerima permintaan tulis cepat ke antrean pesan lalu memprosesnya secara terkontrol di worker."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #83: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Skalabilitas API Global & Edge), konsep atau sintaks yang berfungsi untuk memisahkan endpoint laporan baca ke Read Replica agar transaksi inti tetap kencang adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Database Read/Write Splitting",
+              "credentials: \"include\"",
+              "Metadata Paginasi",
+              "Interactive Docs (Swagger/Scalar)"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Database Read/Write Splitting digunakan untuk memisahkan endpoint laporan baca ke Read Replica agar transaksi inti tetap kencang."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #84: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Skalabilitas API Global & Edge), konsep atau sintaks yang berfungsi untuk mengaktifkan Brotli dan QUIC untuk mempercepat API pada jaringan seluler lambat adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "OpenAPI Specification (YAML/JSON)",
+              "Compression & HTTP/3",
+              "409 Conflict",
+              "Custom Headers & Idempotency-Key"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Compression & HTTP/3 digunakan untuk mengaktifkan Brotli dan QUIC untuk mempercepat API pada jaringan seluler lambat."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #85: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Skalabilitas API Global & Edge), konsep atau sintaks yang berfungsi untuk menolak permintaan berprioritas rendah dengan 503 saat beban puncak demi menyelamatkan fitur inti adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Accept-Encoding: br, gzip",
+              "OAuth 2.0 Authorization Code + PKCE",
+              "Graceful Load Shedding",
+              "Retry-After Header"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Graceful Load Shedding digunakan untuk menolak permintaan berprioritas rendah dengan 503 saat beban puncak demi menyelamatkan fitur inti."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #86: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Edge Caching API Read` dalam topik Skalabilitas API Global & Edge (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "memberi peringatan terstandar tanggal penghentian endpoint lama kepada konsumen API",
+              "mendorong pembaruan teks/notifikasi satu arah secara streaming melalui koneksi HTTP standar",
+              "menyajikan respons publik ber-cache dari PoP edge terdekat demi TTFB sub-50ms",
+              "otorisasi berbasis peran (admin/editor) vs atribut dinamis (pemilik dokumen di departemen sama)"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Edge Caching API Read berperan untuk menyajikan respons publik ber-cache dari PoP edge terdekat demi TTFB sub-50ms."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #87: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Async Write Queue` dalam topik Skalabilitas API Global & Edge (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "memverifikasi kepemilikan resource pada setiap query agar user A tidak bisa membaca data user B",
+              "memperkecil ukuran respons dengan memilih kolom yang benar-benar dipakai klien",
+              "memakai REST untuk API publik/cacheable, gRPC untuk internal berlatensi rendah, GraphQL untuk UI kompleks",
+              "menerima permintaan tulis cepat ke antrean pesan lalu memprosesnya secara terkontrol di worker"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Async Write Queue berperan untuk menerima permintaan tulis cepat ke antrean pesan lalu memprosesnya secara terkontrol di worker."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #88: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Database Read/Write Splitting` dalam topik Skalabilitas API Global & Edge (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "memisahkan endpoint laporan baca ke Read Replica agar transaksi inti tetap kencang",
+              "menggabungkan banyak lookup database berulang menjadi satu batch query efisien",
+              "memutus sementara panggilan ke layanan eksternal yang sedang rusak agar sistem tidak ikut macet",
+              "mencatat method, path, status, durasi, dan userId dalam format JSON yang mudah di-query"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Database Read/Write Splitting berperan untuk memisahkan endpoint laporan baca ke Read Replica agar transaksi inti tetap kencang."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #89: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Compression & HTTP/3` dalam topik Skalabilitas API Global & Edge (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "memantau tiga indikator utama API: Rate (RPS), Errors (% 5xx), dan Duration (latensi p95/p99)",
+              "mengaktifkan Brotli dan QUIC untuk mempercepat API pada jaringan seluler lambat",
+              "mencegah server mengambil URL internal (169.254.169.254) saat memproses tautan kiriman user",
+              "menyediakan pustaka klien ber-autocomplete dan retry bawaan agar integrasi mitra cepat"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Compression & HTTP/3 berperan untuk mengaktifkan Brotli dan QUIC untuk mempercepat API pada jaringan seluler lambat."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #90: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Apa fungsi utama dari `Graceful Load Shedding` dalam topik Skalabilitas API Global & Edge (API)?",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "menjaga stabilitas koneksi real-time dan memutus klien mati secara otomatis",
+              "menerima permintaan tulis cepat ke antrean pesan lalu memprosesnya secara terkontrol di worker",
+              "menolak permintaan berprioritas rendah dengan 503 saat beban puncak demi menyelamatkan fitur inti",
+              "memberikan performa baca kencang dan stabil pada skala data besar"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Graceful Load Shedding berperan untuk menolak permintaan berprioritas rendah dengan 503 saat beban puncak demi menyelamatkan fitur inti."
           }
         ]
       },
       {
         "id": "api-31",
         "level": "Advance",
-        "title": "API Lesson 31",
+        "title": "Master Review API",
         "exercises": [
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #91: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Master Review API), konsep atau sintaks yang berfungsi untuk menjaga kejelasan antarmuka dan menolak data cacat sejak gerbang masuk adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Whitelist Kolom Sort",
+              "Kontrak OpenAPI + Validasi Ketat",
+              "Request ID di Error",
+              "304 Not Modified"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "Kontrak OpenAPI + Validasi Ketat digunakan untuk menjaga kejelasan antarmuka dan menolak data cacat sejak gerbang masuk."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #92: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Master Review API), konsep atau sintaks yang berfungsi untuk melindungi data pengguna dari akses tak sah dan penyalahgunaan trafik adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "301 vs 302 vs 307 Redirect",
+              "multipart/form-data",
+              "Auth Aman + Anti-BOLA + Rate Limit",
+              "Token Revocation"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 2,
+            "explain": "Auth Aman + Anti-BOLA + Rate Limit digunakan untuk melindungi data pengguna dari akses tak sah dan penyalahgunaan trafik."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #93: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Master Review API), konsep atau sintaks yang berfungsi untuk menjamin keandalan transaksi di tengah jaringan yang tidak sempurna adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "API Key Hashing",
+              "Token Bucket Algorithm",
+              "Fast 2xx Acknowledge",
+              "Idempotency + Circuit Breaker"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 3,
+            "explain": "Idempotency + Circuit Breaker digunakan untuk menjamin keandalan transaksi di tengah jaringan yang tidak sempurna."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #94: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Master Review API), konsep atau sintaks yang berfungsi untuk memberikan performa baca kencang dan stabil pada skala data besar adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Caching ETag + Cursor Pagination",
+              "HMAC Signature Verification",
+              "Vary Header",
+              "Presigned URL Direct Upload"
             ],
             "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "explain": "Caching ETag + Cursor Pagination digunakan untuk memberikan performa baca kencang dan stabil pada skala data besar."
           },
           {
             "type": "mc",
-            "q": "Keamanan & Skalabilitas API Advance #95: Mekanisme Rate Limiting pada API Gateway berguna untuk:",
+            "q": "Pada API (Master Review API), konsep atau sintaks yang berfungsi untuk memudahkan pemantauan SLA dan investigasi cepat saat terjadi gangguan produksi adalah",
             "options": [
-              "Membatasi jumlah permintaan per unit waktu dari satu klien guna mencegah abuse dan DDoS",
-              "Mempercepat internet klien",
-              "Mengubah format database",
-              "Menghapus cache"
+              "Breaking Change Policy",
+              "RED Metrics + Distributed Tracing",
+              "Mocking External APIs (MSW)",
+              "Short-Lived Scoped Tokens"
             ],
-            "a": 0,
-            "explain": "Rate limiting melindungi ketersediaan resource API dari lonjakan beban berlebih."
+            "a": 1,
+            "explain": "RED Metrics + Distributed Tracing digunakan untuk memudahkan pemantauan SLA dan investigasi cepat saat terjadi gangguan produksi."
           }
         ]
       }

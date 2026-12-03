@@ -2871,7 +2871,7 @@ const CONTENT_ARDUINO = [
               "a[5] int;"
             ],
             "a": 0,
-            "explain": "int a[5];"
+            "explain": "Jawaban yang tepat adalah int a[5]; sesuai konsep Array & Pola LED di Arduino."
           },
           {
             "type": "mc",
@@ -3894,7 +3894,7 @@ const CONTENT_ARDUINO = [
               "<EEPROM.h>"
             ],
             "a": 3,
-            "explain": "EEPROM.h."
+            "explain": "Jawaban yang tepat adalah EEPROM.h sesuai konsep EEPROM & Menyimpan Data di Arduino."
           },
           {
             "type": "mc",

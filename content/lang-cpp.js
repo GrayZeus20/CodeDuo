@@ -886,7 +886,7 @@ const CONTENT_CPP = [
               "ya"
             ],
             "a": 3,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Operator Overloading di C++."
           },
           {
             "type": "mc",
@@ -953,7 +953,7 @@ const CONTENT_CPP = [
               "objek kompleks"
             ],
             "a": 0,
-            "explain": "set unik."
+            "explain": "Jawaban yang tepat adalah set unik sesuai konsep STL Container di C++."
           },
           {
             "type": "mc",
@@ -977,7 +977,7 @@ const CONTENT_CPP = [
               "comparator/predikat"
             ],
             "a": 1,
-            "explain": "size()."
+            "explain": "Jawaban yang tepat adalah size() sesuai konsep STL Container di C++."
           },
           {
             "type": "mc",
@@ -1195,7 +1195,7 @@ const CONTENT_CPP = [
               ".substr()"
             ],
             "a": 3,
-            "explain": "substr."
+            "explain": "Jawaban yang tepat adalah substr sesuai konsep String & IO di C++."
           },
           {
             "type": "mc",
@@ -1322,7 +1322,7 @@ const CONTENT_CPP = [
               "ubah di method const"
             ],
             "a": 3,
-            "explain": "mutable."
+            "explain": "Jawaban yang tepat adalah mutable sesuai konsep Const Correctness di C++."
           },
           {
             "type": "mc",
@@ -1346,7 +1346,7 @@ const CONTENT_CPP = [
               "konfigurasi"
             ],
             "a": 0,
-            "explain": "Keamanan."
+            "explain": "Jawaban yang tepat adalah Keamanan sesuai konsep Const Correctness di C++."
           },
           {
             "type": "mc",
@@ -1394,7 +1394,7 @@ const CONTENT_CPP = [
               "std"
             ],
             "a": 0,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Const Correctness di C++."
           },
           {
             "type": "mc",
@@ -1509,7 +1509,7 @@ const CONTENT_CPP = [
               "diamond problem"
             ],
             "a": 3,
-            "explain": "Diamond."
+            "explain": "Jawaban yang tepat adalah Diamond sesuai konsep Inheritance & Polymorphism di C++."
           },
           {
             "type": "mc",
@@ -1533,7 +1533,7 @@ const CONTENT_CPP = [
               "ya"
             ],
             "a": 3,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Inheritance & Polymorphism di C++."
           }
         ]
       },
@@ -1576,7 +1576,7 @@ const CONTENT_CPP = [
               "delete tidak dipanggil"
             ],
             "a": 3,
-            "explain": "Leak."
+            "explain": "Jawaban yang tepat adalah Leak sesuai konsep Memory Management di C++."
           },
           {
             "type": "mc",
@@ -1588,7 +1588,7 @@ const CONTENT_CPP = [
               "template<typename T>"
             ],
             "a": 1,
-            "explain": "Deteksi."
+            "explain": "Jawaban yang tepat adalah Deteksi sesuai konsep Memory Management di C++."
           },
           {
             "type": "mc",
@@ -1612,7 +1612,7 @@ const CONTENT_CPP = [
               "disarankan"
             ],
             "a": 2,
-            "explain": "Pool."
+            "explain": "Jawaban yang tepat adalah Pool sesuai konsep Memory Management di C++."
           },
           {
             "type": "mc",
@@ -1648,7 +1648,7 @@ const CONTENT_CPP = [
               "hash"
             ],
             "a": 1,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Memory Management di C++."
           },
           {
             "type": "mc",
@@ -1727,7 +1727,7 @@ const CONTENT_CPP = [
               "state"
             ],
             "a": 3,
-            "explain": "Fixture."
+            "explain": "Jawaban yang tepat adalah Fixture sesuai konsep Testing C++ di C++."
           },
           {
             "type": "mc",
@@ -1751,7 +1751,7 @@ const CONTENT_CPP = [
               "{}"
             ],
             "a": 1,
-            "explain": "Perilaku."
+            "explain": "Jawaban yang tepat adalah Perilaku sesuai konsep Testing C++ di C++."
           },
           {
             "type": "mc",
@@ -1763,7 +1763,7 @@ const CONTENT_CPP = [
               "for (...)"
             ],
             "a": 2,
-            "explain": "CI."
+            "explain": "Jawaban yang tepat adalah CI sesuai konsep Testing C++ di C++."
           },
           {
             "type": "mc",
@@ -2041,7 +2041,7 @@ const CONTENT_CPP = [
               "char"
             ],
             "a": 0,
-            "explain": "RVO."
+            "explain": "Jawaban yang tepat adalah RVO sesuai konsep Move Semantics di C++."
           }
         ]
       },
@@ -2096,7 +2096,7 @@ const CONTENT_CPP = [
               "di loop"
             ],
             "a": 2,
-            "explain": "is_open."
+            "explain": "Jawaban yang tepat adalah is_open sesuai konsep File & Stream di C++."
           },
           {
             "type": "mc",
@@ -2144,7 +2144,7 @@ const CONTENT_CPP = [
               "bool"
             ],
             "a": 1,
-            "explain": "Close."
+            "explain": "Jawaban yang tepat adalah Close sesuai konsep File & Stream di C++."
           },
           {
             "type": "mc",
@@ -2156,7 +2156,7 @@ const CONTENT_CPP = [
               "umum"
             ],
             "a": 2,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep File & Stream di C++."
           },
           {
             "type": "mc",
@@ -2235,7 +2235,7 @@ const CONTENT_CPP = [
               "pemilihan overload"
             ],
             "a": 3,
-            "explain": "SFINAE."
+            "explain": "Jawaban yang tepat adalah SFINAE sesuai konsep Templates & Generics di C++."
           },
           {
             "type": "mc",
@@ -2247,7 +2247,7 @@ const CONTENT_CPP = [
               "deep copy"
             ],
             "a": 2,
-            "explain": "Concepts."
+            "explain": "Jawaban yang tepat adalah Concepts sesuai konsep Templates & Generics di C++."
           },
           {
             "type": "mc",
@@ -2374,7 +2374,7 @@ const CONTENT_CPP = [
               "iterasi"
             ],
             "a": 2,
-            "explain": "noexcept."
+            "explain": "Jawaban yang tepat adalah noexcept sesuai konsep Exception C++ di C++."
           },
           {
             "type": "mc",
@@ -2422,7 +2422,7 @@ const CONTENT_CPP = [
               "ya"
             ],
             "a": 3,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Exception C++ di C++."
           }
         ]
       },
@@ -2489,7 +2489,7 @@ const CONTENT_CPP = [
               "Nama obj; / new Nama()"
             ],
             "a": 2,
-            "explain": "for_each."
+            "explain": "Jawaban yang tepat adalah for_each sesuai konsep STL Algorithms di C++."
           },
           {
             "type": "mc",
@@ -2501,7 +2501,7 @@ const CONTENT_CPP = [
               "template/CRTP"
             ],
             "a": 0,
-            "explain": "count."
+            "explain": "Jawaban yang tepat adalah count sesuai konsep STL Algorithms di C++."
           },
           {
             "type": "mc",
@@ -2549,7 +2549,7 @@ const CONTENT_CPP = [
               "benchmark"
             ],
             "a": 1,
-            "explain": "Ranges."
+            "explain": "Jawaban yang tepat adalah Ranges sesuai konsep STL Algorithms di C++."
           }
         ]
       },
@@ -2568,7 +2568,7 @@ const CONTENT_CPP = [
               "pass by value base"
             ],
             "a": 1,
-            "explain": "UB."
+            "explain": "Jawaban yang tepat adalah UB sesuai konsep Undefined Behavior & Safety di C++."
           },
           {
             "type": "mc",
@@ -2580,7 +2580,7 @@ const CONTENT_CPP = [
               "mmap"
             ],
             "a": 2,
-            "explain": "UB."
+            "explain": "Jawaban yang tepat adalah UB sesuai konsep Undefined Behavior & Safety di C++."
           },
           {
             "type": "mc",
@@ -2592,7 +2592,7 @@ const CONTENT_CPP = [
               "UB"
             ],
             "a": 3,
-            "explain": "UB race."
+            "explain": "Jawaban yang tepat adalah UB race sesuai konsep Undefined Behavior & Safety di C++."
           },
           {
             "type": "mc",
@@ -2664,7 +2664,7 @@ const CONTENT_CPP = [
               "hash"
             ],
             "a": 2,
-            "explain": "Review."
+            "explain": "Jawaban yang tepat adalah Review sesuai konsep Undefined Behavior & Safety di C++."
           },
           {
             "type": "mc",
@@ -2676,7 +2676,7 @@ const CONTENT_CPP = [
               "bool"
             ],
             "a": 0,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Undefined Behavior & Safety di C++."
           }
         ]
       },
@@ -2743,7 +2743,7 @@ const CONTENT_CPP = [
               "mmap"
             ],
             "a": 3,
-            "explain": "mmap."
+            "explain": "Jawaban yang tepat adalah mmap sesuai konsep Networking & Systems di C++."
           },
           {
             "type": "mc",
@@ -2779,7 +2779,7 @@ const CONTENT_CPP = [
               "{}"
             ],
             "a": 0,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Networking & Systems di C++."
           },
           {
             "type": "mc",
@@ -2834,7 +2834,7 @@ const CONTENT_CPP = [
               "build"
             ],
             "a": 3,
-            "explain": "Makefile."
+            "explain": "Jawaban yang tepat adalah Makefile sesuai konsep Build Tools & Modules di C++."
           },
           {
             "type": "mc",
@@ -2846,7 +2846,7 @@ const CONTENT_CPP = [
               "? :"
             ],
             "a": 0,
-            "explain": "Modules."
+            "explain": "Jawaban yang tepat adalah Modules sesuai konsep Build Tools & Modules di C++."
           },
           {
             "type": "mc",
@@ -2906,7 +2906,7 @@ const CONTENT_CPP = [
               "{}"
             ],
             "a": 0,
-            "explain": "CI."
+            "explain": "Jawaban yang tepat adalah CI sesuai konsep Build Tools & Modules di C++."
           },
           {
             "type": "mc",
@@ -2997,7 +2997,7 @@ const CONTENT_CPP = [
               "range"
             ],
             "a": 1,
-            "explain": "Bertahap."
+            "explain": "Jawaban yang tepat adalah Bertahap sesuai konsep Refactor & Code Quality di C++."
           },
           {
             "type": "mc",
@@ -3009,7 +3009,7 @@ const CONTENT_CPP = [
               "bool"
             ],
             "a": 1,
-            "explain": "Regresi."
+            "explain": "Jawaban yang tepat adalah Regresi sesuai konsep Refactor & Code Quality di C++."
           },
           {
             "type": "mc",
@@ -3021,7 +3021,7 @@ const CONTENT_CPP = [
               "T&&"
             ],
             "a": 0,
-            "explain": "Review."
+            "explain": "Jawaban yang tepat adalah Review sesuai konsep Refactor & Code Quality di C++."
           },
           {
             "type": "mc",
@@ -3057,7 +3057,7 @@ const CONTENT_CPP = [
               "iterator"
             ],
             "a": 1,
-            "explain": "Ukur."
+            "explain": "Jawaban yang tepat adalah Ukur sesuai konsep Refactor & Code Quality di C++."
           }
         ]
       },
@@ -3112,7 +3112,7 @@ const CONTENT_CPP = [
               "base class"
             ],
             "a": 2,
-            "explain": "optional."
+            "explain": "Jawaban yang tepat adalah optional sesuai konsep Modern C++ (11/14/17/20) di C++."
           },
           {
             "type": "mc",
@@ -3124,7 +3124,7 @@ const CONTENT_CPP = [
               "scoped"
             ],
             "a": 1,
-            "explain": "variant."
+            "explain": "Jawaban yang tepat adalah variant sesuai konsep Modern C++ (11/14/17/20) di C++."
           },
           {
             "type": "mc",
@@ -3311,7 +3311,7 @@ const CONTENT_CPP = [
               "class Nama {}"
             ],
             "a": 0,
-            "explain": "TSan."
+            "explain": "Jawaban yang tepat adalah TSan sesuai konsep Concurrency C++ di C++."
           }
         ]
       },
@@ -3438,7 +3438,7 @@ const CONTENT_CPP = [
               "hasil async"
             ],
             "a": 1,
-            "explain": "SIMD."
+            "explain": "Jawaban yang tepat adalah SIMD sesuai konsep Performance & Optimization di C++."
           }
         ]
       },
@@ -3469,7 +3469,7 @@ const CONTENT_CPP = [
               "pembuatan objek"
             ],
             "a": 3,
-            "explain": "Factory."
+            "explain": "Jawaban yang tepat adalah Factory sesuai konsep Design Pattern C++ di C++."
           },
           {
             "type": "mc",
@@ -3481,7 +3481,7 @@ const CONTENT_CPP = [
               "objek kompleks"
             ],
             "a": 3,
-            "explain": "Builder."
+            "explain": "Jawaban yang tepat adalah Builder sesuai konsep Design Pattern C++ di C++."
           },
           {
             "type": "mc",
@@ -3493,7 +3493,7 @@ const CONTENT_CPP = [
               "{}"
             ],
             "a": 1,
-            "explain": "Observer."
+            "explain": "Jawaban yang tepat adalah Observer sesuai konsep Design Pattern C++ di C++."
           },
           {
             "type": "mc",
@@ -3505,7 +3505,7 @@ const CONTENT_CPP = [
               "algoritma"
             ],
             "a": 3,
-            "explain": "Strategy."
+            "explain": "Jawaban yang tepat adalah Strategy sesuai konsep Design Pattern C++ di C++."
           },
           {
             "type": "mc",
@@ -3517,7 +3517,7 @@ const CONTENT_CPP = [
               "vcpkg/conan"
             ],
             "a": 1,
-            "explain": "Adapter."
+            "explain": "Jawaban yang tepat adalah Adapter sesuai konsep Design Pattern C++ di C++."
           },
           {
             "type": "mc",
@@ -3529,7 +3529,7 @@ const CONTENT_CPP = [
               "std::string"
             ],
             "a": 0,
-            "explain": "CRTP."
+            "explain": "Jawaban yang tepat adalah CRTP sesuai konsep Design Pattern C++ di C++."
           },
           {
             "type": "mc",
@@ -3632,7 +3632,7 @@ const CONTENT_CPP = [
               "perilaku khusus"
             ],
             "a": 1,
-            "explain": "Reserve."
+            "explain": "Jawaban yang tepat adalah Reserve sesuai konsep STL Lanjutan & Ranges di C++."
           },
           {
             "type": "mc",
@@ -3747,7 +3747,7 @@ const CONTENT_CPP = [
               "char"
             ],
             "a": 0,
-            "explain": "RAII."
+            "explain": "Jawaban yang tepat adalah RAII sesuai konsep Embedded & Systems C++ di C++."
           },
           {
             "type": "mc",

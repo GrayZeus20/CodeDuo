@@ -838,7 +838,7 @@ const CONTENT_PYTHON = [
               ".replace()"
             ],
             "a": 1,
-            "explain": "Set unik."
+            "explain": "Jawaban yang tepat adalah Set unik sesuai konsep Dict & Set di Python."
           },
           {
             "type": "mc",
@@ -1533,7 +1533,7 @@ const CONTENT_PYTHON = [
               "duplikasi"
             ],
             "a": 3,
-            "explain": "DRY."
+            "explain": "Jawaban yang tepat adalah DRY sesuai konsep Itertools & Functools di Python."
           }
         ]
       },
@@ -1787,7 +1787,7 @@ const CONTENT_PYTHON = [
               "end="
             ],
             "a": 1,
-            "explain": "Uji pola."
+            "explain": "Jawaban yang tepat adalah Uji pola sesuai konsep Regular Expression di Python."
           }
         ]
       },
@@ -2604,7 +2604,7 @@ const CONTENT_PYTHON = [
               "banyak kasus"
             ],
             "a": 2,
-            "explain": "Semver."
+            "explain": "Jawaban yang tepat adalah Semver sesuai konsep Packaging & Distribution di Python."
           },
           {
             "type": "mc",
@@ -2755,7 +2755,7 @@ const CONTENT_PYTHON = [
               "skalabilitas"
             ],
             "a": 0,
-            "explain": "Hashing."
+            "explain": "Jawaban yang tepat adalah Hashing sesuai konsep Keamanan Python di Python."
           },
           {
             "type": "mc",
@@ -3057,7 +3057,7 @@ const CONTENT_PYTHON = [
               ".py"
             ],
             "a": 1,
-            "explain": "Bertahap."
+            "explain": "Jawaban yang tepat adalah Bertahap sesuai konsep Arsitektur & Pattern di Python."
           }
         ]
       },
@@ -3124,7 +3124,7 @@ const CONTENT_PYTHON = [
               "performa"
             ],
             "a": 1,
-            "explain": "Jupyter."
+            "explain": "Jawaban yang tepat adalah Jupyter sesuai konsep Tools & Ekosistem di Python."
           },
           {
             "type": "mc",

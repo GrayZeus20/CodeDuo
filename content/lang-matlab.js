@@ -1751,7 +1751,7 @@ const CONTENT_MATLAB = [
               "%"
             ],
             "a": 0,
-            "explain": "Uji GUI."
+            "explain": "Jawaban yang tepat adalah Uji GUI sesuai konsep GUI & App di MATLAB."
           },
           {
             "type": "mc",
@@ -1854,7 +1854,7 @@ const CONTENT_MATLAB = [
               "operasi fungsi"
             ],
             "a": 1,
-            "explain": "Coverage."
+            "explain": "Jawaban yang tepat adalah Coverage sesuai konsep Testing MATLAB di MATLAB."
           },
           {
             "type": "mc",

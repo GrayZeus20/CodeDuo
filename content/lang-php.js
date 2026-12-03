@@ -2755,7 +2755,7 @@ const CONTENT_PHP = [
               "komponen reusable"
             ],
             "a": 1,
-            "explain": "Modul."
+            "explain": "Jawaban yang tepat adalah Modul sesuai konsep Arsitektur PHP di PHP."
           },
           {
             "type": "mc",
@@ -2767,7 +2767,7 @@ const CONTENT_PHP = [
               "konstanta bertipe"
             ],
             "a": 1,
-            "explain": "CQRS."
+            "explain": "Jawaban yang tepat adalah CQRS sesuai konsep Arsitektur PHP di PHP."
           },
           {
             "type": "mc",
@@ -2779,7 +2779,7 @@ const CONTENT_PHP = [
               "komponen"
             ],
             "a": 3,
-            "explain": "Event."
+            "explain": "Jawaban yang tepat adalah Event sesuai konsep Arsitektur PHP di PHP."
           },
           {
             "type": "mc",
@@ -2803,7 +2803,7 @@ const CONTENT_PHP = [
               "HTML"
             ],
             "a": 2,
-            "explain": "Bertahap."
+            "explain": "Jawaban yang tepat adalah Bertahap sesuai konsep Arsitektur PHP di PHP."
           }
         ]
       },
@@ -3148,7 +3148,7 @@ const CONTENT_PHP = [
               "ya"
             ],
             "a": 3,
-            "explain": "Regresi."
+            "explain": "Jawaban yang tepat adalah Regresi sesuai konsep Kualitas Kode PHP di PHP."
           },
           {
             "type": "mc",
@@ -3160,7 +3160,7 @@ const CONTENT_PHP = [
               "HTML"
             ],
             "a": 0,
-            "explain": "Review."
+            "explain": "Jawaban yang tepat adalah Review sesuai konsep Kualitas Kode PHP di PHP."
           },
           {
             "type": "mc",
@@ -3184,7 +3184,7 @@ const CONTENT_PHP = [
               "ya"
             ],
             "a": 3,
-            "explain": "CI."
+            "explain": "Jawaban yang tepat adalah CI sesuai konsep Kualitas Kode PHP di PHP."
           }
         ]
       },
@@ -3656,7 +3656,7 @@ const CONTENT_PHP = [
               "max()"
             ],
             "a": 0,
-            "explain": "Semver."
+            "explain": "Jawaban yang tepat adalah Semver sesuai konsep Composer & Ekosistem di PHP."
           },
           {
             "type": "mc",
@@ -3819,7 +3819,7 @@ const CONTENT_PHP = [
               "job"
             ],
             "a": 2,
-            "explain": "OpenAPI."
+            "explain": "Jawaban yang tepat adalah OpenAPI sesuai konsep API & JSON PHP di PHP."
           }
         ]
       },

@@ -1626,6 +1626,24 @@ t('kualitas soal: nol pengecoh sampah CSS/route/migrasi di seluruh topik bahasa'
   assert.strictEqual(bad, 0, 'masih ada soal dengan pengecoh terlalu jelas CSS/route/migrasi: ' + bad);
 });
 
+t('kualitas soal: nol duplikat template bernomor (#N:), judul generik Lesson N, & penjelasan terlalu singkat', () => {
+  let numbered = 0;
+  let genericTitles = 0;
+  let shortExplains = 0;
+  for (const topic of CURRICULUM) {
+    for (const lesson of topic.lessons) {
+      if (/^(SQL|DB|API|TS|REST|Web) Lesson \d+$/i.test(lesson.title)) genericTitles++;
+      for (const ex of lesson.exercises) {
+        if (/#\d+\s*:/.test(String(ex.q || ''))) numbered++;
+        if (String(ex.explain || '').trim().length < 10) shortExplains++;
+      }
+    }
+  }
+  assert.strictEqual(numbered, 0, 'masih ada soal template bernomor #N:: ' + numbered);
+  assert.strictEqual(genericTitles, 0, 'masih ada judul bab generik Lesson N: ' + genericTitles);
+  assert.strictEqual(shortExplains, 0, 'masih ada explain < 10 karakter: ' + shortExplains);
+});
+
 t('bibit-ml: otomatis belajar dari halaman Materi & menghormati sakelar On/Off', async () => {
   const {
     initStore, isBibitMlEnabled, toggleBibitMl, observeMateriRead,

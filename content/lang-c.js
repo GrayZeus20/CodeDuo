@@ -1370,7 +1370,7 @@ const CONTENT_C = [
               "skalabilitas"
             ],
             "a": 2,
-            "explain": "Sentinel."
+            "explain": "Jawaban yang tepat adalah Sentinel sesuai konsep Linked Structure di C."
           },
           {
             "type": "mc",
@@ -1394,7 +1394,7 @@ const CONTENT_C = [
               "ya"
             ],
             "a": 3,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Linked Structure di C."
           },
           {
             "type": "mc",
@@ -1473,7 +1473,7 @@ const CONTENT_C = [
               "fopen"
             ],
             "a": 1,
-            "explain": "Set NULL."
+            "explain": "Jawaban yang tepat adalah Set NULL sesuai konsep Function Pointer & Callback di C."
           },
           {
             "type": "mc",
@@ -1485,7 +1485,7 @@ const CONTENT_C = [
               "minimal sekali"
             ],
             "a": 1,
-            "explain": "Typedef."
+            "explain": "Jawaban yang tepat adalah Typedef sesuai konsep Function Pointer & Callback di C."
           },
           {
             "type": "mc",
@@ -1890,7 +1890,7 @@ const CONTENT_C = [
               "== != < >"
             ],
             "a": 2,
-            "explain": "Cek NULL."
+            "explain": "Jawaban yang tepat adalah Cek NULL sesuai konsep Memori Dinamis di C."
           },
           {
             "type": "mc",
@@ -1969,7 +1969,7 @@ const CONTENT_C = [
               "debugging/link"
             ],
             "a": 0,
-            "explain": "Condvar."
+            "explain": "Jawaban yang tepat adalah Condvar sesuai konsep Threading C di C."
           },
           {
             "type": "mc",
@@ -1981,7 +1981,7 @@ const CONTENT_C = [
               "lock"
             ],
             "a": 3,
-            "explain": "Lock."
+            "explain": "Jawaban yang tepat adalah Lock sesuai konsep Threading C di C."
           },
           {
             "type": "mc",
@@ -2017,7 +2017,7 @@ const CONTENT_C = [
               "%d"
             ],
             "a": 1,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Threading C di C."
           },
           {
             "type": "mc",
@@ -2719,7 +2719,7 @@ const CONTENT_C = [
               "UB"
             ],
             "a": 3,
-            "explain": "UB."
+            "explain": "Jawaban yang tepat adalah UB sesuai konsep Undefined Behavior di C."
           },
           {
             "type": "mc",
@@ -2791,7 +2791,7 @@ const CONTENT_C = [
               "<< >>"
             ],
             "a": 1,
-            "explain": "Review."
+            "explain": "Jawaban yang tepat adalah Review sesuai konsep Undefined Behavior di C."
           },
           {
             "type": "mc",
@@ -2803,7 +2803,7 @@ const CONTENT_C = [
               "fopen"
             ],
             "a": 1,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Undefined Behavior di C."
           }
         ]
       },
@@ -2846,7 +2846,7 @@ const CONTENT_C = [
               "handler khusus"
             ],
             "a": 3,
-            "explain": "ISR."
+            "explain": "Jawaban yang tepat adalah ISR sesuai konsep Embedded C di C."
           },
           {
             "type": "mc",
@@ -2870,7 +2870,7 @@ const CONTENT_C = [
               "build"
             ],
             "a": 2,
-            "explain": "RTOS."
+            "explain": "Jawaban yang tepat adalah RTOS sesuai konsep Embedded C di C."
           },
           {
             "type": "mc",
@@ -3045,7 +3045,7 @@ const CONTENT_C = [
               "%"
             ],
             "a": 0,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Networking C di C."
           },
           {
             "type": "mc",
@@ -3136,7 +3136,7 @@ const CONTENT_C = [
               "void"
             ],
             "a": 0,
-            "explain": "Analyzer."
+            "explain": "Jawaban yang tepat adalah Analyzer sesuai konsep Code Style & Maintainability di C."
           },
           {
             "type": "mc",
@@ -3148,7 +3148,7 @@ const CONTENT_C = [
               "LIFO"
             ],
             "a": 0,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Code Style & Maintainability di C."
           },
           {
             "type": "mc",
@@ -3160,7 +3160,7 @@ const CONTENT_C = [
               "ya"
             ],
             "a": 3,
-            "explain": "Review."
+            "explain": "Jawaban yang tepat adalah Review sesuai konsep Code Style & Maintainability di C."
           },
           {
             "type": "mc",
@@ -3184,7 +3184,7 @@ const CONTENT_C = [
               "lock"
             ],
             "a": 2,
-            "explain": "Bertahap."
+            "explain": "Jawaban yang tepat adalah Bertahap sesuai konsep Code Style & Maintainability di C."
           }
         ]
       },
@@ -3299,7 +3299,7 @@ const CONTENT_C = [
               "ya"
             ],
             "a": 3,
-            "explain": "XOR swap."
+            "explain": "Jawaban yang tepat adalah XOR swap sesuai konsep Bit Manipulation di C."
           },
           {
             "type": "mc",
@@ -3680,7 +3680,7 @@ const CONTENT_C = [
               "%"
             ],
             "a": 1,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Keamanan C di C."
           },
           {
             "type": "mc",
@@ -3807,7 +3807,7 @@ const CONTENT_C = [
               "fread"
             ],
             "a": 0,
-            "explain": "Testing."
+            "explain": "Jawaban yang tepat adalah Testing sesuai konsep Data Structures C di C."
           },
           {
             "type": "mc",
