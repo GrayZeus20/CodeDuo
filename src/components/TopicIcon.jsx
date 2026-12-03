@@ -190,6 +190,124 @@ export default function TopicIcon({ id, className = '', size = 36 }) {
         </svg>
       );
 
+    case 'docker':
+      /* Docker: paus & tumpukan container biru */
+      return (
+        <svg className={`topic-svg topic-svg--docker ${className}`} width={s} height={s} viewBox="0 0 48 48" fill="none" aria-label="Docker Icon">
+          <rect width="48" height="48" rx="8" fill="#2496ED" />
+          {/* Tumpukan container */}
+          <rect x="12" y="18" width="5" height="4.5" rx="1" fill="#FFFFFF" />
+          <rect x="18.5" y="18" width="5" height="4.5" rx="1" fill="#FFFFFF" />
+          <rect x="25" y="18" width="5" height="4.5" rx="1" fill="#FFFFFF" />
+          <rect x="18.5" y="12.5" width="5" height="4.5" rx="1" fill="#DBEAFE" />
+          <rect x="25" y="12.5" width="5" height="4.5" rx="1" fill="#DBEAFE" />
+          {/* Badan paus */}
+          <path d="M8 24.5H33.5C35.2 24.5 36.8 23.2 37.8 21.5C39.2 22.4 40 24.2 39.6 26C38.6 31.8 32.5 36 23.5 36C14.2 36 8.5 31.5 8 24.5Z" fill="#FFFFFF" />
+          <circle cx="15.5" cy="29.5" r="1.6" fill="#2496ED" />
+        </svg>
+      );
+
+    case 'nodejs':
+      /* Node.js: heksagon hijau dengan mark JS */
+      return (
+        <svg className={`topic-svg topic-svg--nodejs ${className}`} width={s} height={s} viewBox="0 0 48 48" fill="none" aria-label="Node.js Icon">
+          <rect width="48" height="48" rx="8" fill="#1E293B" />
+          <path d="M24 7L39 15.5V32.5L24 41L9 32.5V15.5L24 7Z" fill="#339933" stroke="#86EFAC" strokeWidth="1.6" />
+          <text x="24" y="28.5" fill="#FFFFFF" fontSize="11.5" fontWeight="900" fontFamily="sans-serif" textAnchor="middle" letterSpacing="0.4">JS</text>
+        </svg>
+      );
+
+    case 'bun':
+      /* Bun: siluet bun khas di latar gelap */
+      return (
+        <svg className={`topic-svg topic-svg--bun ${className}`} width={s} height={s} viewBox="0 0 48 48" fill="none" aria-label="Bun Icon">
+          <rect width="48" height="48" rx="8" fill="#14151A" />
+          <path d="M24 11C15 11 9.5 17.5 9.5 25.5C9.5 32.5 15.5 37 24 37C32.5 37 38.5 32.5 38.5 25.5C38.5 17.5 33 11 24 11Z" fill="#FBF0DF" />
+          <circle cx="18.5" cy="24" r="2.2" fill="#14151A" />
+          <circle cx="29.5" cy="24" r="2.2" fill="#14151A" />
+          <circle cx="14.5" cy="27.2" r="2" fill="#F472B6" opacity="0.7" />
+          <circle cx="33.5" cy="27.2" r="2" fill="#F472B6" opacity="0.7" />
+          <path d="M21.5 27.5C22.3 29.2 25.7 29.2 26.5 27.5" stroke="#14151A" strokeWidth="2" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'kubernetes':
+      /* Kubernetes: roda kemudi 7 jari biru */
+      return (
+        <svg className={`topic-svg topic-svg--kubernetes ${className}`} width={s} height={s} viewBox="0 0 48 48" fill="none" aria-label="Kubernetes Icon">
+          <rect width="48" height="48" rx="8" fill="#326CE5" />
+          <circle cx="24" cy="24" r="10.5" stroke="#FFFFFF" strokeWidth="2.8" />
+          <circle cx="24" cy="24" r="3.6" fill="#FFFFFF" />
+          <path d="M24 9V13.5M24 34.5V39M11 16.5L15 18.8M33 29.2L37 31.5M37 16.5L33 18.8M15 29.2L11 31.5" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'cloudflare':
+      /* Cloudflare: awan oranye dengan aksen kilat edge */
+      return (
+        <svg className={`topic-svg topic-svg--cloudflare ${className}`} width={s} height={s} viewBox="0 0 48 48" fill="none" aria-label="Cloudflare Icon">
+          <rect width="48" height="48" rx="8" fill="#F38020" />
+          <path d="M15 32H34C37.3 32 40 29.5 40 26.4C40 23.5 37.8 21.2 35 20.9C34.2 16.4 30.2 13 25.4 13C20.3 13 16.1 16.8 15.7 21.8C12.5 22.2 10 24.8 10 28C10 30.2 12.2 32 15 32Z" fill="#FFFFFF" />
+          <path d="M35.5 24.5H39.5" stroke="#FDBA74" strokeWidth="2.4" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'vercel':
+      /* Vercel: segitiga putih ikonik di latar hitam */
+      return (
+        <svg className={`topic-svg topic-svg--vercel ${className}`} width={s} height={s} viewBox="0 0 48 48" fill="none" aria-label="Vercel Icon">
+          <rect width="48" height="48" rx="8" fill="#18181B" />
+          <path d="M24 12L38 35H10L24 12Z" fill="#FFFFFF" />
+        </svg>
+      );
+
+    case 'netlify':
+      /* Netlify: berlian teal dengan garis jaringan */
+      return (
+        <svg className={`topic-svg topic-svg--netlify ${className}`} width={s} height={s} viewBox="0 0 48 48" fill="none" aria-label="Netlify Icon">
+          <rect width="48" height="48" rx="8" fill="#0F172A" />
+          <path d="M24 9L39 24L24 39L9 24L24 9Z" fill="#00C7B7" />
+          <path d="M24 14V34M14 24H34" stroke="#0F172A" strokeWidth="2.4" strokeLinecap="round" />
+          <circle cx="24" cy="24" r="3.2" fill="#FFFFFF" />
+        </svg>
+      );
+
+    case 'git':
+      /* Git: cabang graf oranye-merah */
+      return (
+        <svg className={`topic-svg topic-svg--git ${className}`} width={s} height={s} viewBox="0 0 48 48" fill="none" aria-label="Git Icon">
+          <rect width="48" height="48" rx="8" fill="#F05032" />
+          <path d="M18 14V34M18 22C24 22 28 21 30 16" stroke="#FFFFFF" strokeWidth="3" strokeLinecap="round" />
+          <circle cx="18" cy="14" r="3.5" fill="#FFFFFF" />
+          <circle cx="18" cy="34" r="3.5" fill="#FFFFFF" />
+          <circle cx="30" cy="16" r="3.5" fill="#FFFFFF" />
+        </svg>
+      );
+
+    case 'github':
+      /* GitHub: siluet kepala kucing & cabang */
+      return (
+        <svg className={`topic-svg topic-svg--github ${className}`} width={s} height={s} viewBox="0 0 48 48" fill="none" aria-label="GitHub Icon">
+          <rect width="48" height="48" rx="8" fill="#24292F" />
+          <path d="M24 11C16.8 11 11 16.8 11 24C11 29.8 14.7 34.7 19.9 36.4C20.5 36.5 20.8 36.1 20.8 35.8V33.3C17.2 34.1 16.4 31.8 16.4 31.8C15.8 30.3 15 29.9 15 29.9C13.8 29.1 15.1 29.1 15.1 29.1C16.4 29.2 17.1 30.5 17.1 30.5C18.3 32.5 20.2 31.9 20.9 31.6C21 30.7 21.4 30.1 21.7 29.8C18.8 29.5 15.8 28.4 15.8 23.4C15.8 22 16.3 20.8 17.1 19.9C17 19.6 16.5 18.3 17.2 16.5C17.2 16.5 18.3 16.1 20.8 17.8C21.8 17.5 22.9 17.4 24 17.4C25.1 17.4 26.2 17.5 27.2 17.8C29.7 16.1 30.8 16.5 30.8 16.5C31.5 18.3 31 19.6 30.9 19.9C31.7 20.8 32.2 22 32.2 23.4C32.2 28.4 29.2 29.5 26.3 29.8C26.8 30.2 27.2 31 27.2 32.2V35.8C27.2 36.1 27.5 36.5 28.1 36.4C33.3 34.7 37 29.8 37 24C37 16.8 31.2 11 24 11Z" fill="#FFFFFF" />
+        </svg>
+      );
+
+    case 'gitlab':
+      /* GitLab: rubah geometris oranye */
+      return (
+        <svg className={`topic-svg topic-svg--gitlab ${className}`} width={s} height={s} viewBox="0 0 48 48" fill="none" aria-label="GitLab Icon">
+          <rect width="48" height="48" rx="8" fill="#1F1A24" />
+          <path d="M24 37L29.5 20H18.5L24 37Z" fill="#E24329" />
+          <path d="M24 37L18.5 20H11L24 37Z" fill="#FC6D26" />
+          <path d="M24 37L29.5 20H37L24 37Z" fill="#FC6D26" />
+          <path d="M11 20L9.2 25.5C9 26.2 9.2 27 9.8 27.4L24 37L11 20Z" fill="#FCA326" />
+          <path d="M37 20L38.8 25.5C39 26.2 38.8 27 38.2 27.4L24 37L37 20Z" fill="#FCA326" />
+          <path d="M11 20H18.5L15.3 10.5C15.1 9.9 14.3 9.9 14.1 10.5L11 20Z" fill="#E24329" />
+          <path d="M37 20H29.5L32.7 10.5C32.9 9.9 33.7 9.9 33.9 10.5L37 20Z" fill="#E24329" />
+        </svg>
+      );
+
     default:
       return (
         <span className={`topic-icon-fallback ${className}`} style={{ width: s, height: s }} aria-hidden="true">

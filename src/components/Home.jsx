@@ -23,7 +23,8 @@ const TOTAL_STEP_COUNT = CURRICULUM.reduce(
 const TOPIC_CATEGORIES = [
   { id: 'all', label: 'Semua', ids: null },
   { id: 'web', label: 'Web & Frontend', ids: ['html', 'css', 'js', 'ts', 'web', 'react', 'nextjs'] },
-  { id: 'backend', label: 'Backend & API', ids: ['api', 'rest', 'php', 'laravel', 'ruby', 'rails', 'elysia', 'go', 'java', 'python'] },
+  { id: 'backend', label: 'Backend & API', ids: ['api', 'rest', 'nodejs', 'bun', 'php', 'laravel', 'ruby', 'rails', 'elysia', 'go', 'java', 'python'] },
+  { id: 'devops', label: 'Cloud & DevOps', ids: ['git', 'github', 'gitlab', 'docker', 'kubernetes', 'cloudflare', 'vercel', 'netlify'] },
   { id: 'mobile', label: 'Mobile', ids: ['flutter', 'dart', 'kotlin'] },
   { id: 'data', label: 'Data & Sistem', ids: ['ds', 'sql', 'db', 'matlab', 'c', 'cpp'] },
   { id: 'iot', label: 'Hardware / IoT', ids: ['arduino'] },

@@ -1,11 +1,16 @@
-/* CodeDuo — Modul Notifikasi & Pengingat Belajar (Web & PWA).
+/* CodeDuo — Modul Notifikasi & Pengingat Belajar Realtime (Web & PWA).
  * Mendukung desktop Web browser & mobile PWA (Standalone, Service Worker, Web Push API).
- * Menjaga streak belajar harian, pengingat bahaya streak mau pecah, ulangan SRS, dan selebrasi milestone.
+ * Fitur realtime:
+ *   - Timer presisi ke detik tepat jam pengingat (setTimeout eksak + heartbeat 15 dtk anti clock-drift).
+ *   - Reschedule instan & reset lastSentDate otomatis saat jam pengingat diubah.
+ *   - Fallback aman untuk Desktop Web Notification (strip `actions` agar tidak TypeError).
+ *   - Sinkronisasi realtime lintas tab (storage event) & perubahan izin browser (Permissions API).
  */
 'use strict';
 
-import { getState, dueReviewKeys, getStreakRealtime } from './store.js';
+import { dueReviewKeys, getStreakRealtime } from './store.js';
 import { SFX } from '../sfx.js';
+import { showToast } from './uiFeedback.js';
 
 const STORAGE_KEY = 'codeduo_notifications_config';
 
@@ -21,6 +26,10 @@ const DEFAULT_CONFIG = {
 };
 
 const subscribers = new Set();
+let exactTimerId = null;
+let heartbeatTimerId = null;
+let schedulerInitialized = false;
+let checkInFlight = false;
 
 function notifySubscribers() {
   subscribers.forEach((fn) => {
@@ -52,16 +61,114 @@ export function getNotificationSettings() {
   }
 }
 
-/** Menyimpan pembaruan konfigurasi notifikasi */
+/** Parse format HH:MM dengan fallback aman ke 19:00 */
+function parseTimeHM(timeStr) {
+  const parts = String(timeStr || '19:00').split(':').map(Number);
+  const h = Number.isInteger(parts[0]) && parts[0] >= 0 && parts[0] <= 23 ? parts[0] : 19;
+  const m = Number.isInteger(parts[1]) && parts[1] >= 0 && parts[1] <= 59 ? parts[1] : 0;
+  return { hour: h, minute: m };
+}
+
+/** Format tanggal lokal YYYY-MM-DD */
+function getTodayDateStr(now = new Date()) {
+  return now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+}
+
+/**
+ * Menghitung informasi hitung mundur realtime menuju jadwal pengingat berikutnya.
+ */
+export function getNextReminderInfo(now = new Date()) {
+  const cfg = getNotificationSettings();
+  const { hour, minute } = parseTimeHM(cfg.time);
+  const today = getTodayDateStr(now);
+  const sentToday = cfg.lastSentDate === today;
+
+  const target = new Date(now.getFullYear(), now.getMonth(), now.getDate(), hour, minute, 0, 0);
+  let isToday = true;
+  if (sentToday || target.getTime() <= now.getTime()) {
+    /* Jika sudah terkirim hari ini atau waktunya sudah lewat (dan belum terkirim → akan segera dipicu) */
+    if (sentToday) {
+      target.setDate(target.getDate() + 1);
+      isToday = false;
+    }
+  }
+
+  const remainingMs = Math.max(0, target.getTime() - now.getTime());
+  const totalSec = Math.ceil(remainingMs / 1000);
+  const hh = Math.floor(totalSec / 3600);
+  const mm = Math.floor((totalSec % 3600) / 60);
+  const ss = totalSec % 60;
+  const formatted = [
+    String(hh).padStart(2, '0'),
+    String(mm).padStart(2, '0'),
+    String(ss).padStart(2, '0'),
+  ].join(':');
+
+  return {
+    enabled: !!cfg.enabled && !!cfg.streakReminder,
+    time: `${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}`,
+    targetTs: target.getTime(),
+    remainingMs,
+    formatted,
+    isToday,
+    sentToday,
+  };
+}
+
+/** Menjadwalkan ulang timer presisi ke milidetik tepat jam pengingat berikutnya */
+export function rescheduleRealtimeTimer() {
+  if (typeof window === 'undefined') return;
+  if (exactTimerId != null) {
+    clearTimeout(exactTimerId);
+    exactTimerId = null;
+  }
+
+  const cfg = getNotificationSettings();
+  if (!cfg.enabled || getPermissionStatus() !== 'granted') return;
+
+  const now = new Date();
+  const info = getNextReminderInfo(now);
+
+  /* Jika waktu hari ini sudah tiba dan belum terkirim, jalankan segera;
+   * jika masih akan datang, jadwalkan setTimeout tepat ke milidetik target (+150ms buffer). */
+  const delayMs = info.sentToday
+    ? Math.min(info.remainingMs + 200, 60 * 60 * 1000)
+    : Math.min(Math.max(150, info.remainingMs + 150), 60 * 60 * 1000);
+
+  exactTimerId = setTimeout(() => {
+    exactTimerId = null;
+    checkDailyReminder().catch(() => {}).finally(() => {
+      rescheduleRealtimeTimer();
+    });
+  }, delayMs);
+}
+
+/** Menyimpan pembaruan konfigurasi notifikasi & langsung menyinkronkan jadwal realtime */
 export function updateNotificationSettings(partial) {
   const current = getNotificationSettings();
   const next = { ...current, ...partial };
+
+  /* Jika user mengubah jam pengingat ke waktu baru, reset lastSentDate agar jadwal baru hari ini aktif realtime! */
+  const timeChanged = partial && typeof partial.time === 'string' && partial.time !== current.time;
+  if (timeChanged && !('lastSentDate' in partial)) {
+    next.lastSentDate = null;
+  }
+
   try {
     if (typeof localStorage !== 'undefined') {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
     }
   } catch (_) {}
+
   notifySubscribers();
+
+  if (typeof window !== 'undefined') {
+    rescheduleRealtimeTimer();
+    if (next.enabled && (timeChanged || (partial && partial.enabled === true))) {
+      checkDailyReminder().catch(() => {});
+    }
+  }
+
   return next;
 }
 
@@ -69,12 +176,6 @@ export function updateNotificationSettings(partial) {
 export function subscribeNotifications(fn) {
   subscribers.add(fn);
   return () => { subscribers.delete(fn); };
-}
-
-/** Format tanggal lokal YYYY-MM-DD */
-function getTodayDateStr() {
-  const now = new Date();
-  return now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
 }
 
 /**
@@ -108,7 +209,9 @@ export async function requestNotificationPermission() {
 }
 
 /**
- * Mengirim notifikasi lokal via Service Worker (standar PWA) dengan fallback ke Web Notification API.
+ * Mengirim notifikasi lokal via Service Worker (standar PWA) dengan fallback aman ke Web Notification API.
+ * Catatan penting: `new Notification()` TIDAK mendukung properti `actions` (melempar TypeError di Chrome/Edge),
+ * jadi properti khusus SW otomatis disaring saat fallback Desktop Web.
  */
 export async function sendLocalNotification(title, options = {}) {
   if (!isNotificationSupported() || getPermissionStatus() !== 'granted') {
@@ -126,13 +229,13 @@ export async function sendLocalNotification(title, options = {}) {
   const finalOptions = { ...defaultOptions, ...options };
 
   // 1. Prioritas: Kirim via Service Worker Registration (PWA & Android Mobile Friendly)
-  if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
+  if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator && navigator.serviceWorker.controller) {
     try {
       const reg = await Promise.race([
         navigator.serviceWorker.ready,
-        new Promise((_, reject) => setTimeout(() => reject(new Error('SW timeout')), 1000))
+        new Promise((_, reject) => setTimeout(() => reject(new Error('SW timeout')), 1200)),
       ]);
-      if (reg && reg.showNotification) {
+      if (reg && typeof reg.showNotification === 'function') {
         await reg.showNotification(title, finalOptions);
         return true;
       }
@@ -141,14 +244,16 @@ export async function sendLocalNotification(title, options = {}) {
     }
   }
 
-  // 2. Fallback: Standar Notification constructor (Desktop Web)
+  // 2. Fallback: Standar Notification constructor (Desktop Web / localhost dev tanpa SW aktif)
   try {
-    const notif = new Notification(title, finalOptions);
+    const { actions: _a, vibrate: _v, renotify: _r, ...webOptions } = finalOptions;
+    const notif = new Notification(title, webOptions);
     notif.onclick = () => {
       if (typeof window !== 'undefined') {
         window.focus();
         if (finalOptions.data && finalOptions.data.url) {
-          window.location.hash = finalOptions.data.url.replace(/^\.\/?/, '');
+          const cleanHash = finalOptions.data.url.replace(/^\.\/?/, '');
+          if (cleanHash) window.location.hash = cleanHash;
         }
       }
       notif.close();
@@ -169,7 +274,7 @@ export async function sendTestNotification() {
   }
 
   const ok = await sendLocalNotification('🤖 Halo dari Bibit! Notifikasi Aktif!', {
-    body: 'Notifikasi pengingat belajar CodeDuo berhasil terpasang di browsermu 🎉',
+    body: 'Notifikasi pengingat belajar CodeDuo berhasil terpasang dan berjalan realtime 🎉',
     tag: 'codeduo-test-notif',
     data: { url: './' },
     actions: [
@@ -230,109 +335,125 @@ export async function notifyStreakMilestone(streakCount) {
   });
 }
 
-/** Memeriksa jadwal pengingat belajar harian dan mengirim notifikasi jika tepat waktu */
+/** Memeriksa jadwal pengingat belajar harian dan mengirim notifikasi tepat waktu */
 export async function checkDailyReminder({ force = false } = {}) {
+  if (checkInFlight && !force) return false;
   const cfg = getNotificationSettings();
   if (!cfg.enabled || getPermissionStatus() !== 'granted') return false;
 
-  const today = getTodayDateStr();
-  const streakInfo = typeof getStreakRealtime === 'function' ? getStreakRealtime() : null;
-
-  // 1. PRIORITAS TERTINGGI: Peringatan Darurat Streak Mau Pecah!
-  if (streakInfo && streakInfo.streakAtRisk && cfg.streakDangerAlert !== false) {
+  checkInFlight = true;
+  try {
     const now = new Date();
-    const currentHour = now.getHours();
-    const [targetHour = 19] = (cfg.time || '19:00').split(':').map(Number);
-    // Masuk zona bahaya jika: waktu sudah petang/malam (>= 18:00), tersisa <= 6 jam, atau melewati jam target pengingat
-    const isDangerTime = currentHour >= 18 || streakInfo.hoursLeft < 6 || currentHour >= targetHour;
+    const today = getTodayDateStr(now);
+    const streakInfo = typeof getStreakRealtime === 'function' ? getStreakRealtime() : null;
 
-    if ((isDangerTime || force) && (force || cfg.lastDangerSentDate !== today)) {
-      const hoursText = streakInfo.hoursLeft > 0
-        ? `${streakInfo.hoursLeft} jam lagi`
-        : `${streakInfo.minutesLeft} menit lagi`;
+    // 1. PRIORITAS TERTINGGI: Peringatan Darurat Streak Mau Pecah!
+    if (streakInfo && streakInfo.streakAtRisk && cfg.streakDangerAlert !== false) {
+      const currentHour = now.getHours();
+      const { hour: targetHour } = parseTimeHM(cfg.time);
+      const isDangerTime = currentHour >= 18 || streakInfo.hoursLeft < 6 || currentHour >= targetHour;
 
-      const sent = await sendLocalNotification(`🔥⚠️ BAHAYA: Streak ${streakInfo.count} Harimu Mau Pecah!`, {
-        body: `Tersisa ${hoursText} sebelum tengah malam! Selesaikan 1 kuis kilat sekarang agar streak ${streakInfo.count} harimu tidak hangus.`,
-        tag: 'codeduo-streak-danger',
-        data: { url: './' },
-        vibrate: [200, 100, 200, 100, 200],
-        actions: [
-          { action: 'study', title: 'Selamatkan Streak Sekarang 🔥' }
-        ]
-      });
+      if ((isDangerTime || force) && (force || cfg.lastDangerSentDate !== today)) {
+        const hoursText = streakInfo.hoursLeft > 0
+          ? `${streakInfo.hoursLeft} jam lagi`
+          : `${streakInfo.minutesLeft} menit lagi`;
 
-      if (sent) {
-        updateNotificationSettings({ lastDangerSentDate: today });
-        return true;
+        const title = `🔥⚠️ BAHAYA: Streak ${streakInfo.count} Harimu Mau Pecah!`;
+        const body = `Tersisa ${hoursText} sebelum tengah malam! Selesaikan 1 kuis kilat sekarang agar streak ${streakInfo.count} harimu tidak hangus.`;
+
+        const sent = await sendLocalNotification(title, {
+          body,
+          tag: 'codeduo-streak-danger',
+          data: { url: './' },
+          vibrate: [200, 100, 200, 100, 200],
+          actions: [
+            { action: 'study', title: 'Selamatkan Streak Sekarang 🔥' }
+          ]
+        });
+
+        if (sent) {
+          if (typeof document !== 'undefined' && document.visibilityState === 'visible') {
+            showToast(title, { type: 'warn', duration: 6000 });
+          }
+          updateNotificationSettings({ lastDangerSentDate: today });
+          return true;
+        }
       }
     }
-  }
 
-  // 2. Pengingat Rutin Harian (Normal Scheduled Reminder)
-  if (!force && cfg.lastSentDate === today) {
-    return false; // Pengingat rutin sudah dikirim hari ini
-  }
-
-  // Bandingkan jam sekarang dengan jam pengingat
-  if (!force && cfg.time) {
-    const now = new Date();
-    const currentHour = now.getHours();
-    const currentMin = now.getMinutes();
-    const [targetHour, targetMin] = cfg.time.split(':').map(Number);
-
-    if (currentHour < targetHour || (currentHour === targetHour && currentMin < targetMin)) {
-      return false; // Belum waktunya
+    // 2. Pengingat Rutin Harian (Normal Scheduled Reminder)
+    if (!force && cfg.lastSentDate === today) {
+      return false;
     }
-  }
 
-  const hasLearnedToday = streakInfo ? streakInfo.todayCompleted : false;
-  const streak = streakInfo ? streakInfo.count : 0;
+    if (!force && cfg.time) {
+      const currentHour = now.getHours();
+      const currentMin = now.getMinutes();
+      const { hour: targetHour, minute: targetMin } = parseTimeHM(cfg.time);
 
-  // 2a. Pengingat Streak Belajar jika belum belajar hari ini
-  if (!hasLearnedToday && cfg.streakReminder) {
-    const title = streak > 0
-      ? `🔥 Jaga Streak ${streak} Harimu!`
-      : `🔥 Waktunya Belajar Koding Hari Ini!`;
-    const body = streak > 0
-      ? `Bibit sudah menunggu! Selesaikan 1 step kuis singkat agar streak ${streak} harimu tidak terputus.`
-      : `Luangkan 3 menit untuk belajar koding bersama Bibit hari ini!`;
-
-    const sent = await sendLocalNotification(title, {
-      body,
-      tag: 'codeduo-daily-streak-reminder',
-      data: { url: './' },
-      actions: [
-        { action: 'study', title: 'Mulai Belajar 🚀' }
-      ]
-    });
-
-    if (sent) {
-      updateNotificationSettings({ lastSentDate: today });
-      return true;
+      if (currentHour < targetHour || (currentHour === targetHour && currentMin < targetMin)) {
+        return false; // Belum waktunya
+      }
     }
-  }
 
-  // 2b. Pengingat Ulangan SRS jika sudah belajar tapi ada kartu ingatan jatuh tempo
-  if (hasLearnedToday && cfg.srsReminder && typeof dueReviewKeys === 'function') {
-    const dueCount = dueReviewKeys().length;
-    if (dueCount > 0) {
-      const sent = await sendLocalNotification(`🧠 Waktunya Ulangan Ingatan (${dueCount} Soal)`, {
-        body: `Ada materi koding yang jatuh tempo review hari ini agar makin melekat di ingatanmu.`,
-        tag: 'codeduo-srs-reminder',
-        data: { url: './#/' },
+    const hasLearnedToday = streakInfo ? streakInfo.todayCompleted : false;
+    const streak = streakInfo ? streakInfo.count : 0;
+
+    // 2a. Pengingat Streak Belajar jika belum belajar hari ini
+    if (!hasLearnedToday && cfg.streakReminder) {
+      const title = streak > 0
+        ? `🔥 Jaga Streak ${streak} Harimu!`
+        : `🔥 Waktunya Belajar Koding Hari Ini!`;
+      const body = streak > 0
+        ? `Bibit sudah menunggu! Selesaikan 1 step kuis singkat agar streak ${streak} harimu tidak terputus.`
+        : `Luangkan 3 menit untuk belajar koding bersama Bibit hari ini!`;
+
+      const sent = await sendLocalNotification(title, {
+        body,
+        tag: 'codeduo-daily-streak-reminder',
+        data: { url: './' },
         actions: [
-          { action: 'review', title: 'Ulangi Sekarang 🧠' }
+          { action: 'study', title: 'Mulai Belajar 🚀' }
         ]
       });
 
       if (sent) {
+        if (typeof document !== 'undefined' && document.visibilityState === 'visible') {
+          showToast(`${title} — ${body}`, { type: 'info', duration: 6000 });
+        }
         updateNotificationSettings({ lastSentDate: today });
         return true;
       }
     }
-  }
 
-  return false;
+    // 2b. Pengingat Ulangan SRS jika sudah belajar tapi ada kartu ingatan jatuh tempo
+    if (hasLearnedToday && cfg.srsReminder && typeof dueReviewKeys === 'function') {
+      const dueCount = dueReviewKeys().length;
+      if (dueCount > 0) {
+        const title = `🧠 Waktunya Ulangan Ingatan (${dueCount} Soal)`;
+        const sent = await sendLocalNotification(title, {
+          body: `Ada materi koding yang jatuh tempo review hari ini agar makin melekat di ingatanmu.`,
+          tag: 'codeduo-srs-reminder',
+          data: { url: './#/' },
+          actions: [
+            { action: 'review', title: 'Ulangi Sekarang 🧠' }
+          ]
+        });
+
+        if (sent) {
+          if (typeof document !== 'undefined' && document.visibilityState === 'visible') {
+            showToast(title, { type: 'info', duration: 6000 });
+          }
+          updateNotificationSettings({ lastSentDate: today });
+          return true;
+        }
+      }
+    }
+
+    return false;
+  } finally {
+    checkInFlight = false;
+  }
 }
 
 /** Mendaftarkan Periodic Background Sync (Chromium PWA) */
@@ -351,30 +472,54 @@ async function registerPeriodicSync() {
   } catch (_) {}
 }
 
-/** Menginisialisasi scheduler otomatis saat aplikasi aktif di browser/PWA */
-let schedulerInitialized = false;
+/** Menginisialisasi scheduler realtime saat aplikasi aktif di browser/PWA */
 export function initNotificationScheduler() {
   if (schedulerInitialized || typeof window === 'undefined') return;
   schedulerInitialized = true;
 
-  // Cek langsung setelah booting (delay 4 detik agar tidak mengganggu inisialisasi awal)
+  // 1. Cek segera setelah booting (delay 1.5 detik) & pasang timer presisi ke detik target
   setTimeout(() => {
     checkDailyReminder().catch(() => {});
-  }, 4000);
+    rescheduleRealtimeTimer();
+  }, 1500);
 
-  // Interval rutin tiap 10 menit saat halaman terbuka
-  setInterval(() => {
+  // 2. Heartbeat ringan tiap 15 detik untuk mengantisipasi laptop sleep/wake & perpindahan hari
+  heartbeatTimerId = setInterval(() => {
     checkDailyReminder().catch(() => {});
-  }, 10 * 60 * 1000);
+  }, 15 * 1000);
 
-  // Cek saat pengguna kembali ke aplikasi / tab (PWA resume atau buka tab)
+  // 3. Cek & jadwalkan ulang saat tab kembali aktif atau koneksi kembali online
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') {
       checkDailyReminder().catch(() => {});
+      rescheduleRealtimeTimer();
+      notifySubscribers();
     }
   });
 
   window.addEventListener('online', () => {
     checkDailyReminder().catch(() => {});
+    rescheduleRealtimeTimer();
   });
+
+  // 4. Sinkronisasi realtime lintas tab saat pengaturan diubah di tab lain
+  window.addEventListener('storage', (e) => {
+    if (e.key === STORAGE_KEY) {
+      rescheduleRealtimeTimer();
+      notifySubscribers();
+    }
+  });
+
+  // 5. Dengarkan perubahan izin notifikasi browser secara realtime (ikon gembok address bar)
+  if (typeof navigator !== 'undefined' && navigator.permissions && typeof navigator.permissions.query === 'function') {
+    navigator.permissions.query({ name: 'notifications' }).then((permStatus) => {
+      permStatus.onchange = () => {
+        notifySubscribers();
+        if (getPermissionStatus() === 'granted') {
+          rescheduleRealtimeTimer();
+          checkDailyReminder().catch(() => {});
+        }
+      };
+    }).catch(() => {});
+  }
 }

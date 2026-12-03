@@ -235,8 +235,8 @@ let totalSoal = 0;
 
 const TIERS = TIER_ORDER;
 
-t('curriculum: 27 topik dengan pelajaran berjenjang (bahasa dipisah jadi topik sendiri)', () => {
-  assert.strictEqual(CURRICULUM.length, 27);
+t('curriculum: 37 topik dengan pelajaran berjenjang (bahasa dipisah jadi topik sendiri)', () => {
+  assert.strictEqual(CURRICULUM.length, 37);
   CURRICULUM.forEach((topic) => {
     assert.strictEqual(topic.lessons.length, 31, topic.id);
     const counts = { Dasar: 0, Menengah: 0, Advance: 0 };
@@ -388,8 +388,8 @@ t('curriculum: verifikasi perbaikan bug soal', () => {
   const css1_9 = resolveQuestion('css|css-1#9');
   assert.ok(css1_9.accept.includes('#konten'), 'css-1#9 harus terima #konten');
 });
-t('curriculum: jumlah soal terdokumentasi (8235)', () => {
-  assert.strictEqual(totalSoal, 8235);
+t('curriculum: jumlah soal terdokumentasi (11285)', () => {
+  assert.strictEqual(totalSoal, 11285);
 });
 t('curriculum: topik "Blok Web" tetap ada (peta fungsi tiap blok)', () => {
   const web = CURRICULUM.find((t) => t.id === 'web');
@@ -492,7 +492,7 @@ t('steps: stepsForTopic menutup SEMUA soal kurikulum (tanpa duplikat/hilang)', (
   });
   const bank = allQuestionIds();
   assert.strictEqual(seen.size, bank.length, 'step menutup ' + seen.size + ' vs bank ' + bank.length);
-  assert.strictEqual(bank.length, 8235, 'total bank=' + bank.length);
+  assert.strictEqual(bank.length, 11285, 'total bank=' + bank.length);
 });
 t('steps: id node unik lintas kurikulum + bentuk id benar', () => {
   const ids = CURRICULUM.flatMap((t) => stepsForTopic(t).map((n) => n.id));
@@ -1609,6 +1609,8 @@ t('kualitas soal: nol pengecoh sampah CSS/route/migrasi di seluruh topik bahasa'
   const langIds = new Set([
     'react', 'nextjs', 'laravel', 'ruby', 'rails', 'elysia', 'go',
     'flutter', 'dart', 'kotlin', 'java', 'python', 'matlab', 'php', 'c', 'cpp',
+    'docker', 'nodejs', 'bun',
+    'kubernetes', 'cloudflare', 'vercel', 'netlify', 'git', 'github', 'gitlab',
   ]);
   let bad = 0;
   for (const topic of CURRICULUM) {
@@ -1667,6 +1669,42 @@ t('bgm: preset fokus belajar bawaan & katalog Pixabay hanya berisi lagu tenang u
   const banned = new Set(['px-loop', 'px-folk', 'px-motivation', 'px-inspiring']);
   assert.strictEqual(catalog.length, 3, 'katalog harus terkurasi 3 track tenang untuk belajar');
   assert.ok(catalog.every((item) => !banned.has(item.id)), 'track yang terlalu cepat/riang harus sudah dihapus');
+});
+
+t('notifications-realtime: ubah jam mereset lastSentDate, hitung mundur akurat, & fallback Web Notification strip actions', async () => {
+  const notif = await import('./src/notifications.js');
+  notif.updateNotificationSettings({ enabled: true, time: '08:00', lastSentDate: '2026-12-04' });
+  const afterChange = notif.updateNotificationSettings({ time: '19:30' });
+  assert.strictEqual(afterChange.time, '19:30');
+  assert.strictEqual(afterChange.lastSentDate, null, 'mengubah jam pengingat harus mereset lastSentDate agar jadwal baru hari ini berjalan realtime');
+
+  const fixedNow = new Date(2026, 11, 4, 19, 25, 0, 0);
+  const info = notif.getNextReminderInfo(fixedNow);
+  assert.strictEqual(info.time, '19:30');
+  assert.strictEqual(info.remainingMs, 5 * 60 * 1000, 'sisa waktu harus tepat 5 menit (300000ms)');
+  assert.strictEqual(info.formatted, '00:05:00');
+
+  /* Verifikasi fallback new Notification() tidak mengirim properti actions yang memicu TypeError di browser desktop */
+  let capturedOpts = null;
+  const prevWin = globalThis.window;
+  const prevNotif = globalThis.Notification;
+  globalThis.Notification = class MockNotification {
+    constructor(title, opts) { capturedOpts = opts; }
+    static get permission() { return 'granted'; }
+    close() {}
+  };
+  globalThis.window = { Notification: globalThis.Notification, focus() {}, location: { hash: '#/' } };
+  try {
+    const ok = await notif.sendLocalNotification('Tes Realtime', {
+      body: 'Halo',
+      actions: [{ action: 'open', title: 'Buka' }],
+    });
+    assert.strictEqual(ok, true);
+    assert.strictEqual('actions' in capturedOpts, false, 'fallback new Notification() tidak boleh menyertakan actions');
+  } finally {
+    globalThis.window = prevWin;
+    globalThis.Notification = prevNotif;
+  }
 });
 
 console.log('\n' + passed + ' passed, ' + failed + ' failed');

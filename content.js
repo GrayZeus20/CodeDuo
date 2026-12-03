@@ -43,12 +43,25 @@ import { CONTENT_MATLAB } from './content/lang-matlab.js';
 import { CONTENT_PHP } from './content/lang-php.js';
 import { CONTENT_C } from './content/lang-c.js';
 import { CONTENT_CPP } from './content/lang-cpp.js';
+import { CONTENT_DOCKER } from './content/lang-docker.js';
+import { CONTENT_NODEJS } from './content/lang-nodejs.js';
+import { CONTENT_BUN } from './content/lang-bun.js';
+import { CONTENT_KUBERNETES } from './content/lang-kubernetes.js';
+import { CONTENT_CLOUDFLARE } from './content/lang-cloudflare.js';
+import { CONTENT_VERCEL } from './content/lang-vercel.js';
+import { CONTENT_NETLIFY } from './content/lang-netlify.js';
+import { CONTENT_GIT } from './content/lang-git.js';
+import { CONTENT_GITHUB } from './content/lang-github.js';
+import { CONTENT_GITLAB } from './content/lang-gitlab.js';
 import { CONTENT_ARDUINO } from './content/arduino.js';
 
 const CONTENT_LANGS = [].concat(
   CONTENT_REACT, CONTENT_NEXTJS, CONTENT_LARAVEL, CONTENT_RUBY, CONTENT_RAILS,
   CONTENT_ELYSIA, CONTENT_GO, CONTENT_FLUTTER, CONTENT_DART, CONTENT_KOTLIN,
   CONTENT_JAVA, CONTENT_PYTHON, CONTENT_MATLAB, CONTENT_PHP, CONTENT_C, CONTENT_CPP,
+  CONTENT_DOCKER, CONTENT_NODEJS, CONTENT_BUN,
+  CONTENT_KUBERNETES, CONTENT_CLOUDFLARE, CONTENT_VERCEL, CONTENT_NETLIFY,
+  CONTENT_GIT, CONTENT_GITHUB, CONTENT_GITLAB,
   CONTENT_ARDUINO,
 );
 

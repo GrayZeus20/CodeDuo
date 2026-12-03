@@ -22,6 +22,7 @@ import {
   isNotificationSupported,
   getPermissionStatus,
   getNotificationSettings,
+  getNextReminderInfo,
   updateNotificationSettings,
   requestNotificationPermission,
   sendTestNotification,
@@ -93,17 +94,22 @@ export default function Profile() {
   const [volumePct, setVolumePct] = useState(() => Math.round(SFX.getVolume() * 100));
   const [notifCfg, setNotifCfg] = useState(getNotificationSettings);
   const [notifPerm, setNotifPerm] = useState(getPermissionStatus);
+  const [nextRemInfo, setNextRemInfo] = useState(() => getNextReminderInfo());
   const [testNotifMsg, setTestNotifMsg] = useState(null);
   const learnedConcepts = getLearnedConcepts();
   const bibitMlOn = isBibitMlEnabled();
 
   useEffect(() => {
-    const unsub = subscribeNotifications(() => {
+    const syncNotif = () => {
       setNotifCfg(getNotificationSettings());
       setNotifPerm(getPermissionStatus());
-    });
+      setNextRemInfo(getNextReminderInfo());
+    };
+    const unsub = subscribeNotifications(syncNotif);
+    const tick = setInterval(() => setNextRemInfo(getNextReminderInfo()), 1000);
     return () => {
       unsub();
+      clearInterval(tick);
       if (notifTimerRef.current) clearTimeout(notifTimerRef.current);
     };
   }, []);
@@ -645,6 +651,11 @@ export default function Profile() {
                         {preset.label} ({preset.val})
                       </button>
                     ))}
+                  </div>
+                  <div className="muted" style={{ fontSize: '0.78rem', width: '100%', fontVariantNumeric: 'tabular-nums' }}>
+                    {nextRemInfo.sentToday
+                      ? `✓ Pengingat hari ini sudah terkirim · Jadwal berikutnya besok pukul ${nextRemInfo.time} (${nextRemInfo.formatted})`
+                      : `⏳ Realtime aktif · Pengingat berikutnya dalam ${nextRemInfo.formatted} (pukul ${nextRemInfo.time})`}
                   </div>
                 </div>
               )}
