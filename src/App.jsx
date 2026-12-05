@@ -84,7 +84,12 @@ export default function App() {
 
   useEffect(() => {
     if (document.body) document.body.classList.toggle('is-lesson', isLesson);
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+    const raf = requestAnimationFrame(() => {
+      window.scrollTo(0, 0);
+      if (document.documentElement) document.documentElement.scrollTop = 0;
+    });
+    return () => cancelAnimationFrame(raf);
   }, [isLesson, route.name, route.topicId, route.nodeId, route.lessonId]);
 
   let screen;

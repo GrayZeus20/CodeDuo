@@ -694,7 +694,7 @@ function mountRobotHead(el, opts) {
 
   const size = Number.isFinite(o.size) ? o.size : 92;
   const dpr = (typeof window !== 'undefined' && window.devicePixelRatio) || 1;
-  const state = ROBOT_STATES.includes(o.state) ? o.state : 'idle';
+  let state = ROBOT_STATES.includes(o.state) ? o.state : 'idle';
   /* seed deterministik per state (hash nama state) → tiap state punya fase gerak sendiri,
    * bukan semua osilasi serempak. Caller boleh menimpanya lewat o.seed. */
   const seed = Number.isFinite(o.seed) ? o.seed : _rhHash(state);

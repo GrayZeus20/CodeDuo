@@ -457,7 +457,10 @@ export default function Profile() {
                   Materi terakhir yang otomatis dipelajari Bibit:
                 </div>
                 <div className="bibit-concept-chips">
-                  {learnedConcepts.slice(0, 6).map((c) => (
+                  {learnedConcepts
+                    .filter((c, idx, arr) => arr.findIndex((x) => x.topicId === c.topicId && x.lessonTitle === c.lessonTitle) === idx)
+                    .slice(0, 6)
+                    .map((c) => (
                     <span key={c.id} className="bibit-concept-chip" title={c.insight}>
                       <span className="chip-topic">[{c.topicName}]</span>
                       <span>{c.lessonTitle}</span>

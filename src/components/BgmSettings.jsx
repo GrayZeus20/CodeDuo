@@ -475,12 +475,16 @@ export default function BgmSettings() {
                 type="button"
                 className="chip-btn chip-btn--test"
                 onClick={() => {
+                  if (BGM.isPlaying()) {
+                    BGM.pause();
+                    return;
+                  }
                   if (!bgmEnabled) BGM.setEnabled(true);
                   BGM.unlock();
-                  if (!BGM.isPlaying()) BGM.play();
+                  BGM.play();
                 }}
               >
-                🎵 Putar
+                {BGM.isPlaying() ? '⏸ Jeda' : '🎵 Putar'}
               </button>
               {activeTrack && (
                 <button
